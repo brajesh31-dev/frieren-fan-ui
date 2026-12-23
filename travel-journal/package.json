@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-travel-journal",
+  "version": "0.1.0",
+  "description": "Log fictional diary entries with chosen dates, sort them chronologically and undo a removed record; export the actual journal.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "travel-journal.css",
+    "travel-journal.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "travel-journal"
+  }
+}
