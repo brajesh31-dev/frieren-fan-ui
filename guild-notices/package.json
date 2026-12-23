@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-guild-notices",
+  "version": "0.1.0",
+  "description": "Search a fictional guild notice catalog, make a notice a favorite, and filter the resulting favorites without external actions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "guild-notices.css",
+    "guild-notices.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "guild-notices"
+  }
+}
