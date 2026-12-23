@@ -1,0 +1,3 @@
+# Frieren visual language
+
+Pale sage borders, mist-blue geometry, aged parchment and gold details inspired by a quiet journey memoir manga. Each chapter features an original fan-inspired illustration plus a live model that responds to local state. Route and expedition models are fictional, geometry is decorative and resource arithmetic is illustrative, and the printed school records contain only fictional entries. Reversible actions, keyboard-operable controls, safe text rendering, no external requests and responsive layouts support 930, 390 and 320 px widths. Local exports are user-triggered.
