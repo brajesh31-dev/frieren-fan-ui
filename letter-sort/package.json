@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-letter-sort",
+  "version": "0.1.0",
+  "description": "Sort invented correspondence by destination, see per-destination counts, and undo the most recent filing operation.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "letter-sort.css",
+    "letter-sort.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "letter-sort"
+  }
+}
