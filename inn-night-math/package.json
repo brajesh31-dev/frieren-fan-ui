@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-inn-night-math",
+  "version": "0.1.0",
+  "description": "Estimate purely fictional lodging cost from nights, room rate and room count using model points; display a clear subtotal.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "inn-night-math.css",
+    "inn-night-math.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "inn-night-math"
+  }
+}
