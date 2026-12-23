@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-mosaic-rotation",
+  "version": "0.1.0",
+  "description": "Rotate a decorative 3\u00d73 mosaic by 90 degrees, repaint individual cells, and restore the previous operation.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "mosaic-rotation.css",
+    "mosaic-rotation.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "mosaic-rotation"
+  }
+}
