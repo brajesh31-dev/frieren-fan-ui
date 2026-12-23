@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-memory-pairs",
+  "version": "0.1.0",
+  "description": "Reveal matching fictional travel souvenirs, count attempts and keep matched cards; reset the fixed model board.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "memory-pairs.css",
+    "memory-pairs.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "memory-pairs"
+  }
+}
