@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-pack-balance",
+  "version": "0.1.0",
+  "description": "Assign fictional pack tokens within separate capacity limits and compare weights using a live two-pan balance model; no real packing guidance.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "pack-balance.css",
+    "pack-balance.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "pack-balance"
+  }
+}
