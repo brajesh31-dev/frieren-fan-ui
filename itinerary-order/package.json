@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-itinerary-order",
+  "version": "0.1.0",
+  "description": "Arrange fictional itinerary cards using explicit earlier/later controls, recalculate arrival offsets and undo reorders.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "itinerary-order.css",
+    "itinerary-order.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "itinerary-order"
+  }
+}
