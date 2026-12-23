@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-supply-shares",
+  "version": "0.1.0",
+  "description": "Divide fictional paper supply tokens equally between a selected number of travelers and show indivisible remainders.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "supply-shares.css",
+    "supply-shares.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "supply-shares"
+  }
+}
