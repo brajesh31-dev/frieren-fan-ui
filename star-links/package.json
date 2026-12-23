@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-star-links",
+  "version": "0.1.0",
+  "description": "Connect named fictional stars, reject duplicate or self-links, undo the last connection and export a decorative constellation diagram.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "star-links.css",
+    "star-links.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "star-links"
+  }
+}
