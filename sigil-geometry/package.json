@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-sigil-geometry",
+  "version": "0.1.0",
+  "description": "Draw a purely decorative radial geometric sigil with selectable point count and step, then export the exact SVG.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "sigil-geometry.css",
+    "sigil-geometry.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "sigil-geometry"
+  }
+}
