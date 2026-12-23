@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-spellbook-lettering",
+  "version": "0.1.0",
+  "description": "Compose a purely fictional spellbook page with live text size and line spacing; export the exact styling parameters.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "spellbook-lettering.css",
+    "spellbook-lettering.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "spellbook-lettering"
+  }
+}
