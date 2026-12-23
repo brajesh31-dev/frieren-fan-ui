@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-grimoire-bookmark",
+  "version": "0.1.0",
+  "description": "Move a model ribbon through a fictional book, save a reading location and restore it within the browsing session.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "grimoire-bookmark.css",
+    "grimoire-bookmark.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "grimoire-bookmark"
+  }
+}
