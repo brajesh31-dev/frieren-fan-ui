@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-trail-progress",
+  "version": "0.1.0",
+  "description": "Move a marker along a fictional polyline by actual proportional segment length and inspect traveled and remaining units.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "trail-progress.css",
+    "trail-progress.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "trail-progress"
+  }
+}
