@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-memory-years",
+  "version": "0.1.0",
+  "description": "Place invented journey events on a relative timeline, filter by era and compare the exact elapsed years.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "memory-years.css",
+    "memory-years.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "memory-years"
+  }
+}
