@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/frieren-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional journey memoir components inspired by Frieren, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "pathfinder-map",
+    "signpost-bearing",
+    "trail-progress",
+    "journey-calendar",
+    "itinerary-order",
+    "pack-balance",
+    "supply-shares",
+    "coin-purse",
+    "trader-inventory",
+    "travel-journal",
+    "sigil-geometry",
+    "ink-blender",
+    "mosaic-rotation",
+    "star-links",
+    "lunar-page",
+    "memory-years",
+    "guild-notices",
+    "inn-night-math",
+    "grimoire-bookmark",
+    "letter-sort",
+    "flower-sigil",
+    "camp-clock",
+    "spellbook-lettering",
+    "memory-pairs",
+    "river-crossing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "journey-memoir",
+    "travel-models",
+    "geometry",
+    "accessibility"
+  ]
+}
