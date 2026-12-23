@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-trader-inventory",
+  "version": "0.1.0",
+  "description": "Filter fictional hand-carried inventory by item category, sort by count, and reserve or release a unit without negative stock.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "trader-inventory.css",
+    "trader-inventory.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "trader-inventory"
+  }
+}
