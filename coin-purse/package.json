@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-coin-purse",
+  "version": "0.1.0",
+  "description": "Calculate fictional currency from denominations of 1, 5 and 10 model points and break a ten-token coin into two fives without changing total.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "coin-purse.css",
+    "coin-purse.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "coin-purse"
+  }
+}
