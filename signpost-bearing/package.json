@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-signpost-bearing",
+  "version": "0.1.0",
+  "description": "Rotate an illustrative compass arrow by degrees and read the corresponding eight-direction label.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "signpost-bearing.css",
+    "signpost-bearing.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "signpost-bearing"
+  }
+}
