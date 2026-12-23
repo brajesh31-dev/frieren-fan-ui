@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/frieren-camp-clock",
+  "version": "0.1.0",
+  "description": "Shift a simulated fictional camp clock by a selectable time offset and calculate previous or next day wrapping.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "camp-clock.css",
+    "camp-clock.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "camp-clock"
+  }
+}
