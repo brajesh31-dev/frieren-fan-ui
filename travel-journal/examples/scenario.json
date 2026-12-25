@@ -1,0 +1,23 @@
+{
+  "component": "travel-journal",
+  "title": "Travel Journal",
+  "description": "Add default earlier 2026-12-23 memory; sorted first record date is earlier. Remove id2, Undo, export sorted first id2. Blank text or missing date triggers validation.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "named",
+      "selector": "Remove 2"
+    },
+    {
+      "kind": "click",
+      "selector": "#undo"
+    }
+  ],
+  "expected": {
+    "selector": "#entries small:first-child",
+    "text": "2026-12-23"
+  }
+}
