@@ -1,0 +1,17 @@
+{
+  "slug": "ink-blender",
+  "title": "Ink Blender",
+  "category": "Spellbook studio",
+  "description": "Blend two digital ink values in true RGB interpolation and export the resulting color value as a swatch record.",
+  "package": "@brajesh31-dev/frieren-ink-blender",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "ink-blender.css",
+  "script": "ink-blender.js",
+  "art": "assets/ink-blender.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
