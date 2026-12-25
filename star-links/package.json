@@ -9,11 +9,20 @@
     "star-links.js",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "component.json",
+    "API.md",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
     "directory": "star-links"
-  }
+  },
+  "private": true
 }
