@@ -1,0 +1,15 @@
+{
+  "component": "coin-purse",
+  "title": "Coin Purse",
+  "description": "Click Exchange ten for two fives to retain27 points and reach6 COINS. Empty purse clears counts and disables exchange; observe +/- disabled boundaries.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#break"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "6 COINS"
+  }
+}
