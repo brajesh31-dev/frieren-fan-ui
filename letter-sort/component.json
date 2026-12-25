@@ -1,0 +1,17 @@
+{
+  "slug": "letter-sort",
+  "title": "Letter Sort",
+  "category": "Journey records",
+  "description": "Sort invented correspondence by destination, see per-destination counts, and undo the most recent filing operation.",
+  "package": "@brajesh31-dev/frieren-letter-sort",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "letter-sort.css",
+  "script": "letter-sort.js",
+  "art": "assets/letter-sort.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
