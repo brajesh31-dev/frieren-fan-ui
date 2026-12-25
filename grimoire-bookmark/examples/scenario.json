@@ -1,0 +1,24 @@
+{
+  "component": "grimoire-bookmark",
+  "title": "Grimoire Bookmark",
+  "description": "Save default page45 of120; move page80; Restore returns45 and37.5% READ. Change total and restore verifies saved total too.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#mark"
+    },
+    {
+      "kind": "value",
+      "selector": "#page",
+      "value": "80"
+    },
+    {
+      "kind": "click",
+      "selector": "#restore"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "37.5% READ"
+  }
+}
