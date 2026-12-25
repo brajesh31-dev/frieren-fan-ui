@@ -1,0 +1,32 @@
+{
+  "component": "inn-night-math",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "receipt",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "items",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "total",
+      "tag": "strong",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
