@@ -1,0 +1,17 @@
+{
+  "slug": "travel-journal",
+  "title": "Travel Journal",
+  "category": "Journey records",
+  "description": "Log fictional diary entries with chosen dates, sort them chronologically and undo a removed record; export the actual journal.",
+  "package": "@brajesh31-dev/frieren-travel-journal",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "travel-journal.css",
+  "script": "travel-journal.js",
+  "art": "assets/travel-journal.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
