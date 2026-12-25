@@ -1,0 +1,53 @@
+{
+  "component": "inn-night-math",
+  "controls": [
+    {
+      "id": "nights",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "14",
+        "value": "3"
+      }
+    },
+    {
+      "id": "rooms",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "4",
+        "value": "2"
+      }
+    },
+    {
+      "id": "rate",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "12",
+          "label": "12 points",
+          "selected": false
+        },
+        {
+          "value": "18",
+          "label": "18 points",
+          "selected": false
+        },
+        {
+          "value": "25",
+          "label": "25 points",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Export estimate"
+    }
+  ]
+}
