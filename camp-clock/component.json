@@ -1,0 +1,17 @@
+{
+  "slug": "camp-clock",
+  "title": "Camp Clock",
+  "category": "Journey records",
+  "description": "Shift a simulated fictional camp clock by a selectable time offset and calculate previous or next day wrapping.",
+  "package": "@brajesh31-dev/frieren-camp-clock",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "camp-clock.css",
+  "script": "camp-clock.js",
+  "art": "assets/camp-clock.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
