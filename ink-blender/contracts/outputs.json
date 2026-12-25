@@ -1,0 +1,37 @@
+{
+  "component": "ink-blender",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "a-view",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "mix",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "b-view",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "hex",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
