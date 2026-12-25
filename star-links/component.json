@@ -1,0 +1,17 @@
+{
+  "slug": "star-links",
+  "title": "Star Links",
+  "category": "Spellbook studio",
+  "description": "Connect named fictional stars, reject duplicate or self-links, undo the last connection and export a decorative constellation diagram.",
+  "package": "@brajesh31-dev/frieren-star-links",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "star-links.css",
+  "script": "star-links.js",
+  "art": "assets/star-links.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
