@@ -1,0 +1,30 @@
+{
+  "component": "river-crossing",
+  "controls": [
+    {
+      "id": "time",
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "15:15"
+      }
+    },
+    {
+      "id": "duration",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "10",
+        "max": "60",
+        "step": "5",
+        "value": "30"
+      }
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restore schedule"
+    }
+  ]
+}
