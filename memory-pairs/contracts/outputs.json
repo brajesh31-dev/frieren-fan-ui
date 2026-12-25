@@ -1,0 +1,27 @@
+{
+  "component": "memory-pairs",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "board",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "result",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
