@@ -1,0 +1,23 @@
+{
+  "component": "mosaic-rotation",
+  "title": "Mosaic Rotation",
+  "description": "Rotate and undo: Tile1 gold then sage again. Paint Tile2 cream with default sage, summary6 COLORED. Restore pattern returns initial count5.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#rotate"
+    },
+    {
+      "kind": "click",
+      "selector": "#undo"
+    },
+    {
+      "kind": "named",
+      "selector": "Tile 2 cream"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "6 COLORED"
+  }
+}
