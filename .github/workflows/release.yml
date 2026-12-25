@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       confirmation:
-        description: Enter release-code-only to create the first verified release
+        description: Enter release-code-only to create the verified release
         required: true
         type: string
 permissions:
@@ -39,6 +39,7 @@ jobs:
           node tools/stage-code-packages.cjs dist/code-only
           node tools/verify-edition-browser.cjs dist/code-only/staged
           EXAMPLE_ROOT="$PWD/dist/code-only/staged" node tools/test-premium-examples.cjs
+          node tools/select-release-archives.cjs dist/code-only/archives dist/code-only/release-archives
       - name: Publish release at verified main commit
         env:
           GH_TOKEN: ${{ github.token }}
@@ -51,5 +52,5 @@ jobs:
             echo "Release $TAG already exists; do not overwrite it."
             exit 1
           fi
-          gh release create "$TAG" --title "Frieren Fan UI $TAG (code-only)" --target "$GITHUB_SHA" --notes-file CHANGELOG.md dist/code-only/archives/*.tgz dist/code-only/archives/SHA256SUMS dist/code-only/archives/packages.json
+          gh release create "$TAG" --title "Frieren Fan UI $TAG (code-only)" --target "$GITHUB_SHA" --notes-file CHANGELOG.md dist/code-only/release-archives/*.tgz dist/code-only/release-archives/SHA256SUMS dist/code-only/release-archives/packages.json
           gh release view "$TAG" --json tagName,url,assets
