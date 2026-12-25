@@ -1,0 +1,26 @@
+{
+  "component": "flower-sigil",
+  "controlDefaults": {
+    "count": {
+      "type": "range",
+      "min": "3",
+      "max": "12",
+      "value": "6"
+    },
+    "width": {
+      "type": "range",
+      "min": "12",
+      "max": "42",
+      "value": "24"
+    },
+    "angle": {
+      "type": "range",
+      "min": "0",
+      "max": "90",
+      "step": "5",
+      "value": "0"
+    },
+    "save": {}
+  },
+  "stateDescription": "Decorative ellipse petals rotate about common center by equal angle increments. Count3–12, width12–42 controls rx, angle0–90 affects base rotation. SVG export serializes actual geometry."
+}
