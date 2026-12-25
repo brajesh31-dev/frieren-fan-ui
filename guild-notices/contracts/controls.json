@@ -1,0 +1,47 @@
+{
+  "component": "guild-notices",
+  "controls": [
+    {
+      "id": "query",
+      "tag": "input",
+      "attributes": {
+        "type": "search"
+      }
+    },
+    {
+      "id": "category",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "All",
+          "label": "All",
+          "selected": false
+        },
+        {
+          "value": "Travel",
+          "label": "Travel",
+          "selected": false
+        },
+        {
+          "value": "Library",
+          "label": "Library",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "favorites",
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox"
+      }
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "attributes": {},
+      "label": "Clear filters"
+    }
+  ]
+}
