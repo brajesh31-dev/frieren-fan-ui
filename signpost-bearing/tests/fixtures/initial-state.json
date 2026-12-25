@@ -1,0 +1,14 @@
+{
+  "component": "signpost-bearing",
+  "controlDefaults": {
+    "degrees": {
+      "type": "range",
+      "min": "0",
+      "max": "359",
+      "value": "45"
+    },
+    "reverse": {},
+    "north": {}
+  },
+  "stateDescription": "Range0–359 degrees rotates an illustrative SVG arrow; nearest of eight labels calculated by rounding degree/45 modulo8. Reverse adds180 modulo360; North resets0."
+}
