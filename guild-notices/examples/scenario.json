@@ -1,0 +1,28 @@
+{
+  "component": "guild-notices",
+  "title": "Guild Notices",
+  "description": "Search map, toggle Favorite Village map, Clear filters, enable favorites; summary1 NOTICES. Toggle favorite again to see zero while filter active.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#query",
+      "value": "map"
+    },
+    {
+      "kind": "named",
+      "selector": "Favorite Village map"
+    },
+    {
+      "kind": "click",
+      "selector": "#clear"
+    },
+    {
+      "kind": "click",
+      "selector": "#favorites"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 NOTICES"
+  }
+}
