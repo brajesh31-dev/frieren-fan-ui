@@ -1,0 +1,26 @@
+{
+  "component": "spellbook-lettering",
+  "title": "Spellbook Lettering",
+  "description": "Set size26 and line20; computed line-height52px. Change title Meadow notes and inspect heading; export reports size26/line2. No arbitrary markup interpreted.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#title",
+      "value": "Meadow notes"
+    },
+    {
+      "kind": "value",
+      "selector": "#size",
+      "value": "26"
+    },
+    {
+      "kind": "value",
+      "selector": "#line",
+      "value": "20"
+    }
+  ],
+  "expected": {
+    "selector": "#heading",
+    "text": "Meadow notes"
+  }
+}
