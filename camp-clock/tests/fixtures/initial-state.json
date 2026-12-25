@@ -1,0 +1,18 @@
+{
+  "component": "camp-clock",
+  "controlDefaults": {
+    "time": {
+      "type": "time",
+      "value": "23:30"
+    },
+    "shift": {
+      "type": "range",
+      "min": "-180",
+      "max": "180",
+      "step": "15",
+      "value": "60"
+    },
+    "reset": {}
+  },
+  "stateDescription": "Time input and signed shift minutes combine; floor division gives previous/next/same day, positive modulo wraps minutes. Analog hands update derived hour/minute angles."
+}
