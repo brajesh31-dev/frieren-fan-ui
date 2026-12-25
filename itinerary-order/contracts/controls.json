@@ -1,0 +1,23 @@
+{
+  "component": "itinerary-order",
+  "controls": [
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo order"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Reset itinerary"
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Export route order"
+    }
+  ]
+}
