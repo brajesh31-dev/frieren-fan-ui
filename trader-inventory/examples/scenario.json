@@ -1,0 +1,29 @@
+{
+  "component": "trader-inventory",
+  "title": "Trader Inventory",
+  "description": "Select Paper and stock sort, Map scroll first; reserve it then enable Available to show1 ITEMS. Disable Available and release scroll to restore. Check disabled limits.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#category",
+      "value": "Paper"
+    },
+    {
+      "kind": "value",
+      "selector": "#order",
+      "value": "stock"
+    },
+    {
+      "kind": "named",
+      "selector": "Reserve Map scroll"
+    },
+    {
+      "kind": "click",
+      "selector": "#available"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 ITEMS"
+  }
+}
