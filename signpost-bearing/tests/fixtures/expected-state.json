@@ -1,0 +1,5 @@
+{
+  "component": "signpost-bearing",
+  "selector": "#direction",
+  "text": "225° · SW"
+}
