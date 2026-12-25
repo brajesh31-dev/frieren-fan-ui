@@ -2,7 +2,7 @@
 
 ![Original unofficial illustrated peaceful journey cover](art/journey-cover.webp)
 
-**25 independently functioning browser controls · 26 original generated fan-inspired illustrations · static local software with no runtime dependencies**
+**27 independently functioning browser controls · 25 original chapters preserved · 2 new native Web Components · no runtime dependencies**
 
 [Live gallery](https://brajesh31-dev.github.io/frieren-fan-ui/) · [Source repository](https://github.com/brajesh31-dev/frieren-fan-ui) · [Original repository seasonal reference](https://www.animetrending.com/ata/seasonal/winners/winter-2026)
 
@@ -12,6 +12,7 @@ The underlying anime property and character names remain with their rights holde
 
 ## Contents
 
+- [Expansion edition: two new reusable chapters](#expansion-edition-two-new-reusable-chapters)
 - [Explore the quiet journey journal](#explore-the-quiet-journey-journal)
 - [Run locally and integrate](#run-locally-and-integrate)
 - [Component catalog](#component-catalog)
@@ -22,15 +23,29 @@ The underlying anime property and character names remain with their rights holde
 - [Search discovery and verified deployment](#search-discovery-and-verified-deployment)
 - [Developer documentation](#developer-documentation)
 
+## Expansion edition: two new reusable chapters
+
+The next edition preserves every original chapter and adds two independent native custom elements. [Trail Weave](trail-weave/README.md) enables manually selecting connected graph stops on original vector cartography, validates unique paths and a budget, and supports undo/reset. [Moonlit Panel Compare](moonlit-panel-compare/README.md) uses a native range and direct pointer drag to control an actual clip boundary between original vector impressions. Both expose typed APIs, namespaced shadow parts, two-instance examples, and model/browser tests.
+
+Their code-only GitHub Packages v0.1.0 and umbrella v0.2.0 are release candidates until the hosted gates verify publication and public visibility. The existing 25 individual registry versions remain v0.1.0 and are not overwritten. After hosted publication and visibility verification, the new install commands will be:
+
+```sh
+npm install @brajesh31-dev/frieren-trail-weave@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/frieren-moonlit-panel-compare@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/frieren-fan-ui@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+ The release plan stages all current archives for verification but selects only the new component archives and new umbrella version for publishing.
+
 ## Explore the quiet journey journal
 
 ![Original illustrated travel journal scene](travel-journal/assets/travel-journal.webp)
 
 Begin with **Travel Journal**, an illustrated notebook that makes state and local export visible. The existing sample memory is dated December 24. Add the earlier December 23 memory, and the cards sort chronologically rather than by insertion order. Remove that memory and Undo restores the same record ID and original text. Export returns the sorted record list as local JSON; no account, network sync or service is involved. Empty date and text are rejected rather than creating an empty record. This model demonstrates stable identity, order and reversible local changes.
 
-The gallery groups 25 independent models. Compare Itinerary Order, which preserves four fixed stop records while changing array order and cumulative offsets; Grimoire Bookmark, which restores a page and page-count pair within a document; and Coin Purse, where an abstract denomination exchange conserves total points. The visual language of letterpress borders and gentle gold accents carries through the stationery examples. The SVG geometry controls draw original decorative models and allow inspecting numerical values and patterns; they are not instructions for physical travel, astronomy or practical operations. Browse the real category buttons, search, count and same-origin preview, or use the independent folder directly. Each component has its own state and original runtime.
+The gallery now groups 27 independent models, retaining the 25 original chapters and adding two native, reusable scene-integrated controls. Compare Itinerary Order, which preserves four fixed stop records while changing array order and cumulative offsets; Grimoire Bookmark, which restores a page and page-count pair within a document; and Coin Purse, where an abstract denomination exchange conserves total points. The visual language of letterpress borders and gentle gold accents carries through the stationery examples. The SVG geometry controls draw original decorative models and allow inspecting numerical values and patterns; they are not instructions for physical travel, astronomy or practical operations. Browse the real category buttons, search, count and same-origin preview, or use the independent folder directly. Each component has its own state and original runtime.
 
-Original illustrations frame the live model but never act as input validation. The source is intended for learning local state, native form behavior, selection, arithmetic, constraint handling, SVG geometry, and explicit local export. Numerical examples are fictional date, token and geometry models; they are not actual routes, bearings, travel safety, survival resource plans, astronomy or financial advice.
+The earlier 26 original generated illustrations remain intact; the two new components add original authored local SVG cartography and a paired inn scene. Original illustrations frame the live model but never act as input validation. The source is intended for learning local state, native form behavior, selection, arithmetic, constraint handling, SVG geometry, and explicit local export. Numerical examples are fictional date, token and geometry models; they are not actual routes, bearings, travel safety, survival resource plans, astronomy or financial advice.
 
 ## Run locally and integrate
 
