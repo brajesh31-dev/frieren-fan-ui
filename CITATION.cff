@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you reference the original software, cite the exact revision."
+title: "Frieren Fan UI — Quiet Journey Journal"
+type: software
+authors:
+  - name: Tech Dev Club
+version: 0.1.0
+repository-code: "https://github.com/brajesh31-dev/frieren-fan-ui"
+url: "https://brajesh31-dev.github.io/frieren-fan-ui/"
+license: MIT
+abstract: "Unofficial local software. MIT excludes underlying anime property and fan illustrations."
