@@ -1,0 +1,21 @@
+{
+  "component": "supply-shares",
+  "title": "Supply Shares",
+  "description": "Set24 tokens and4 travelers; summary24 ÷ 4 = 6 R 0 and 4 cards. Restore17/3 shows2 remaining. Zero tokens yields zero quotient.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#tokens",
+      "value": "24"
+    },
+    {
+      "kind": "value",
+      "selector": "#people",
+      "value": "4"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "24 ÷ 4 = 6 R 0"
+  }
+}
