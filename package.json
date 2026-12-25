@@ -35,7 +35,16 @@
     "camp-clock",
     "spellbook-lettering",
     "memory-pairs",
-    "river-crossing"
+    "river-crossing",
+    "catalog.json",
+    "docs",
+    "SECURITY.md",
+    "SUPPORT.md",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "CITATION.cff"
   ],
   "repository": {
     "type": "git",
@@ -48,5 +57,15 @@
     "travel-models",
     "geometry",
     "accessibility"
-  ]
+  ],
+  "private": true,
+  "scripts": {
+    "test": "node tools/verify-premium-contracts.cjs",
+    "test:docs": "node tools/verify-doc-links.cjs",
+    "test:security": "node tools/verify-security.cjs",
+    "test:browser": "node tools/verify-all.cjs",
+    "test:examples": "node tools/test-premium-examples.cjs",
+    "test:pack": "bash tools/verify-pack.sh",
+    "pack:code-only": "node tools/stage-code-packages.cjs"
+  }
 }
