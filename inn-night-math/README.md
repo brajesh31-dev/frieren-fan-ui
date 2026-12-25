@@ -44,10 +44,10 @@ npm pack ./inn-night-math --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-frieren-inn-night-math-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+The [public code-only package](https://github.com/users/brajesh31-dev/packages/npm/package/frieren-inn-night-math) was independently verified at v0.1.0. With your authorized GitHub Packages session, install the exact version:
 
 ```sh
 npm install @brajesh31-dev/frieren-inn-night-math@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+This registry version was published and integrity-verified by the [actual package workflow](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51764833081). The [code-only release attachments](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.1.0) also provide neutral archives and SHA256SUMS; the automatically generated illustrated repository source archives are not code-only. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
