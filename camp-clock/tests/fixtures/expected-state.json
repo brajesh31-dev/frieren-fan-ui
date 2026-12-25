@@ -1,0 +1,5 @@
+{
+  "component": "camp-clock",
+  "selector": "#readout",
+  "text": "23:15 · previous day"
+}
