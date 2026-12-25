@@ -1,0 +1,5 @@
+# Two impressions: art and choreography
+
+The two original drawings represent a single fictional landscape, with identical horizon, bridge, house and tree geometry. Night uses cool slate-blue, river gray and star marks; day uses warm ochre and sage. The moving split is tied directly to the same bounded number that powers status text and preset selection. It reveals real parts of the second SVG rather than fading a decorative overlay. Window lights, birds and stars change in the illustrations without introducing arbitrary movement or automatic playback.
+
+The short clip and seam easing emphasizes the selected boundary during direct manipulation. Disabling the effect under reduced motion preserves the final rendered state. Typography and paper texture match the library's quiet travel-journal atmosphere. The static gallery illustration uses the same original setting with a fixed split, while the running component renders its own two vector layers. No copied art or sound belongs to this edition.
