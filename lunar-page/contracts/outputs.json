@@ -1,0 +1,32 @@
+{
+  "component": "lunar-page",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "moon",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "light",
+      "tag": "path",
+      "attributes": {}
+    },
+    {
+      "id": "lit",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
