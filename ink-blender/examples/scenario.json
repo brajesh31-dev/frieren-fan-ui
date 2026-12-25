@@ -1,0 +1,26 @@
+{
+  "component": "ink-blender",
+  "title": "Ink Blender",
+  "description": "Set black, white, ratio50; display #808080. Swap maintains equivalent mix; export JSON mix lowercase #808080. Check ratio endpoints exactly match input colors.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#a",
+      "value": "#000000"
+    },
+    {
+      "kind": "value",
+      "selector": "#b",
+      "value": "#ffffff"
+    },
+    {
+      "kind": "value",
+      "selector": "#ratio",
+      "value": "50"
+    }
+  ],
+  "expected": {
+    "selector": "#hex",
+    "text": "#808080"
+  }
+}
