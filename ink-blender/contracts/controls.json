@@ -1,0 +1,43 @@
+{
+  "component": "ink-blender",
+  "controls": [
+    {
+      "id": "a",
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#657f71"
+      }
+    },
+    {
+      "id": "b",
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#bca26a"
+      }
+    },
+    {
+      "id": "ratio",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "100",
+        "value": "50"
+      }
+    },
+    {
+      "id": "swap",
+      "tag": "button",
+      "attributes": {},
+      "label": "Swap ink and ratio"
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Export blend"
+    }
+  ]
+}
