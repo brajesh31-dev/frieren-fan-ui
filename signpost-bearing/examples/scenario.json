@@ -1,0 +1,15 @@
+{
+  "component": "signpost-bearing",
+  "title": "Signpost Bearing",
+  "description": "At45° NE select Reverse to225° SW; North resets0 and transform rotate(0 130 130). Try degree359 to see nearest N.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#reverse"
+    }
+  ],
+  "expected": {
+    "selector": "#direction",
+    "text": "225° · SW"
+  }
+}
