@@ -1,0 +1,19 @@
+{
+  "component": "memory-pairs",
+  "title": "Memory Pairs",
+  "description": "Activate Card1 then Card4 (Leaf pair), result1/4 pairs · 1 attempts. Reveal mismatched Card2/3, close and inspect controls reenabled; reset restores zero.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Card 1"
+    },
+    {
+      "kind": "named",
+      "selector": "Card 4"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "1/4 pairs · 1 attempts"
+  }
+}
