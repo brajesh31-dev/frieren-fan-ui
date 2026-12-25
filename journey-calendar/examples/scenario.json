@@ -1,0 +1,21 @@
+{
+  "component": "journey-calendar",
+  "title": "Journey Calendar",
+  "description": "Baseline 2026-12-28 plus7 yields2027-01-04. Set 2028-03-01 and -1 days to get 2028-02-29. Restore sample returns original values.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#day",
+      "value": "2028-03-01"
+    },
+    {
+      "kind": "value",
+      "selector": "#days",
+      "value": "-1"
+    }
+  ],
+  "expected": {
+    "selector": "#arrival",
+    "text": "2028-02-29"
+  }
+}
