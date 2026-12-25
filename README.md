@@ -25,9 +25,9 @@ The underlying anime property and character names remain with their rights holde
 
 ## Expansion edition: two new reusable chapters
 
-The next edition preserves every original chapter and adds two independent native custom elements. [Trail Weave](trail-weave/README.md) enables manually selecting connected graph stops on original vector cartography, validates unique paths and a budget, and supports undo/reset. [Moonlit Panel Compare](moonlit-panel-compare/README.md) uses a native range and direct pointer drag to control an actual clip boundary between original vector impressions. Both expose typed APIs, namespaced shadow parts, two-instance examples, and model/browser tests.
+The published v0.2.0 edition preserves every original chapter and adds two independent native custom elements. [Trail Weave](trail-weave/README.md) enables manually selecting connected graph stops on original vector cartography, validates unique paths and a budget, and supports undo/reset. [Moonlit Panel Compare](moonlit-panel-compare/README.md) uses a native range and direct pointer drag to control an actual clip boundary between original vector impressions. Both expose typed APIs, namespaced shadow parts, two-instance examples, and model/browser tests.
 
-Their code-only GitHub Packages v0.1.0 and umbrella v0.2.0 are release candidates until the hosted gates verify publication and public visibility. The existing 25 individual registry versions remain v0.1.0 and are not overwritten. After hosted publication and visibility verification, the new install commands will be:
+The [v0.2.0 code-only release](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.2.0) and [registry publication](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769650481) succeeded. Both new independent packages are v0.1.0; the umbrella covering all 27 controls is v0.2.0. All 28 package names are visible in the [public package listing](https://github.com/brajesh31-dev?tab=packages&visibility=public&q=frieren-). The existing 25 individual registry versions remain v0.1.0 and were not overwritten. Install with an authorized GitHub Packages registry session:
 
 ```sh
 npm install @brajesh31-dev/frieren-trail-weave@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
@@ -35,7 +35,7 @@ npm install @brajesh31-dev/frieren-moonlit-panel-compare@0.1.0 --registry=https:
 npm install @brajesh31-dev/frieren-fan-ui@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
- The release plan stages all current archives for verification but selects only the new component archives and new umbrella version for publishing.
+The release plan stages all current archives for verification but selects only the three new package versions for publication; v0.2.0 release assets include those three code-only archives plus SHA256SUMS and packages.json. The original 26 published v0.1.0 artifacts remain immutable.
 
 ## Explore the quiet journey journal
 
@@ -63,16 +63,16 @@ Illustrated source packages are private npm manifests to avoid accidental regist
 
 ```sh
 npm pack . --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-frieren-fan-ui-0.1.0.tgz --ignore-scripts
+npm install --offline ./brajesh31-dev-frieren-fan-ui-0.2.0.tgz --ignore-scripts
 ```
 
-For original-software distribution, published code-only v0.1.0 substitutes neutral SVG decoration for fan WebP, retains original license exclusions, and has validated offline archives. Install the [public umbrella package](https://github.com/users/brajesh31-dev/packages/npm/package/frieren-fan-ui) with your authorized GitHub Packages registry session:
+For original-software distribution, published code-only v0.2.0 substitutes neutral SVG decoration for fan WebP, retains original software vector art and license exclusions, and has validated offline archives. Install the [public umbrella package](https://github.com/users/brajesh31-dev/packages/npm/package/frieren-fan-ui) with your authorized GitHub Packages registry session:
 
 ```sh
-npm install @brajesh31-dev/frieren-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/frieren-fan-ui@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-All 25 standalone controls and one umbrella were published and integrity-verified at v0.1.0 in the [successful registry publishing run](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51764833081); public visibility was independently confirmed. Each component below has an exact independent package name, install command and local guide. The [verified release](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.1.0) also contains neutral tarballs and checksums; GitHub's automatic source archives remain illustrated source, not code-only distributions. No public npm registry publication is instructed.
+All 25 standalone controls and one umbrella were published and integrity-verified at v0.1.0 in the [successful registry publishing run](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51764833081); public visibility was independently confirmed. The original 25 independent controls retain their exact v0.1.0 install commands and local guides. The two new public packages are linked in the expansion section. The [original verified release](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.1.0) and [v0.2.0 incremental release](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.2.0) contain neutral tarballs and checksums; GitHub's automatic source archives remain illustrated source, not code-only distributions. No public npm registry publication is instructed.
 
 ## Component catalog
 
@@ -404,7 +404,7 @@ npm run test:pack
 node tools/stage-code-packages.cjs dist/code-only
 ```
 
-The original actual browser suite tests 25 controls and gallery at 930, 390 and 320 CSS pixels. The independent example suite checks each real iframe at all three widths, including reduced motion. Static contracts and local package installation exercise file integrity, not runtime browser behavior. The neutral stage and Pages artifact require their own browser checks. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
+The legacy browser suite preserves tests for all 25 original controls and the gallery at 930, 390 and 320 CSS pixels. The independent example suite exercises all 27 controls at the same three widths, including reduced motion and the two new native custom elements. Static contracts and local package installation exercise file integrity, not runtime browser behavior. The neutral stage and Pages artifact require their own browser checks. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
 
 ## Accessibility and design
 
@@ -416,13 +416,13 @@ All production components are dependency-free and local. They do not send data e
 
 The development-only browser runtime is locked and audited. Retain automated security alerts, legitimate security update proposals and private vulnerability reporting wherever available. The repository preference for a maintained main history is not a reason to weaken protections. The scheduled read-only audit complements, not replaces, real security remediation.
 
-GitHub Pages deployment is gated by source, offline archive, neutral staged and built artifact verification. Release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication. The v0.1.0 release and all 26 public package versions have been independently verified; future releases still require actual QA and registry verification. Visibility and billing are separate account-level facts. Package distribution must not include fan raster art. Official anime IP remains excluded.
+GitHub Pages deployment is gated by source, offline archive, neutral staged and built artifact verification. Release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication. The v0.1.0 and v0.2.0 releases have been independently verified. The registry now has 28 distinct public package names and 29 verified versions, counting the two umbrella versions; future releases still require actual QA and registry verification. Visibility and billing are separate account-level facts. Package distribution must not include fan raster art. Official anime IP remains excluded.
 
 ## Search discovery and verified deployment
 
-The [live gallery](https://brajesh31-dev.github.io/frieren-fan-ui/) declares the canonical Pages URL, accurate description and Open Graph/Twitter fields. The preview is the existing original unofficial illustration. The Pages artifact generates [sitemap.xml](https://brajesh31-dev.github.io/frieren-fan-ui/sitemap.xml) from the component catalog: 26 unique URLs, root plus each independently usable panel. Both preview metadata and sitemap were checked in the deployed browser. These fields describe an unofficial source project, not an officially licensed anime product or verified search ranking.
+The [live gallery](https://brajesh31-dev.github.io/frieren-fan-ui/) declares the canonical Pages URL, accurate description and Open Graph/Twitter fields. The preview is the existing original unofficial illustration. The Pages artifact generates [sitemap.xml](https://brajesh31-dev.github.io/frieren-fan-ui/sitemap.xml) from the component catalog: 28 unique URLs, root plus each independently usable panel. The updated catalog-generated artifact passed hosted verification, and the deployed gallery displays all 27 controls. These fields describe an unofficial source project, not an officially licensed anime product or verified search ranking.
 
-The [source, example, neutral code-only and built artifact verification workflow](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51764335740) and [locked security review](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51764335678) passed. The original 25 control behaviors and artwork are preserved. The code-only root removes live canonical and sharing metadata, replaces its description with neutral package information, and omits original raster artwork. Future versions must repeat browser and archive verification; a static test or local package alone cannot establish deployment or publication.
+The [source, example, neutral code-only and built artifact verification workflow](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769163611) and [locked security review](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769163616) passed. The original 25 control behaviors and artwork are preserved. The code-only root removes live canonical and sharing metadata, replaces its description with neutral package information, and omits original raster artwork. Future versions must repeat browser and archive verification; a static test or local package alone cannot establish deployment or publication.
 
 ## Developer documentation
 
