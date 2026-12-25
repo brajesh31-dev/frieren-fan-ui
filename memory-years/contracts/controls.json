@@ -1,0 +1,81 @@
+{
+  "component": "memory-years",
+  "controls": [
+    {
+      "id": "era",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "All",
+          "label": "All",
+          "selected": false
+        },
+        {
+          "value": "Earlier",
+          "label": "Earlier",
+          "selected": false
+        },
+        {
+          "value": "Later",
+          "label": "Later",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Meadow",
+          "label": "Meadow",
+          "selected": false
+        },
+        {
+          "value": "Village",
+          "label": "Village",
+          "selected": false
+        },
+        {
+          "value": "Inn",
+          "label": "Inn",
+          "selected": false
+        },
+        {
+          "value": "Lake",
+          "label": "Lake",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Lake",
+          "label": "Lake",
+          "selected": false
+        },
+        {
+          "value": "Inn",
+          "label": "Inn",
+          "selected": false
+        },
+        {
+          "value": "Village",
+          "label": "Village",
+          "selected": false
+        },
+        {
+          "value": "Meadow",
+          "label": "Meadow",
+          "selected": false
+        }
+      ]
+    }
+  ]
+}
