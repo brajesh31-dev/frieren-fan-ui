@@ -1,0 +1,12 @@
+{
+  "component": "lunar-page",
+  "controlDefaults": {
+    "phase": {
+      "type": "range",
+      "min": "0",
+      "max": "100",
+      "value": "25"
+    }
+  },
+  "stateDescription": "Normalized phase0–1 uses cosine f=(1−cos(2πp))/2. At phase0/100 unlit shape, 50 full circle, intermediate decorative arcs. Text reports percent with one decimal."
+}
