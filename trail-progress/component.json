@@ -1,0 +1,17 @@
+{
+  "slug": "trail-progress",
+  "title": "Trail Progress",
+  "category": "Journey maps",
+  "description": "Move a marker along a fictional polyline by actual proportional segment length and inspect traveled and remaining units.",
+  "package": "@brajesh31-dev/frieren-trail-progress",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "trail-progress.css",
+  "script": "trail-progress.js",
+  "art": "assets/trail-progress.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
