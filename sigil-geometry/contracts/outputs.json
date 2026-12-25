@@ -1,0 +1,32 @@
+{
+  "component": "sigil-geometry",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "sigil",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "lines",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "points",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
