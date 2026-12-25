@@ -1,0 +1,11 @@
+{
+  "component": "trader-inventory",
+  "controlDefaults": {
+    "category": {},
+    "order": {},
+    "available": {
+      "type": "checkbox"
+    }
+  },
+  "stateDescription": "Four fictional stationery records have fixed maximum stock. Filter category and availability, sort by count or name; reserve decrements only available item, release increments only below initial max."
+}
