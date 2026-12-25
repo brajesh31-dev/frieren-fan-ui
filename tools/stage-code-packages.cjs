@@ -24,6 +24,10 @@ function copy(relative){
  if(/\.(html|css|js|cjs|json|md|ts)$/i.test(relative)){
    let content=fs.readFileSync(from,'utf8');
    content=content.replace(/\.webp\b/g,'.svg').replaceAll("img.alt='Original fan-inspired '+ch[1]+' illustration'","img.alt='Neutral geometric '+ch[1]+' code-only decoration'").replace(/Unofficial original fan-inspired peaceful mountain journey featuring three fully clothed teammates/ig,'Neutral geometric journey journal code-only decoration').replace(/Original unofficial ([^\n<>"]+?) (?:illustration|journey scene)/g,'Neutral geometric $1 code-only decoration').replace(/Original fan-inspired illustration · Unofficial journey memoir scene/g,'Neutral geometric decoration · Code-only edition').replace(/Original fan-inspired ([^"']+) illustration/g,'Neutral decorative $1 placeholder').replace(/original fan-inspired illustration/ig,'neutral code-only illustration').replace(/original fan-inspired journey memoir scene/ig,'neutral geometric code-only decoration');
+   if(relative==='index.html'){
+      // Neutral offline archives must not request the live gallery's artwork or advertise its public canonical URL.
+      content=content.replace(/<link rel="canonical"[^>]*>/g,'').replace(/<meta (?:property="og:[^"]+"|name="twitter:[^"]+")[^>]*>/g,'').replace(/<meta name="description"[^>]*>/g,'<meta name="description" content="25 independent interactive journey records and decorative puzzles with neutral code-only artwork.">');
+   }
    if(path.basename(relative)==='package.json'){
       const p=JSON.parse(content);assert.ok(p.name.startsWith('@brajesh31-dev/'));delete p.private;
       p.publishConfig={registry:'https://npm.pkg.github.com'};p.repository={...(p.repository||{}),type:'git',url:'https://github.com/brajesh31-dev/frieren-fan-ui.git'};
