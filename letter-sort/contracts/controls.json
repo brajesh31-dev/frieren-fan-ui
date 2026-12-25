@@ -1,0 +1,66 @@
+{
+  "component": "letter-sort",
+  "controls": [
+    {
+      "id": "letter",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Meadow note",
+          "label": "Meadow note",
+          "selected": false
+        },
+        {
+          "value": "Library request",
+          "label": "Library request",
+          "selected": false
+        },
+        {
+          "value": "Inn greeting",
+          "label": "Inn greeting",
+          "selected": false
+        },
+        {
+          "value": "Lake postcard",
+          "label": "Lake postcard",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "folder",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "North",
+          "label": "North",
+          "selected": false
+        },
+        {
+          "value": "South",
+          "label": "South",
+          "selected": false
+        },
+        {
+          "value": "Archive",
+          "label": "Archive",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "file",
+      "tag": "button",
+      "attributes": {},
+      "label": "File letter"
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo filing"
+    }
+  ]
+}
