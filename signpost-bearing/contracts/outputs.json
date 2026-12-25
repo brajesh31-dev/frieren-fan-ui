@@ -1,0 +1,27 @@
+{
+  "component": "signpost-bearing",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "needle",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "direction",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
