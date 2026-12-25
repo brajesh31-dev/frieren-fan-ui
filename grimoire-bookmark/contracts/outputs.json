@@ -1,0 +1,39 @@
+{
+  "component": "grimoire-bookmark",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "ribbon",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "reading",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "meter",
+      "tag": "progress",
+      "attributes": {
+        "max": "1"
+      }
+    },
+    {
+      "id": "remaining",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
