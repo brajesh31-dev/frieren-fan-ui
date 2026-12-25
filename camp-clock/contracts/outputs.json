@@ -1,0 +1,37 @@
+{
+  "component": "camp-clock",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "ticks",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "hour",
+      "tag": "line",
+      "attributes": {}
+    },
+    {
+      "id": "minute",
+      "tag": "line",
+      "attributes": {}
+    },
+    {
+      "id": "readout",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
