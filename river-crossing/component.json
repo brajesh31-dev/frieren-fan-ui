@@ -1,0 +1,17 @@
+{
+  "slug": "river-crossing",
+  "title": "River Crossing",
+  "category": "Journey maps",
+  "description": "Find the next fictional ferry departure in a model timetable and calculate the wait and arrival, wrapping correctly at midnight.",
+  "package": "@brajesh31-dev/frieren-river-crossing",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "river-crossing.css",
+  "script": "river-crossing.js",
+  "art": "assets/river-crossing.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
