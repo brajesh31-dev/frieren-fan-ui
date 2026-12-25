@@ -1,0 +1,32 @@
+{
+  "component": "star-links",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "sky",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "links",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "stars",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
