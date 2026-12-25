@@ -1,0 +1,5 @@
+{
+  "component": "memory-years",
+  "selector": "#span",
+  "text": "20 years between memories"
+}
