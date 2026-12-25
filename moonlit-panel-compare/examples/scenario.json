@@ -1,0 +1,1 @@
+{"component":"moonlit-panel-compare","title":"Moonlit Panel Compare","description":"Reveal moonlight completely on the first panel; the independently configured second stays 75.","actions":[{"kind":"click","selector":"#run"}],"expected":{"first":100,"second":75}}
