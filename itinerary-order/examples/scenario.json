@@ -1,0 +1,15 @@
+{
+  "component": "itinerary-order",
+  "title": "Itinerary Order",
+  "description": "Select Later Village to move Forest inn first, preserving10 days; export lists Village second. Undo restores Village first and previous day offsets.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Later Village"
+    }
+  ],
+  "expected": {
+    "selector": "#stops h3:first-child",
+    "text": "Forest inn"
+  }
+}
