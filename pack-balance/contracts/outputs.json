@@ -1,0 +1,37 @@
+{
+  "component": "pack-balance",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "beam",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "left",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "right",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "result",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
