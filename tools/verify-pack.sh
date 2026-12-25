@@ -14,7 +14,13 @@ for TARGET in . $(node -e 'const fs=require("node:fs");for(const f of require(".
   test -f "$INSTALL/node_modules/$NAME/package.json"
   if [[ "$TARGET" != "." ]]; then
     for FILE in index.html "$TARGET.js" "$TARGET.css" README.md LICENSE; do test -f "$INSTALL/node_modules/$NAME/$FILE"; done
-    test "$(find "$INSTALL/node_modules/$NAME/assets" -name '*.webp' | wc -l)" -ge 1
+    ASSET="$(node -p 'require(process.argv[1]).art' "$ROOT/$TARGET/component.json")"
+    test -f "$INSTALL/node_modules/$NAME/$ASSET"
+    if [[ "$TARGET" == "trail-weave" || "$TARGET" == "moonlit-panel-compare" ]]; then
+      [[ "$ASSET" == *.svg ]]
+    else
+      test "$(find "$INSTALL/node_modules/$NAME/assets" -name '*.webp' | wc -l)" -ge 1
+    fi
   else
     for COMP in $(node -e 'const fs=require("node:fs");for(const f of require("./package.json").files)if(fs.existsSync(f+"/package.json"))console.log(f)'); do test -f "$INSTALL/node_modules/$NAME/$COMP/index.html"; done
   fi
