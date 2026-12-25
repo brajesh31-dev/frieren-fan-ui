@@ -1,0 +1,82 @@
+{
+  "component": "pathfinder-map",
+  "controls": [
+    {
+      "id": "start",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Inn",
+          "label": "Inn",
+          "selected": false
+        },
+        {
+          "value": "Forest",
+          "label": "Forest",
+          "selected": false
+        },
+        {
+          "value": "Bridge",
+          "label": "Bridge",
+          "selected": false
+        },
+        {
+          "value": "Town",
+          "label": "Town",
+          "selected": false
+        },
+        {
+          "value": "Lake",
+          "label": "Lake",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Town",
+          "label": "Town",
+          "selected": false
+        },
+        {
+          "value": "Lake",
+          "label": "Lake",
+          "selected": false
+        },
+        {
+          "value": "Inn",
+          "label": "Inn",
+          "selected": false
+        },
+        {
+          "value": "Forest",
+          "label": "Forest",
+          "selected": false
+        },
+        {
+          "value": "Bridge",
+          "label": "Bridge",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "closed",
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox"
+      }
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restore journey"
+    }
+  ]
+}
