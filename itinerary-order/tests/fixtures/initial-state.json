@@ -1,0 +1,9 @@
+{
+  "component": "itinerary-order",
+  "controlDefaults": {
+    "undo": {},
+    "reset": {},
+    "save": {}
+  },
+  "stateDescription": "Four fixed stop records carry their days (2,3,1,4). Adjacent move snapshots order; cumulative offsets recomputed each draw and total remains10. Undo restores previous order, Reset reinstates initial."
+}
