@@ -38,6 +38,7 @@ jobs:
           node tools/stage-code-packages.cjs dist/code-only
           node tools/verify-edition-browser.cjs dist/code-only/staged
           EXAMPLE_ROOT="$PWD/dist/code-only/staged" node tools/test-premium-examples.cjs
+          node tools/select-release-archives.cjs dist/code-only/archives dist/code-only/release-archives
       - name: Assemble and verify gallery artifact
         run: |
           node tools/build-pages.cjs _site
