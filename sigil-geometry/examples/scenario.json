@@ -1,0 +1,21 @@
+{
+  "component": "sigil-geometry",
+  "title": "Sigil Geometry",
+  "description": "Set n10 and step4; 10 POINTS · STEP 4 and 10 line nodes. Export SVG contains actual line geometry; change n to5 and see step cap4.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#n",
+      "value": "10"
+    },
+    {
+      "kind": "value",
+      "selector": "#step",
+      "value": "4"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "10 POINTS · STEP 4"
+  }
+}
