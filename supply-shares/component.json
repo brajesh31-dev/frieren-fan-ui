@@ -1,0 +1,17 @@
+{
+  "slug": "supply-shares",
+  "title": "Supply Shares",
+  "category": "Expedition desk",
+  "description": "Divide fictional paper supply tokens equally between a selected number of travelers and show indivisible remainders.",
+  "package": "@brajesh31-dev/frieren-supply-shares",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "supply-shares.css",
+  "script": "supply-shares.js",
+  "art": "assets/supply-shares.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
