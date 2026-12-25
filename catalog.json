@@ -426,6 +426,40 @@
       "contracts": "contracts/controls.json",
       "browserTest": "tests/example.cjs",
       "staticTest": "tests/contract.test.cjs"
+    },
+    {
+      "slug": "trail-weave",
+      "title": "Trail Weave",
+      "category": "Journey maps",
+      "description": "Assemble a budgeted journey ribbon through connected illustrated stops, then undo, reset or inspect the remaining fictional units.",
+      "package": "@brajesh31-dev/frieren-trail-weave",
+      "version": "0.1.0",
+      "entry": "index.html",
+      "style": "trail-weave.css",
+      "script": "trail-weave.js",
+      "art": "assets/trail-weave.svg",
+      "example": "examples/index.html",
+      "exampleScenario": "examples/scenario.json",
+      "contracts": "contracts/controls.json",
+      "browserTest": "tests/example.cjs",
+      "staticTest": "tests/contract.test.cjs"
+    },
+    {
+      "slug": "moonlit-panel-compare",
+      "title": "Moonlit Panel Compare",
+      "category": "Spellbook studio",
+      "description": "Compare two original illustrated impressions of the same fictional inn with an adjustable moonlight reveal and independent preset controls.",
+      "package": "@brajesh31-dev/frieren-moonlit-panel-compare",
+      "version": "0.1.0",
+      "entry": "index.html",
+      "style": "moonlit-panel-compare.css",
+      "script": "moonlit-panel-compare.js",
+      "art": "assets/moonlit-panel-compare.svg",
+      "example": "examples/index.html",
+      "exampleScenario": "examples/scenario.json",
+      "contracts": "contracts/controls.json",
+      "browserTest": "tests/example.cjs",
+      "staticTest": "tests/contract.test.cjs"
     }
   ]
 }
