@@ -1,0 +1,27 @@
+{
+  "component": "memory-years",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "timeline",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "span",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
