@@ -1,0 +1,21 @@
+{
+  "component": "memory-years",
+  "title": "Memory Years",
+  "description": "Default Meadow/Lake41 years. Select Earlier to display two cards, then second Village for20 years. Flip selections same absolute span.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#era",
+      "value": "Earlier"
+    },
+    {
+      "kind": "value",
+      "selector": "#second",
+      "value": "Village"
+    }
+  ],
+  "expected": {
+    "selector": "#span",
+    "text": "20 years between memories"
+  }
+}
