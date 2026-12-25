@@ -1,0 +1,22 @@
+{
+  "component": "ink-blender",
+  "controlDefaults": {
+    "a": {
+      "type": "color",
+      "value": "#657f71"
+    },
+    "b": {
+      "type": "color",
+      "value": "#bca26a"
+    },
+    "ratio": {
+      "type": "range",
+      "min": "0",
+      "max": "100",
+      "value": "50"
+    },
+    "swap": {},
+    "save": {}
+  },
+  "stateDescription": "Two hex digital inks decoded to RGB channels; ratio0–100 linearly interpolates each encoded channel then rounds to nearest integer. Swap reverses inks and complements ratio, preserving mix."
+}
