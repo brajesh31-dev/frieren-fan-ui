@@ -1,0 +1,37 @@
+{
+  "name": "@brajesh31-dev/frieren-trail-weave",
+  "version": "0.1.0",
+  "description": "Assemble a budgeted journey ribbon through connected illustrated stops, then undo, reset or inspect the remaining fictional units.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "trail-weave.css",
+    "trail-weave.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "API.md",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "trail-weave"
+  },
+  "private": true,
+  "type": "module",
+  "main": "trail-weave.js",
+  "types": "types/component.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/component.d.ts",
+      "import": "./trail-weave.js"
+    }
+  }
+}
