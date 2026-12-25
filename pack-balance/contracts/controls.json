@@ -1,0 +1,37 @@
+{
+  "component": "pack-balance",
+  "controls": [
+    {
+      "id": "a",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "6",
+        "value": "3"
+      }
+    },
+    {
+      "id": "b",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "6",
+        "value": "2"
+      }
+    },
+    {
+      "id": "swap",
+      "tag": "button",
+      "attributes": {},
+      "label": "Swap packs"
+    },
+    {
+      "id": "equal",
+      "tag": "button",
+      "attributes": {},
+      "label": "Equalize"
+    }
+  ]
+}
