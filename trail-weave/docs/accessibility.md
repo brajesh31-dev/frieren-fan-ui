@@ -1,0 +1,7 @@
+# Keyboard, focus and motion
+
+Every map stop is a native button. Tab enters the roving group at the configured origin. Left/up and right/down traverse its stop order, with Home and End moving to the first and last stop. Enter and Space attempt to activate the currently focused stop. A visited or currently unreachable destination remains discoverable with an `aria-disabled` state and descriptive label; activating it is rejected by the model without altering the route.
+
+The current stop uses `aria-current="step"`. A polite live status reports used and remaining units; another status region reports actions and rejections. An ordered list provides a text representation of the selected path, independent from color and the decorative SVG. Undo and Reset are explicit buttons rather than pointer-only gestures. Focus-visible styles use a strong contrasting outline.
+
+The available-stop indicator and selected-edge color transitions are disabled with the system reduced-motion preference. The narrow map layout retains native button hit areas and adjusts the decorative SVG to its rendered proportions. Verify keyboard and pointer behavior at 930, 390, and 320 pixels. The included tests inspect focus and instance isolation rather than only image snapshots.
