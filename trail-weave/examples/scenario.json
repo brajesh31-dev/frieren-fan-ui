@@ -1,0 +1,1 @@
+{"component":"trail-weave","title":"Trail Weave","description":"From Inn choose Bridge then Camp, then measure the connected route. Grove instance remains independent.","actions":[{"kind":"click","selector":"[data-stop=bridge]"},{"kind":"click","selector":"[data-stop=camp]"}],"expected":{"distance":8,"path":["inn","bridge","camp"],"independentDistance":0}}
