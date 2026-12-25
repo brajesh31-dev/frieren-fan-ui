@@ -1,0 +1,21 @@
+{
+  "component": "river-crossing",
+  "title": "River Crossing",
+  "description": "Baseline15:15 yields16:00 wait45 arrive16:30. Set22:00 and duration45; result Depart 08:00 +1 day · wait 600 min · arrive 08:45 +1 day.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#time",
+      "value": "22:00"
+    },
+    {
+      "kind": "value",
+      "selector": "#duration",
+      "value": "45"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "Depart 08:00 +1 day · wait 600 min · arrive 08:45 +1 day"
+  }
+}
