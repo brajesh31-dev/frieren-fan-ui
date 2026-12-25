@@ -1,0 +1,17 @@
+{
+  "slug": "itinerary-order",
+  "title": "Itinerary Order",
+  "category": "Journey records",
+  "description": "Arrange fictional itinerary cards using explicit earlier/later controls, recalculate arrival offsets and undo reorders.",
+  "package": "@brajesh31-dev/frieren-itinerary-order",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "itinerary-order.css",
+  "script": "itinerary-order.js",
+  "art": "assets/itinerary-order.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
