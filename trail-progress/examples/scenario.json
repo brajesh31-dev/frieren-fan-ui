@@ -1,0 +1,15 @@
+{
+  "component": "trail-progress",
+  "title": "Trail Progress",
+  "description": "Select End to show100% COMPLETE; marker x300 and remaining0.0. Start returns marker y180 and percentage0. Intermediate values follow proportional segment lengths.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#end"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "100% COMPLETE"
+  }
+}
