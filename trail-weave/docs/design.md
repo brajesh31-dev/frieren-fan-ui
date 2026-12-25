@@ -1,0 +1,5 @@
+# Map and ribbon design
+
+The illustrated map evokes a fictional travel diary, using layered green mountain shapes, a meandering blue-gray river, thin ink trees, and light paper labels. The selected branch is rendered as a solid path, while untraveled graph edges remain dashed so that a route's structure is always visible. The selection is not a shortest-path visualization: a reader manually assembles a route under a budget, including optional detours.
+
+Distance, the ordered paper ribbon, node availability and undo are derived from the model and exposed separately from the map's ornamental mountains and trees. Green labels indicate visited nodes; the golden current location is marked with text and an ARIA current-step state, and unavailable options retain descriptive labels, so selection does not rely exclusively on color. The independent snapshot and tests protect that relationship between interaction, meaning and motion. All vector geometry was authored in this project without reference images or franchise art. Sound is absent.
