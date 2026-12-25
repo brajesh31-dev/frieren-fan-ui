@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/frieren-fan-ui",
-  "version": "0.1.0",
-  "description": "25 original functional journey memoir components inspired by Frieren, unofficial fan UI.",
+  "version": "0.2.0",
+  "description": "27 independently functioning journey memoir controls, including two isolated native Web Components, unofficial fan UI.",
   "license": "MIT",
   "files": [
     "index.html",
@@ -44,7 +44,9 @@
     "CODE_OF_CONDUCT.md",
     "NOTICE.md",
     "CHANGELOG.md",
-    "CITATION.cff"
+    "CITATION.cff",
+    "trail-weave",
+    "moonlit-panel-compare"
   ],
   "repository": {
     "type": "git",
