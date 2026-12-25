@@ -1,0 +1,19 @@
+{
+  "component": "supply-shares",
+  "controlDefaults": {
+    "tokens": {
+      "type": "range",
+      "min": "0",
+      "max": "36",
+      "value": "17"
+    },
+    "people": {
+      "type": "range",
+      "min": "1",
+      "max": "6",
+      "value": "3"
+    },
+    "reset": {}
+  },
+  "stateDescription": "Whole number tokens0–36 divided by travelers1–6; each receives floor(n/k), remainder n mod k. Rendered token counts correspond to quotient and unallocated remainder."
+}
