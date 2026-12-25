@@ -1,0 +1,9 @@
+{
+  "component": "memory-years",
+  "controlDefaults": {
+    "era": {},
+    "first": {},
+    "second": {}
+  },
+  "stateDescription": "Four invented timeline events at relative years -32,-12,+4,+9. Era filter controls card visibility but does not alter comparison choices. Elapsed span uses absolute difference."
+}
