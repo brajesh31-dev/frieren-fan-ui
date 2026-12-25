@@ -1,0 +1,18 @@
+{
+  "component": "river-crossing",
+  "controlDefaults": {
+    "time": {
+      "type": "time",
+      "value": "15:15"
+    },
+    "duration": {
+      "type": "range",
+      "min": "10",
+      "max": "60",
+      "step": "5",
+      "value": "30"
+    },
+    "reset": {}
+  },
+  "stateDescription": "Four invented departure minutes 08:00,12:00,16:00,20:00; selects first not earlier than sample time or next-day first. Wait difference and arrival add illustrative duration; formatter labels next day."
+}
