@@ -1,0 +1,15 @@
+{
+  "component": "lunar-page",
+  "title": "Lunar Page",
+  "description": "Activate Full to show100.0% illuminated, New to0.0 and empty light path. Quarter is50.0. Fixed phase actions are native named buttons.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Full"
+    }
+  ],
+  "expected": {
+    "selector": "#lit",
+    "text": "100.0% illuminated"
+  }
+}
