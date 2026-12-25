@@ -1,0 +1,17 @@
+{
+  "component": "coin-purse",
+  "controls": [
+    {
+      "id": "break",
+      "tag": "button",
+      "attributes": {},
+      "label": "Exchange ten for two fives"
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "attributes": {},
+      "label": "Empty purse"
+    }
+  ]
+}
