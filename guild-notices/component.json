@@ -1,0 +1,17 @@
+{
+  "slug": "guild-notices",
+  "title": "Guild Notices",
+  "category": "Journey records",
+  "description": "Search a fictional guild notice catalog, make a notice a favorite, and filter the resulting favorites without external actions.",
+  "package": "@brajesh31-dev/frieren-guild-notices",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "guild-notices.css",
+  "script": "guild-notices.js",
+  "art": "assets/guild-notices.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
