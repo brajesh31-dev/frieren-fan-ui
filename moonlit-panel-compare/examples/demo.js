@@ -1,0 +1,2 @@
+import '../moonlit-panel-compare.js';
+const first=document.getElementById('first'),second=document.getElementById('second'),result=document.getElementById('result');document.getElementById('run').addEventListener('click',()=>{first.reveal=100;const pass=first.state.reveal===100&&second.state.reveal===75;result.dataset.pass=String(pass);result.textContent=pass?'PASS: FIRST 100, SECOND 75':'FAIL: independent impressions differ';});
