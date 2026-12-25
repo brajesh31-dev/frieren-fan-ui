@@ -1,0 +1,27 @@
+{
+  "component": "trail-progress",
+  "controls": [
+    {
+      "id": "progress",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "100",
+        "value": "35"
+      }
+    },
+    {
+      "id": "start",
+      "tag": "button",
+      "attributes": {},
+      "label": "Start"
+    },
+    {
+      "id": "end",
+      "tag": "button",
+      "attributes": {},
+      "label": "End"
+    }
+  ]
+}
