@@ -1,0 +1,15 @@
+{
+  "component": "pack-balance",
+  "title": "Pack Balance",
+  "description": "Baseline left3/right2 gives Left +1 tokens. Swap → Right +1; Equalize produces Balanced and horizontal beam. Vary ranges within sample limits.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#swap"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "Right +1 tokens"
+  }
+}
