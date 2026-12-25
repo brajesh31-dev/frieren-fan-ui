@@ -1,0 +1,11 @@
+{
+  "component": "star-links",
+  "controlDefaults": {
+    "from": {},
+    "to": {},
+    "connect": {},
+    "undo": {},
+    "save": {}
+  },
+  "stateDescription": "Five fictional labeled points; connection stores unordered logical pair and rejects self-pair or duplicates in either direction. Undo removes last pair; SVG lines derived from list."
+}
