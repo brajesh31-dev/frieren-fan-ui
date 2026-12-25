@@ -1,0 +1,10 @@
+{
+  "component": "mosaic-rotation",
+  "controlDefaults": {
+    "color": {},
+    "rotate": {},
+    "undo": {},
+    "reset": {}
+  },
+  "stateDescription": "Nine cells use four fixed color indices; initial five noncream. Clockwise rotation remaps positions and preserves color counts. Paint changes selected cell after history snapshot; Undo restores actual prior array."
+}
