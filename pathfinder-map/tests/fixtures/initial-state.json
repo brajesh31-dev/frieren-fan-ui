@@ -1,0 +1,12 @@
+{
+  "component": "pathfinder-map",
+  "controlDefaults": {
+    "start": {},
+    "end": {},
+    "closed": {
+      "type": "checkbox"
+    },
+    "reset": {}
+  },
+  "stateDescription": "Five invented village nodes and six weighted undirected edges form a fixed mathematical story map. The local shortest-distance calculation ignores Bridge edges when the illustrative closure checkbox is selected. A route is text plus highlighted SVG; disconnected result is explicit."
+}
