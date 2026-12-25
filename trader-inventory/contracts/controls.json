@@ -1,0 +1,51 @@
+{
+  "component": "trader-inventory",
+  "controls": [
+    {
+      "id": "category",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "All",
+          "label": "All",
+          "selected": false
+        },
+        {
+          "value": "Paper",
+          "label": "Paper",
+          "selected": false
+        },
+        {
+          "value": "Fabric",
+          "label": "Fabric",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "name",
+          "label": "Name",
+          "selected": false
+        },
+        {
+          "value": "stock",
+          "label": "Stock",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "available",
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox"
+      }
+    }
+  ]
+}
