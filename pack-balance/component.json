@@ -1,0 +1,17 @@
+{
+  "slug": "pack-balance",
+  "title": "Pack Balance",
+  "category": "Expedition desk",
+  "description": "Assign fictional pack tokens within separate capacity limits and compare weights using a live two-pan balance model; no real packing guidance.",
+  "package": "@brajesh31-dev/frieren-pack-balance",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "pack-balance.css",
+  "script": "pack-balance.js",
+  "art": "assets/pack-balance.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
