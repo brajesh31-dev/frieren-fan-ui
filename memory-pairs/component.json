@@ -1,0 +1,17 @@
+{
+  "slug": "memory-pairs",
+  "title": "Memory Pairs",
+  "category": "Puzzle trail",
+  "description": "Reveal matching fictional travel souvenirs, count attempts and keep matched cards; reset the fixed model board.",
+  "package": "@brajesh31-dev/frieren-memory-pairs",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "memory-pairs.css",
+  "script": "memory-pairs.js",
+  "art": "assets/memory-pairs.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
