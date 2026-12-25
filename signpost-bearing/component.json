@@ -1,0 +1,17 @@
+{
+  "slug": "signpost-bearing",
+  "title": "Signpost Bearing",
+  "category": "Journey maps",
+  "description": "Rotate an illustrative compass arrow by degrees and read the corresponding eight-direction label.",
+  "package": "@brajesh31-dev/frieren-signpost-bearing",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "signpost-bearing.css",
+  "script": "signpost-bearing.js",
+  "art": "assets/signpost-bearing.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
