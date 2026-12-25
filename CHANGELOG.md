@@ -10,3 +10,10 @@
 ## 0.1.0 documentation and integration candidate
 
 Preserves all original 25 component runtime files and 26 illustrations. Adds independent manifests, real selectable fixture examples, static contracts, typed selectors, token references, detailed documentation and original-source-only neutral package pathway. No release or registry publication is claimed. Actual browser checks are required before deployment.
+
+## 0.2.0 candidate
+
+- Add Trail Weave and Moonlit Panel Compare as isolated, typed native custom elements.
+- Preserve the original 25 components and their immutable v0.1.0 registry publications.
+- Verify the enlarged gallery, independent interaction fixtures, SVG art and exact release selection.
+- Publication is pending successful hosted checks.
