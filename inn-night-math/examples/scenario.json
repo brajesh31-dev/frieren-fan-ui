@@ -1,0 +1,21 @@
+{
+  "component": "inn-night-math",
+  "title": "Inn Night Math",
+  "description": "Set nights4 and rate18 with2 rooms; total144 points. Compare base72, change room count to see proportional difference.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#nights",
+      "value": "4"
+    },
+    {
+      "kind": "value",
+      "selector": "#rate",
+      "value": "18"
+    }
+  ],
+  "expected": {
+    "selector": "#total",
+    "text": "144 points"
+  }
+}
