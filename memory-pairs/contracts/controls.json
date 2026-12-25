@@ -1,0 +1,17 @@
+{
+  "component": "memory-pairs",
+  "controls": [
+    {
+      "id": "hide",
+      "tag": "button",
+      "attributes": {},
+      "label": "Close mismatched pair"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restart puzzle"
+    }
+  ]
+}
