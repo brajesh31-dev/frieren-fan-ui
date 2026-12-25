@@ -1,0 +1,17 @@
+{
+  "slug": "pathfinder-map",
+  "title": "Pathfinder Map",
+  "category": "Journey maps",
+  "description": "Find the shortest modeled route between fictional villages, close a bridge, and inspect the changed SVG path and distance.",
+  "package": "@brajesh31-dev/frieren-pathfinder-map",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "pathfinder-map.css",
+  "script": "pathfinder-map.js",
+  "art": "assets/pathfinder-map.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
