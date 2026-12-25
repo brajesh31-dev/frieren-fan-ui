@@ -1,0 +1,17 @@
+{
+  "slug": "moonlit-panel-compare",
+  "title": "Moonlit Panel Compare",
+  "category": "Spellbook studio",
+  "description": "Compare two original illustrated impressions of the same fictional inn with an adjustable moonlight reveal and independent preset controls.",
+  "package": "@brajesh31-dev/frieren-moonlit-panel-compare",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "moonlit-panel-compare.css",
+  "script": "moonlit-panel-compare.js",
+  "art": "assets/moonlit-panel-compare.svg",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
