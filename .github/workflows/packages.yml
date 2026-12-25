@@ -41,6 +41,7 @@ jobs:
           node tools/stage-code-packages.cjs dist/code-only
           node tools/verify-edition-browser.cjs dist/code-only/staged
           EXAMPLE_ROOT="$PWD/dist/code-only/staged" node tools/test-premium-examples.cjs
+          node tools/select-release-archives.cjs dist/code-only/archives dist/code-only/release-archives
       - name: Publish only to GitHub Packages and verify every version
         env:
           NODE_AUTH_TOKEN: ${{ github.token }}
@@ -50,4 +51,4 @@ jobs:
           NPMRC="$RUNNER_TEMP/frieren-package.npmrc"
           trap 'rm -f "$NPMRC"' EXIT
           printf '%s\n' '@brajesh31-dev:registry=https://npm.pkg.github.com' '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' > "$NPMRC"
-          NPM_CONFIG_USERCONFIG="$NPMRC" node tools/publish-code-packages.cjs dist/code-only/archives
+          NPM_CONFIG_USERCONFIG="$NPMRC" node tools/publish-code-packages.cjs dist/code-only/release-archives
