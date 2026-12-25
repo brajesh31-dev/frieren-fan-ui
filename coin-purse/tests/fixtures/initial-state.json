@@ -1,0 +1,8 @@
+{
+  "component": "coin-purse",
+  "controlDefaults": {
+    "break": {},
+    "clear": {}
+  },
+  "stateDescription": "Denomination counts [2,1,2] for points1,5,10 give27. Per-denomination count capped12. Exchange consumes one ten, adds two fives, conserves points and increases coin count by one."
+}
