@@ -1,0 +1,27 @@
+{
+  "component": "supply-shares",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "shares",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "remainder",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
