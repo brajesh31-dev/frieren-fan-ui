@@ -1,0 +1,10 @@
+{
+  "component": "letter-sort",
+  "controlDefaults": {
+    "letter": {},
+    "folder": {},
+    "file": {},
+    "undo": {}
+  },
+  "stateDescription": "Four invented correspondence labels, three destinations plus Unfiled derived for absent record. Filing same letter to same destination is a no-op; otherwise snapshot then update; Undo restores previous mapping."
+}
