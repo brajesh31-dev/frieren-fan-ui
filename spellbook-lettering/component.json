@@ -1,0 +1,17 @@
+{
+  "slug": "spellbook-lettering",
+  "title": "Spellbook Lettering",
+  "category": "Spellbook studio",
+  "description": "Compose a purely fictional spellbook page with live text size and line spacing; export the exact styling parameters.",
+  "package": "@brajesh31-dev/frieren-spellbook-lettering",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "spellbook-lettering.css",
+  "script": "spellbook-lettering.js",
+  "art": "assets/spellbook-lettering.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
