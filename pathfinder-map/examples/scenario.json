@@ -1,0 +1,15 @@
+{
+  "component": "pathfinder-map",
+  "title": "Pathfinder Map",
+  "description": "Baseline Inn→Bridge→Lake→Town is 6 model units. Close the Bridge to change distance to 10; choose Bridge as endpoint while closed to see No route. Reset restores the baseline.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#closed"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "DISTANCE 10"
+  }
+}
