@@ -1,0 +1,17 @@
+{
+  "slug": "mosaic-rotation",
+  "title": "Mosaic Rotation",
+  "category": "Spellbook studio",
+  "description": "Rotate a decorative 3×3 mosaic by 90 degrees, repaint individual cells, and restore the previous operation.",
+  "package": "@brajesh31-dev/frieren-mosaic-rotation",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "mosaic-rotation.css",
+  "script": "mosaic-rotation.js",
+  "art": "assets/mosaic-rotation.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
