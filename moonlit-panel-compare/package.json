@@ -1,0 +1,37 @@
+{
+  "name": "@brajesh31-dev/frieren-moonlit-panel-compare",
+  "version": "0.1.0",
+  "description": "Compare two original illustrated impressions of the same fictional inn with an adjustable moonlight reveal and independent preset controls.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "moonlit-panel-compare.css",
+    "moonlit-panel-compare.js",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "component.json",
+    "API.md",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/frieren-fan-ui.git",
+    "directory": "moonlit-panel-compare"
+  },
+  "private": true,
+  "type": "module",
+  "main": "moonlit-panel-compare.js",
+  "types": "types/component.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/component.d.ts",
+      "import": "./moonlit-panel-compare.js"
+    }
+  }
+}
