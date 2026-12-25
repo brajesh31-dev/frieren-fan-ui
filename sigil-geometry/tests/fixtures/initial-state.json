@@ -1,0 +1,19 @@
+{
+  "component": "sigil-geometry",
+  "controlDefaults": {
+    "n": {
+      "type": "range",
+      "min": "5",
+      "max": "12",
+      "value": "7"
+    },
+    "step": {
+      "type": "range",
+      "min": "1",
+      "max": "6",
+      "value": "3"
+    },
+    "save": {}
+  },
+  "stateDescription": "Pure decorative equally spaced vertices on circle, step clamped at n−1. One directed line and point per vertex; duplicates in geometric projection may overlap for some step/count."
+}
