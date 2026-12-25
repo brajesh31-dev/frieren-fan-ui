@@ -1,0 +1,17 @@
+{
+  "slug": "grimoire-bookmark",
+  "title": "Grimoire Bookmark",
+  "category": "Journey records",
+  "description": "Move a model ribbon through a fictional book, save a reading location and restore it within the browsing session.",
+  "package": "@brajesh31-dev/frieren-grimoire-bookmark",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "grimoire-bookmark.css",
+  "script": "grimoire-bookmark.js",
+  "art": "assets/grimoire-bookmark.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
