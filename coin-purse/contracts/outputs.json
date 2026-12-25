@@ -1,0 +1,32 @@
+{
+  "component": "coin-purse",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "purse",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "total",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "amounts",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
