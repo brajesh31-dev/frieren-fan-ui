@@ -1,0 +1,5 @@
+{
+  "component": "travel-journal",
+  "selector": "#entries small:first-child",
+  "text": "2026-12-23"
+}
