@@ -1,0 +1,27 @@
+{
+  "component": "journey-calendar",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "departure",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "arrival",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
