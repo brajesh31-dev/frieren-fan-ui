@@ -1,0 +1,30 @@
+{
+  "component": "camp-clock",
+  "controls": [
+    {
+      "id": "time",
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "23:30"
+      }
+    },
+    {
+      "id": "shift",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "-180",
+        "max": "180",
+        "step": "15",
+        "value": "60"
+      }
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restore clock"
+    }
+  ]
+}
