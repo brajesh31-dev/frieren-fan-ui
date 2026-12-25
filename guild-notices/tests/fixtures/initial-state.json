@@ -1,0 +1,14 @@
+{
+  "component": "guild-notices",
+  "controlDefaults": {
+    "query": {
+      "type": "search"
+    },
+    "category": {},
+    "favorites": {
+      "type": "checkbox"
+    },
+    "clear": {}
+  },
+  "stateDescription": "Four fixed invented catalog items in Travel/Library; search substring case-insensitive, category and favorites filter intersect. Favorite set independent of filters; Clear restores filters only."
+}
