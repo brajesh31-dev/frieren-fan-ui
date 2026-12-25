@@ -1,0 +1,27 @@
+{
+  "component": "flower-sigil",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "flower",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "petals",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
