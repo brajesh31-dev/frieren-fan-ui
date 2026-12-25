@@ -1,0 +1,3 @@
+'use strict';
+const assert=require('node:assert/strict');
+module.exports={name:"river-crossing",run:async(page,base)=>{await page.goto(base+'/river-crossing/examples/index.html');await page.locator('#run').waitFor();await page.waitForFunction(()=>!document.querySelector('#run').disabled);await page.locator('#run').click();await page.waitForFunction(()=>document.querySelector('#result').dataset.pass!==undefined);assert.equal(await page.locator('#result').getAttribute('data-pass'),'true');assert.equal(await page.locator('#result').textContent(),"PASS: Depart 08:00 +1 day \u00b7 wait 600 min \u00b7 arrive 08:45 +1 day");assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true)}};
