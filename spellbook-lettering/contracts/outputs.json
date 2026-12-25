@@ -1,0 +1,32 @@
+{
+  "component": "spellbook-lettering",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "paper",
+      "tag": "article",
+      "attributes": {}
+    },
+    {
+      "id": "heading",
+      "tag": "h2",
+      "attributes": {}
+    },
+    {
+      "id": "body",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
