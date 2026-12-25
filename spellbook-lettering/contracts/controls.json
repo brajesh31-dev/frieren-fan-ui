@@ -1,0 +1,46 @@
+{
+  "component": "spellbook-lettering",
+  "controls": [
+    {
+      "id": "title",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "40",
+        "value": "A page of flowers"
+      }
+    },
+    {
+      "id": "text",
+      "tag": "textarea",
+      "attributes": {
+        "maxlength": "180"
+      }
+    },
+    {
+      "id": "size",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "14",
+        "max": "30",
+        "value": "18"
+      }
+    },
+    {
+      "id": "line",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "10",
+        "max": "22",
+        "value": "15"
+      }
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Export typography"
+    }
+  ]
+}
