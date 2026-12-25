@@ -1,0 +1,20 @@
+{
+  "component": "inn-night-math",
+  "controlDefaults": {
+    "nights": {
+      "type": "range",
+      "min": "1",
+      "max": "14",
+      "value": "3"
+    },
+    "rooms": {
+      "type": "range",
+      "min": "1",
+      "max": "4",
+      "value": "2"
+    },
+    "rate": {},
+    "save": {}
+  },
+  "stateDescription": "Hypothetical points subtotal nights×rooms×rate. Range nights1–14, rooms1–4, rate fixed 12/18/25. Rows expose all factors; export exact numeric inputs."
+}
