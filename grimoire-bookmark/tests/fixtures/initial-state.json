@@ -1,0 +1,20 @@
+{
+  "component": "grimoire-bookmark",
+  "controlDefaults": {
+    "pages": {
+      "type": "number",
+      "min": "1",
+      "max": "500",
+      "value": "120"
+    },
+    "page": {
+      "type": "range",
+      "min": "0",
+      "max": "120",
+      "value": "45"
+    },
+    "mark": {},
+    "restore": {}
+  },
+  "stateDescription": "Page count rounded and clamped1–500; page slider max follows total, current page clipped. Save stores page and total within document; Restore recovers both."
+}
