@@ -1,0 +1,17 @@
+{
+  "slug": "sigil-geometry",
+  "title": "Sigil Geometry",
+  "category": "Spellbook studio",
+  "description": "Draw a purely decorative radial geometric sigil with selectable point count and step, then export the exact SVG.",
+  "package": "@brajesh31-dev/frieren-sigil-geometry",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "sigil-geometry.css",
+  "script": "sigil-geometry.js",
+  "art": "assets/sigil-geometry.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
