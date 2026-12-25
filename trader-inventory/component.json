@@ -1,0 +1,17 @@
+{
+  "slug": "trader-inventory",
+  "title": "Trader Inventory",
+  "category": "Expedition desk",
+  "description": "Filter fictional hand-carried inventory by item category, sort by count, and reserve or release a unit without negative stock.",
+  "package": "@brajesh31-dev/frieren-trader-inventory",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "trader-inventory.css",
+  "script": "trader-inventory.js",
+  "art": "assets/trader-inventory.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
