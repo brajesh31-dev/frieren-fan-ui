@@ -12,25 +12,37 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Install browser test runtime
+      - name: Verify component contracts and source security safeguards
+        run: npm test && npm run test:docs && npm run test:security
+      - name: Install integrity-locked browser test runtime
         run: |
-          npm install --prefix "$RUNNER_TEMP/frieren-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.0
-          "$RUNNER_TEMP/frieren-browser/node_modules/.bin/playwright" install --with-deps --only-shell chromium
-      - name: Verify browser and gallery
+          npm ci --prefix tools/test-runtime --ignore-scripts --no-audit --no-fund
+          tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
+      - name: Audit integrity-locked development dependencies
+        run: npm audit --prefix tools/test-runtime --package-lock-only --ignore-scripts --audit-level=low
+      - name: Verify browser, interactive gallery and examples
         run: |
-          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/frieren-browser/node_modules/playwright"
+          export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
           node tools/verify-all.cjs
-      - name: Verify clean package installs
-        run: bash tools/verify-pack.sh
-      - name: Assemble gallery
+          node tools/test-premium-examples.cjs
+      - name: Verify clean illustrated package installs
+        run: npm_config_offline=true npm_config_audit=false npm_config_fund=false npm_config_update_notifier=false bash tools/verify-pack.sh
+      - name: Verify staged code-only archives and interactions
         run: |
-          mkdir _site
-          node -e 'const fs=require("node:fs");for(const file of require("./package.json").files)fs.cpSync(file,"_site/"+file,{recursive:true})'
+          export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+          node tools/stage-code-packages.cjs dist/code-only
+          node tools/verify-edition-browser.cjs dist/code-only/staged
+          EXAMPLE_ROOT="$PWD/dist/code-only/staged" node tools/test-premium-examples.cjs
+      - name: Assemble and verify gallery artifact
+        run: |
+          node tools/build-pages.cjs _site
+          export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+          EXAMPLE_ROOT="$PWD/_site" node tools/test-premium-examples.cjs
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
