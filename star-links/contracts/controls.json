@@ -1,0 +1,87 @@
+{
+  "component": "star-links",
+  "controls": [
+    {
+      "id": "from",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "A",
+          "label": "A",
+          "selected": false
+        },
+        {
+          "value": "B",
+          "label": "B",
+          "selected": false
+        },
+        {
+          "value": "C",
+          "label": "C",
+          "selected": false
+        },
+        {
+          "value": "D",
+          "label": "D",
+          "selected": false
+        },
+        {
+          "value": "E",
+          "label": "E",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "to",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "B",
+          "label": "B",
+          "selected": false
+        },
+        {
+          "value": "C",
+          "label": "C",
+          "selected": false
+        },
+        {
+          "value": "D",
+          "label": "D",
+          "selected": false
+        },
+        {
+          "value": "E",
+          "label": "E",
+          "selected": false
+        },
+        {
+          "value": "A",
+          "label": "A",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "connect",
+      "tag": "button",
+      "attributes": {},
+      "label": "Connect stars"
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo link"
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Export constellation"
+    }
+  ]
+}
