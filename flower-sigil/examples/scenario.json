@@ -1,0 +1,21 @@
+{
+  "component": "flower-sigil",
+  "title": "Flower Sigil",
+  "description": "Set count9, width32; 9 PETALS · 0° and9 ellipse nodes (first rx32). Change angle45 to show new rotation while count unchanged.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#count",
+      "value": "9"
+    },
+    {
+      "kind": "value",
+      "selector": "#width",
+      "value": "32"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "9 PETALS · 0°"
+  }
+}
