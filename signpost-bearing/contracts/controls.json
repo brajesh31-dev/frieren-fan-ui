@@ -1,0 +1,27 @@
+{
+  "component": "signpost-bearing",
+  "controls": [
+    {
+      "id": "degrees",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "359",
+        "value": "45"
+      }
+    },
+    {
+      "id": "reverse",
+      "tag": "button",
+      "attributes": {},
+      "label": "Reverse arrow"
+    },
+    {
+      "id": "north",
+      "tag": "button",
+      "attributes": {},
+      "label": "Point north"
+    }
+  ]
+}
