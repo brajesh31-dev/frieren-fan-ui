@@ -1,0 +1,20 @@
+{
+  "component": "pack-balance",
+  "controlDefaults": {
+    "a": {
+      "type": "range",
+      "min": "0",
+      "max": "6",
+      "value": "3"
+    },
+    "b": {
+      "type": "range",
+      "min": "0",
+      "max": "6",
+      "value": "2"
+    },
+    "swap": {},
+    "equal": {}
+  },
+  "stateDescription": "Independent decorative token counts range0–6; signed difference rotates beam by -4×difference degrees and text identifies larger model side. Swap conserves totals; Equalize copies left to right."
+}
