@@ -1,0 +1,17 @@
+{
+  "slug": "coin-purse",
+  "title": "Coin Purse",
+  "category": "Expedition desk",
+  "description": "Calculate fictional currency from denominations of 1, 5 and 10 model points and break a ten-token coin into two fives without changing total.",
+  "package": "@brajesh31-dev/frieren-coin-purse",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "coin-purse.css",
+  "script": "coin-purse.js",
+  "art": "assets/coin-purse.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
