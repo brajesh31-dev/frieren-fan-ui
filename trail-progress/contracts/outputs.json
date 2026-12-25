@@ -1,0 +1,37 @@
+{
+  "component": "trail-progress",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "trail",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "line",
+      "tag": "polyline",
+      "attributes": {}
+    },
+    {
+      "id": "marker",
+      "tag": "circle",
+      "attributes": {}
+    },
+    {
+      "id": "distance",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
