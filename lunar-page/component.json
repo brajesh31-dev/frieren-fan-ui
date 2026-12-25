@@ -1,0 +1,17 @@
+{
+  "slug": "lunar-page",
+  "title": "Lunar Page",
+  "category": "Spellbook studio",
+  "description": "Explore normalized lunar-cycle illumination using an actual cosine model and changing visible geometry; not an astronomical forecast.",
+  "package": "@brajesh31-dev/frieren-lunar-page",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "lunar-page.css",
+  "script": "lunar-page.js",
+  "art": "assets/lunar-page.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
