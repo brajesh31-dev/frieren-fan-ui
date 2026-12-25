@@ -1,0 +1,5 @@
+{
+  "component": "pathfinder-map",
+  "selector": "#summary",
+  "text": "DISTANCE 10"
+}
