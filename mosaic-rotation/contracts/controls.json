@@ -1,0 +1,50 @@
+{
+  "component": "mosaic-rotation",
+  "controls": [
+    {
+      "id": "color",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "1",
+          "label": "Sage",
+          "selected": false
+        },
+        {
+          "value": "2",
+          "label": "Gold",
+          "selected": false
+        },
+        {
+          "value": "3",
+          "label": "Mist blue",
+          "selected": false
+        },
+        {
+          "value": "0",
+          "label": "Cream",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "rotate",
+      "tag": "button",
+      "attributes": {},
+      "label": "Rotate clockwise"
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo edit"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restore pattern"
+    }
+  ]
+}
