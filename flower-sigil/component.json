@@ -1,0 +1,17 @@
+{
+  "slug": "flower-sigil",
+  "title": "Flower Sigil",
+  "category": "Spellbook studio",
+  "description": "Build an illustrative flower rosette from petal count, aspect and rotation; export the actual decorative SVG.",
+  "package": "@brajesh31-dev/frieren-flower-sigil",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "flower-sigil.css",
+  "script": "flower-sigil.js",
+  "art": "assets/flower-sigil.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
