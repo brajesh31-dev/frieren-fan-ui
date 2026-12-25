@@ -1,0 +1,15 @@
+{
+  "component": "letter-sort",
+  "title": "Letter Sort",
+  "description": "File default Meadow note to North, then Archive; count remains1/4 FILED and card moves to Archive. Undo returns to North without duplicate.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#file"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/4 FILED"
+  }
+}
