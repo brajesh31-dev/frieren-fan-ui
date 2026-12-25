@@ -1,0 +1,5 @@
+{
+  "component": "itinerary-order",
+  "selector": "#stops h3:first-child",
+  "text": "Forest inn"
+}
