@@ -1,0 +1,8 @@
+{
+  "component": "memory-pairs",
+  "controlDefaults": {
+    "hide": {},
+    "reset": {}
+  },
+  "stateDescription": "Eight fixed cards form four pairs. Two open cards produce one attempt; matching clears open state and persists matched indexes. Mismatch freezes further reveals until Close mismatched pair."
+}
