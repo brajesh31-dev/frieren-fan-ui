@@ -1,5 +1,53 @@
 # Inn Night Math
 
+![Original unofficial Inn Night Math illustration](assets/inn-night-math.webp)
+
 Estimate purely fictional lodging cost from nights, room rate and room count using model points; display a clear subtotal.
 
-Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional educational UI with no real-world survival or medical advice.
+- [Usage](docs/usage.md) · [State](docs/state.md) · [Accessibility](docs/accessibility.md) · [Integration](docs/integration.md)
+- [API](API.md) · [Design](docs/design.md) · [QA](docs/qa.md) · [Troubleshooting](docs/troubleshooting.md)
+- [Executable embedding example](examples/index.html) · [Fixture](examples/scenario.json)
+
+## Actual local model
+
+Hypothetical points subtotal nights×rooms×rate. Range nights1–14, rooms1–4, rate fixed 12/18/25. Rows expose all factors; export exact numeric inputs.
+
+## Worked practice
+
+Set nights4 and rate18 with2 rooms; total144 points. Compare base72, change room count to see proportional difference.
+
+The independently executable example applies this sample from a fresh document:
+
+1. Value `#nights` with value `4`.
+2. Value `#rate` with value `18`.
+
+Expected output: **144 points** from `#total`. Read the text summary and inspect the visible model before repeating. Do not interpret a failed selector or stale value as proof of functionality. Reload the page to restore baseline. Existing original runtime and all original test files remain byte-identical; this new fixture augments, not replaces, them.
+
+## Accessibility and boundary
+
+Native range/select labels, subtotal and breakdown text; rate is model points.
+
+Local inn-estimate.json fictional arithmetic, not actual hotel quote, booking or financial advice. No accounts, network API, production integration or sensitive input. The original generated illustrative scene does not convey actual controls, real measurements or authority. Never rely on decorative cues for validation.
+
+## Integration
+
+Serve the entire edition using a local HTTP server:
+
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+Open `inn-night-math/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+
+```sh
+npm pack ./inn-night-math --offline --ignore-scripts --pack-destination .
+npm install --offline ./brajesh31-dev-frieren-inn-night-math-0.1.0.tgz --ignore-scripts
+```
+
+After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+
+```sh
+npm install @brajesh31-dev/frieren-inn-night-math@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
