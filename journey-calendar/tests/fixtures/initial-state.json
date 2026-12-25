@@ -1,0 +1,17 @@
+{
+  "component": "journey-calendar",
+  "controlDefaults": {
+    "day": {
+      "type": "date",
+      "value": "2026-12-28"
+    },
+    "days": {
+      "type": "range",
+      "min": "-30",
+      "max": "90",
+      "value": "7"
+    },
+    "reset": {}
+  },
+  "stateDescription": "Date string parsed at UTC midnight; whole-day slider adds signed UTC dates, crossing month/year and leap-day boundaries. Missing date announces Choose a date without calculating."
+}
