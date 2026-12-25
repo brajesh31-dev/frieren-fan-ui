@@ -1,0 +1,17 @@
+{
+  "slug": "journey-calendar",
+  "title": "Journey Calendar",
+  "category": "Journey records",
+  "description": "Calculate fictional arrival dates by adding or subtracting whole days from a chosen departure, including month and year changes.",
+  "package": "@brajesh31-dev/frieren-journey-calendar",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "journey-calendar.css",
+  "script": "journey-calendar.js",
+  "art": "assets/journey-calendar.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
