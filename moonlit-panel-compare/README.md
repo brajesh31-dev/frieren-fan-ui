@@ -25,7 +25,7 @@ Import the module once and place the custom element anywhere an isolated compari
 </frieren-moonlit-panel-compare>
 ```
 
-The source package is private to prevent direct registry publication. A code-only GitHub Packages edition is planned, but must pass hosted verification and public visibility checks before its install command is considered available.
+The source manifest is private to prevent direct publication. The [original-code-only package](https://github.com/users/brajesh31-dev/packages/npm/package/frieren-moonlit-panel-compare) is verified public at v0.1.0; the illustrated source and published package remain separate. Do not use the public npm registry.
 
 ## Interaction
 
@@ -45,12 +45,12 @@ Run the model tests locally with `node --test tests/contract.test.cjs` from this
 
 Only original software and authored vector artwork are MIT licensed; any underlying anime IP is excluded. This is an unofficial, non-affiliated collection.
 
-## Registry command after verification
+## Install the verified public package
 
-Once the publication workflow confirms the exact package is public, install through GitHub Packages using:
+With an authorized GitHub Packages registry session, install the verified version using:
 
 ```sh
 npm install @brajesh31-dev/frieren-moonlit-panel-compare@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The version is currently a release candidate. Do not treat this command as a confirmed successful remote install until registry verification is complete.
+The [registry publishing workflow](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769650481) verified this exact version's integrity. The [v0.2.0 release](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.2.0) also includes this component's code-only v0.1.0 archive, SHA256SUMS and packages.json for offline verification. Public package visibility was independently confirmed; remote installation still requires a valid registry session.
