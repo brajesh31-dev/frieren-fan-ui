@@ -1,0 +1,17 @@
+{
+  "slug": "memory-years",
+  "title": "Memory Years",
+  "category": "Journey records",
+  "description": "Place invented journey events on a relative timeline, filter by era and compare the exact elapsed years.",
+  "package": "@brajesh31-dev/frieren-memory-years",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "memory-years.css",
+  "script": "memory-years.js",
+  "art": "assets/memory-years.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
