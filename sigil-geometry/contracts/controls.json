@@ -1,0 +1,31 @@
+{
+  "component": "sigil-geometry",
+  "controls": [
+    {
+      "id": "n",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "5",
+        "max": "12",
+        "value": "7"
+      }
+    },
+    {
+      "id": "step",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "6",
+        "value": "3"
+      }
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Download decorative SVG"
+    }
+  ]
+}
