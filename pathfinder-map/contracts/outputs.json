@@ -1,0 +1,37 @@
+{
+  "component": "pathfinder-map",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "map",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "edges",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "nodes",
+      "tag": "g",
+      "attributes": {}
+    },
+    {
+      "id": "route",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
