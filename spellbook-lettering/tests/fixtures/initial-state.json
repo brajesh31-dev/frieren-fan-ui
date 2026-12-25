@@ -1,0 +1,26 @@
+{
+  "component": "spellbook-lettering",
+  "controlDefaults": {
+    "title": {
+      "maxlength": "40",
+      "value": "A page of flowers"
+    },
+    "text": {
+      "maxlength": "180"
+    },
+    "size": {
+      "type": "range",
+      "min": "14",
+      "max": "30",
+      "value": "18"
+    },
+    "line": {
+      "type": "range",
+      "min": "10",
+      "max": "22",
+      "value": "15"
+    },
+    "save": {}
+  },
+  "stateDescription": "Plain original title/text fields update textContent. Size slider sets pixels; line value divided10 sets CSS line-height multiplier. JSON export includes exact normalized size and line."
+}
