@@ -1,0 +1,19 @@
+{
+  "component": "star-links",
+  "title": "Star Links",
+  "description": "Connect default A/B once to1 LINKS, repeat to receive new-pair prompt without increment. Undo returns zero. Swap endpoints and check duplicate rejection separately.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#connect"
+    },
+    {
+      "kind": "click",
+      "selector": "#connect"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 LINKS"
+  }
+}
