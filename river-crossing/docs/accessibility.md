@@ -15,3 +15,10 @@ Actual practice: Baseline15:15 yields16:00 wait45 arrive16:30. Set22:00 and dura
 ### Output feedback
 
 The fixture expects Depart 08:00 +1 day · wait 600 min · arrive 08:45 +1 day at `#result`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard check
+
+Check the field value directly when clearing the native time control; the original runtime leaves previous result and active card visible while empty. Verify recovery with valid input and reset.
+
+Static inspection does not establish current assistive-technology results.
