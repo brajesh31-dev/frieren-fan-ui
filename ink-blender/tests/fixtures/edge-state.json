@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "component": "ink-blender",
+  "scenario": "Blend ratio is fraction of ink B, arithmetic rounded independently per RGB channel; no physical material/chemical formula. Swap exchanges both colors and complements ratio; mathematically equivalent weights, but floating-point rounding near exact half-channel boundaries may differ by one unit. Do not assert byte-exact invariance for every possible color/ratio. Export ink-blend.json contains a,b,ratio (0–1),mix lowercase; displayed hex uppercase.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "50% INK B"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "#000000"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "50% INK B"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "#ffffff"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#hex",
+          "expected": "#808080"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ratio",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#hex",
+          "expected": "#000000"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#hex",
+          "expected": "#000000"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "100% INK B"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
