@@ -25,3 +25,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Abstract cosine demonstration, not current moon phase, astronomy forecast or real navigation. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state contract
+
+Slider is normalized imaginary cycle, not real astronomical prediction. Both 0 and 100 produce 0.0% illuminated and empty light path; 0 tagged waxing, 100 waning. Midpoint50 is full and labelled waxing by <= comparison. Presets set specific slider values; no date/location input. [Independent source-derived fixture](../tests/fixtures/edge-state.json) lists expected observations from fresh source; hosted verification remains pending. No existing fixture or runtime changed.
