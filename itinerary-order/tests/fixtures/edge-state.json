@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "component": "itinerary-order",
+  "scenario": "Adjacent swaps snapshot full list; boundary buttons disabled. Cumulative day labels recompute but total remains ten. Reset restores starting list and clears undo history; export only ordered stop/day records. No actual itinerary, geography, travel advice or navigation.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "10 DAYS"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Later Village"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#stops .card:first-child h3",
+          "expected": "Forest inn"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 DAYS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#stops .card:first-child h3",
+          "expected": "Village"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
