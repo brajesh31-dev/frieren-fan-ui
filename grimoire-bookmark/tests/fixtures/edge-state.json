@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "component": "grimoire-bookmark",
+  "scenario": "Total page count is rounded and bounded 1–500 in derived model, but the raw pages input is not rewritten during draw. Current page is clamped to the derived bound, and Save records both derived total and current page. Restore sets both actual fields, not just percentage. Save overwrites a single local snapshot; reload loses it.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#reading",
+      "expected": "45 / 120"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#restore",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mark"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#restore",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#pages",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#reading",
+          "expected": "1 / 1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#restore"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#reading",
+          "expected": "45 / 120"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "37.5% READ"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
