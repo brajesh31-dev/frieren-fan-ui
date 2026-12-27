@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "memory-years",
+  "scenario": "Era filter changes visible memory cards only; comparison selectors continue to reference any fixed record including hidden ones. Span is absolute difference of signed invented year values; selecting same memory yields zero. No real biographies or dates.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#span",
+      "expected": "41 years between memories"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 MEMORY CARDS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#era",
+        "value": "Earlier"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 MEMORY CARDS"
+        },
+        {
+          "kind": "text",
+          "selector": "#span",
+          "expected": "41 years between memories"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#second",
+        "value": "Meadow"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#span",
+          "expected": "0 years between memories"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#era",
+        "value": "Later"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 MEMORY CARDS"
+        },
+        {
+          "kind": "text",
+          "selector": "#span",
+          "expected": "0 years between memories"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
