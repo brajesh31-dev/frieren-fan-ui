@@ -26,3 +26,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 No actual mail contact or external message; invented records only. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state contract
+
+Unfiled is derived from absent record, not selectable destination. Moving already-filed letter keeps count; same-folder no-op does not snapshot. Undo restores previous mapping, possibly Unfiled. No actual correspondence, mail or messages. [Independent source-derived fixture](../tests/fixtures/edge-state.json) lists expected observations from fresh source; hosted verification remains pending. No existing fixture or runtime changed.
