@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "component": "letter-sort",
+  "scenario": "Unfiled is derived from absent record, not selectable destination. Moving already-filed letter keeps count; same-folder no-op does not snapshot. Undo restores previous mapping, possibly Unfiled. No actual correspondence, mail or messages.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 FILED"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#file"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 FILED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#file"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 FILED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 FILED"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
