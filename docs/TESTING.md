@@ -1,6 +1,6 @@
 # Verification methods and honest evidence
 
-Run static contract, security, document link and offline package checks independently. Install the integrity-locked development browser shell from official Playwright. Source, neutral staged and built examples run real browser actions. If the shell is unavailable, document blocker and keep deployment held until CI verifies. No fabricated pass or weakened test.
+Run static contract, security, document link and offline package checks independently. Install the integrity-locked development browser shell from official Playwright. Source, historical neutral staged and built examples run real browser actions; historical checks are not proof of strict v0.3.0 installed runtime. If the shell is unavailable, document blocker and keep deployment held until CI verifies. No fabricated pass or weakened test.
 
 ## Pathfinder Map
 
@@ -71,3 +71,11 @@ Four invented departure minutes 08:00,12:00,16:00,20:00; selects first not earli
 **Accessibility:** Native time/range labels, departure/wait/arrival explicit text; card highlights chosen model departure.
 
 **Boundary:** Invented timetable arithmetic only, not actual river crossing, ferry schedule or travel safety advice. Review [source guide](../river-crossing/README.md), [fixture](../river-crossing/examples/scenario.json) and [actual selector contract](../river-crossing/API.md).
+
+## Strict installed code provenance
+
+Historical original source suite: 25 legacy controls and gallery at 930/390/320 (78 width cases), 27 independent examples at the same three widths (81), including two actual Web Component independent examples. Original 27-control source and legacy neutral archives are distinct. Proposed strict v0.3.0 tests 25 eligible original JS/CSS runtime pairs and existing vetted generic type-only declarations plus umbrella; 26 names in each three destination/scope forms (78 total if built). Two artistic embedded SVG custom components held. Type-only files are checked against original source and not runtime exports.
+
+Inspect explicit tar allowlist, candidate manifest and scope/version/exports, original JS/CSS and type bytes, integrity digests, installation in isolated offline consumer with lifecycle scripts disabled. Strict archive omits HTML, all artwork, neutral replacements, examples, new type files and media. Installed consumer provides matching source-native selectors in independently authorized local host fixtures; actual browser HTTP response for JS/CSS must resolve to package paths and match exact source bytes separately for single/umbrella. Do not use source fallback. Use synthetic values only; graph, points, date and geometric examples are not actual routes, reservations, financial or survival advice.
+
+Record each test layer and revision/digest with exact run status; missing managed browser download differs from actual browser pass. Historical CodeQL/advisory and Pages passes at previous releases are not a new scan/deployment. Public npm staging remains deferred and actual registry visibility/release assets require separate verification. See [Package inventory](PACKAGES.md), [Release](RELEASE.md).
