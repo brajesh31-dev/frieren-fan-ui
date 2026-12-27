@@ -17,3 +17,10 @@ Actual practice: Add default earlier 2026-12-23 memory; sorted first record date
 ### Output feedback
 
 The fixture expects 2026-12-23 at `#entries small:first-child`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard check
+
+Removal recreates row buttons without explicitly restoring focus. Use unique numeric Remove N accessible name and persistent Undo. Compare count/date ordering rather than relying on status.
+
+Static inspection does not establish current assistive-technology results.
