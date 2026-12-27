@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "component": "signpost-bearing",
+  "scenario": "Decorative degree bin, not actual heading or navigation.",
+  "sourceSha256": "996e05c1364f238e78ba32d38acb2e43d3d27155061638e9fc70b0fdb4ef7923",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#direction",
+      "expected": "45° · NE"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#degrees",
+        "value": "359"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#direction",
+          "expected": "359° · N"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reverse"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#direction",
+          "expected": "179° · S"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#north"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#direction",
+          "expected": "0° · N"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
