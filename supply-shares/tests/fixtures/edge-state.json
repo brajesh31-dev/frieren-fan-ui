@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "supply-shares",
+  "scenario": "Fictional quotient/remainder; no resource allocation advice.",
+  "sourceSha256": "f61b758a475dc71e0254b00f28ea53035be3891c860f219a48db7563dfc6b2d2",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "17 ÷ 3 = 5 R 2"
+    },
+    {
+      "kind": "count",
+      "selector": "#shares .card",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#tokens",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 ÷ 3 = 0 R 0"
+        },
+        {
+          "kind": "text",
+          "selector": "#remainder",
+          "expected": "0 remaining tokens"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#people",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 ÷ 6 = 0 R 0"
+        },
+        {
+          "kind": "count",
+          "selector": "#shares .card",
+          "expected": 6
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "17 ÷ 3 = 5 R 2"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
