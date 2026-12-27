@@ -1,6 +1,6 @@
 # Independent DOM architecture
 
-The gallery catalog is an ordered list and same-origin iframe. Every standalone page owns its own stylesheet, local JS closure, one decorative image, manifest and newly added fixture/contract. Do not mix IDs from multiple widgets in a single document. The new example host dispatches actual native changes, not a substitute model.
+The gallery catalog is an ordered list and same-origin iframe. Each legacy standalone page owns stylesheet, local JS closure, decorative image, manifest and fixture/contract. Trail Weave and Moonlit Panel Compare are separate native custom elements with shadow DOM, actual component APIs, authored scenes and two-instance isolation. Do not mix IDs from multiple widgets in a single document. The new example host dispatches actual native changes, not a substitute model.
 
 ## Pathfinder Map
 
@@ -91,3 +91,7 @@ Four invented departure minutes 08:00,12:00,16:00,20:00; selects first not earli
 **Accessibility:** Native time/range labels, departure/wait/arrival explicit text; card highlights chosen model departure.
 
 **Boundary:** Invented timetable arithmetic only, not actual river crossing, ferry schedule or travel safety advice. Review [source guide](../river-crossing/README.md), [fixture](../river-crossing/examples/scenario.json) and [actual selector contract](../river-crossing/API.md).
+
+## Strict v0.3.0 consumer boundary
+
+The historical neutral HTML/SVG and original source contain 27 controls. The strict candidate includes only 25 generic legacy IIFEs with exact eligible JS/CSS and existing vetted type-only selector/fixture declarations. Two embedded-art Web Components remain source-only for the new version. Original source/native APIs and old versions remain intact. Consumer supplies isolated compatible document with labels and required selectors, not a global imported factory. No HTML, artwork, source examples/new declarations/media in archive. Verify actual installed CSS/JS HTTP response path/bytes in individual and umbrella consumers independently from source markup/art fixtures. See [Package inventory](PACKAGES.md).
