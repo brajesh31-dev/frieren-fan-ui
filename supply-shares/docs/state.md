@@ -12,6 +12,10 @@ Set24 tokens and4 travelers; summary24 ÷ 4 = 6 R 0 and 4 cards. Restore17/3 sho
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Whole-token division floor(n/k) gives equal shares and remainder separate, never distributes extra remainder. Zero tokens gives0 for all. Reset fixed sample. Native ranges and text counts independent of decorative chips. Fictional arithmetic only, no actual people, currency, resource decisions, rationing, survival or medical advice.
+
 ### Input targets
 
 - `#tokens` — input range; declared attributes {"type": "range", "min": "0", "max": "36", "value": "17"}
@@ -26,3 +30,6 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Abstract paper-token arithmetic only, no survival, nutrition or actual resource allocation. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+
+The separate [native edge-state fixture](../tests/fixtures/edge-state.json) records source-derived expected transitions without replacing the original executable scenario. Browser verification remains separate.
