@@ -12,6 +12,10 @@ Select Paper and stock sort, Map scroll first; reserve it then enable Available 
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Reserve/Release rely on native disabled at zero/max; raw callbacks simply decrement/increment, do not bypass. Available-only hides zero-stock row; disable filter to access Release. Category/sort/filter intersect, summary counts visible item cards not stock. Rebuilt named buttons do not explicitly restore focus. No actual purchase, payment, inventory or service.
+
 ### Input targets
 
 - `#category` — select ; options All, Paper, Fabric
@@ -25,3 +29,6 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Fictional inventory only, no purchases or actual merchant action. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+
+The separate [native edge-state fixture](../tests/fixtures/edge-state.json) records source-derived expected transitions without replacing the original executable scenario. Browser verification remains separate.
