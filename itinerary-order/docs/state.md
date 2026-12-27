@@ -25,3 +25,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Local itinerary.json fictional records, no real travel plan or booking. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state contract
+
+Adjacent swaps snapshot full list; boundary buttons disabled. Cumulative day labels recompute but total remains ten. Reset restores starting list and clears undo history; export only ordered stop/day records. No actual itinerary, geography, travel advice or navigation. [Independent source-derived fixture](../tests/fixtures/edge-state.json) lists expected observations from fresh source; hosted verification remains pending. No existing fixture or runtime changed.
