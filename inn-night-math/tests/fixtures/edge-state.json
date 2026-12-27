@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "inn-night-math",
+  "scenario": "Only a fictional product of nights, rooms and model rate, no taxes/fees, real booking, real prices or currency. Export returns exact numeric fields nights,rooms,rate,total, not a reservation. Changing one value updates model immediately without history.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#total",
+      "expected": "72 points"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#rooms",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "36 points"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#rate",
+        "value": "25"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "75 points"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#nights",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "25 points"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
