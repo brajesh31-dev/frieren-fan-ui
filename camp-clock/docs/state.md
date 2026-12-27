@@ -28,3 +28,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Fictional clock arithmetic only, no real alarm, scheduling or time zone advice. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state contract
+
+Clearing the time field returns before draw, leaving prior readout/hand geometry visible. Restore sets 23:30 and +60; the readout is only valid when a time is selected. Offset arithmetic is fictional, not a live clock or timezone service. [Independent source-derived fixture](../tests/fixtures/edge-state.json) lists expected observations from fresh source; hosted verification remains pending. No existing fixture or runtime changed.
