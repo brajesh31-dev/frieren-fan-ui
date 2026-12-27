@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "component": "sigil-geometry",
+  "scenario": "Effective step clamp, fictional decorative SVG.",
+  "sourceSha256": "721f051fc6f327b38cf1525724fefb1c93a7c7919747a9ff82b5d24607984308",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "7 POINTS · STEP 3"
+    },
+    {
+      "kind": "count",
+      "selector": "#lines line",
+      "expected": 7
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#step",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "7 POINTS · STEP 6"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#n",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 POINTS · STEP 4"
+        },
+        {
+          "kind": "count",
+          "selector": "#lines line",
+          "expected": 5
+        },
+        {
+          "kind": "value",
+          "selector": "#step",
+          "expected": "6"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#n",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 POINTS · STEP 6"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
