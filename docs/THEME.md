@@ -1,6 +1,6 @@
 # Theme and design token overrides
 
-Every component CSS contains actual tokens recorded in design/tokens.json. Override only after preserving focus, disabled boundary, labels and text feedback, and never hide invalid output just for visual appearance. Test actual geometry at desktop/mobile. Neutral geometric placeholder design excludes fan art.
+Every component CSS contains actual tokens recorded in design/tokens.json. Override only after preserving focus, disabled boundary, labels and text feedback, and never hide invalid output just for visual appearance. Test actual geometry at desktop/mobile. The historical neutral geometric placeholder edition excludes fan raster art. Proposed strict v0.3.0 has no artwork/HTML and holds both embedded-art custom elements; eligible consumers supply compatible document and own lawful presentation.
 
 ## Pathfinder Map
 
