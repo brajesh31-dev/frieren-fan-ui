@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "component": "guild-notices",
+  "scenario": "Search lowercases but does not trim; category and favorite filter combine with query. Clear resets active filters, not the favorite Set. Toggling a favorite while Favorites only is checked may remove the focused button immediately because list is rebuilt; use actual visible count. No real directory or travel advice.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 NOTICES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": " map"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 NOTICES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Favorite Village map"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 NOTICES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 NOTICES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#favorites",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 NOTICES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Favorite Village map"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 NOTICES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
