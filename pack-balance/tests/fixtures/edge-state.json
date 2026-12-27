@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "pack-balance",
+  "scenario": "Equal copies left count rather than averaging; abstract toy tokens only.",
+  "sourceSha256": "fbe00b22ae2d8bb79c32805199ad2d0af7bdf74cc3964e87b584a0263c8ee7cf",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "Left +1 tokens"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 MODEL TOKENS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Right +1 tokens"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#equal"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Balanced"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 MODEL TOKENS"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#beam",
+          "name": "transform",
+          "expected": "rotate(0 170 88)"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Right +2 tokens"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
