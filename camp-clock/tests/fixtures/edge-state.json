@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "component": "camp-clock",
+  "scenario": "Clearing the time field returns before draw, leaving prior readout/hand geometry visible. Restore sets 23:30 and +60; the readout is only valid when a time is selected. Offset arithmetic is fictional, not a live clock or timezone service.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#readout",
+      "expected": "00:30 · next day"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#time",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#readout",
+          "expected": "00:30 · next day"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#readout",
+          "expected": "00:30 · next day"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#shift",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#readout",
+          "expected": "23:30 · same day"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
