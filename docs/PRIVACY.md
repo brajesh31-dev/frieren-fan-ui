@@ -34,7 +34,7 @@ Pure decorative equally spaced vertices on circle, step clamped at n−1. One di
 
 ## Ink Blender
 
-Two hex digital inks decoded to RGB channels; ratio0–100 linearly interpolates each encoded channel then rounds to nearest integer. Swap reverses inks and complements ratio, preserving mix.
+Two hex digital inks decoded to RGB channels; ratio0–100 linearly interpolates each encoded channel then rounds to nearest integer. Swap reverses inks and complements ratio; the equivalent mathematical interpolation can differ by one channel at floating-point half-rounding ties.
 
 **Practice:** Set black, white, ratio50; display #808080. Swap maintains equivalent mix; export JSON mix lowercase #808080. Check ratio endpoints exactly match input colors.
 
@@ -81,3 +81,7 @@ Plain original title/text fields update textContent. Size slider sets pixels; li
 **Accessibility:** Native text and range labels, visible typography; inspect actual clipping and contrast rather than assuming font size is certification.
 
 **Boundary:** Local lettering.json original text/style settings, no actual spell, script or audio. Review [source guide](../spellbook-lettering/README.md), [fixture](../spellbook-lettering/examples/scenario.json) and [actual selector contract](../spellbook-lettering/API.md).
+
+## Package and host context
+
+The original source contains two isolated Web Components plus 25 legacy IIFEs. Strict proposed v0.3.0 excludes the two embedded-art components and all HTML/art/examples, so consumers supply compatible native document and synthetic values. Existing generic type declarations describe selectors/fixture shapes and do not form account or network API. No source named values or new declarations/media in package. Runtime never provides real navigation, booking, correspondence, currency, survival or medical services. Source examples and old neutral HTML/SVG package records remain separate. Public npm staging deferred. Review host data handling independently.
