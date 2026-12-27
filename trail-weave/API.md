@@ -13,6 +13,14 @@ The ESM entry point exports `TrailWeave`, `createTrailModel`, `STOPS` and `TRAIL
 
 `undo()` returns an accepted flag, a reason, and a new snapshot. `reset()` resets to the configured start. Programmatic calls do not dispatch user-action events; observe the new `state` after invoking them. The UI dispatches `trail-change` only for accepted append, undo, and reset interactions. Its frozen composed, bubbling detail includes an `action` plus the full state. Rejected interactions instead expose the reason in the status area without mutating the model.
 
+## State transitions and notification boundaries
+
+The immutable model uses independent array copies. Accepted append extends one distinct connected stop; rejected append returns a frozen result with unchanged state snapshot. Reducing a valid limit truncates trailing stops until the existing path fits rather than rejecting the whole operation. setStart resets the path even if the model origin is repeated directly; browser attribute callbacks ignore identical old/new values. Invalid setPath performs validation before assignment. Component reset() returns no result; model reset() returns an accepted result.
+
+The limit property sets model state and synchronizes display but does not reflect the attribute string. Likewise programmatic path, undo/reset and attribute changes do not dispatch the user-action event; use state after these operations to synchronize host UI. UI Reset may dispatch an accepted event even if already at origin, since model reset always succeeds. Rejected UI attempts synchronize current state and replace status reason; later property changes do not automatically clear previous status. An invalid attribute before mount leaves model unchanged, with no built status element.
+
+These remain purely fictional graph units, never actual travel or physical map coordinates. Existing declarations remain unchanged; no new v0.3.0 artifact is offered because original runtime embeds authored vector art.
+
 ## Customization
 
 The named `heading` slot provides a heading without replacing internal controls. CSS shadow parts expose sheet, map, stop, summary, ribbon and status. Set `--trail-paper`, `--trail-ink`, `--trail-gold` and `--trail-accent` to theme the paper frame; keep contrast and focus indicators legible. The authored cartography uses an eight-by-five coordinate space. The map stops map their relative coordinates to native buttons over the decorative SVG; a narrow layout maintains the available target area.
