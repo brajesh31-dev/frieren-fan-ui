@@ -12,6 +12,10 @@ Baseline15:15 yields16:00 wait45 arrive16:30. Set22:00 and duration45; result De
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Fixed toy timetable uses next occurrence at or after entered time, or next-day first event if none. Empty time returns early, leaving prior model output stale. Formatter labels +1 day when crossing native model day boundary, not an actual calendar/timezone. Card active highlights same time-of-day on next-day case. Native time input semantics vary; check field presence. Fictional schedule arithmetic, not ferry timetable, travel, routing or reservation.
+
 ### Input targets
 
 - `#time` — input time; declared attributes {"type": "time", "value": "15:15"}
@@ -26,3 +30,6 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Invented timetable arithmetic only, not actual river crossing, ferry schedule or travel safety advice. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+
+The separate [native edge-state fixture](../tests/fixtures/edge-state.json) records source-derived expected transitions without replacing the original executable scenario. Browser verification remains separate.
