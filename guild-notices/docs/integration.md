@@ -19,7 +19,7 @@ Historical v0.1.0 GitHub Packages command (for authorized access to that preserv
 npm install @brajesh31-dev/frieren-guild-notices@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The historical command is distinct from the unverified new strict candidate. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Historical neutral code-only decoration replaces the source WebP in v0.1.0. The proposed stricter v0.3.0 contains exact original JS/CSS and audited existing type-only declarations with software license/package metadata, no HTML, source or neutral artwork, examples, fixtures or other media. It requires compatible authorized host markup; no new registry install availability is claimed. Historic v0.1.0 artifacts/commands remain unchanged; public npm submission deferred.
+The historical command is distinct from the verified new strict GitHub edition. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Historical neutral code-only decoration replaces the source WebP in v0.1.0. The verified strict GitHub v0.3.0 contains exact original JS/CSS and audited existing type-only declarations with software license/package metadata, no HTML, source or neutral artwork, examples, fixtures or other media. It requires compatible authorized host markup; the GitHub version and named prerelease are verified. Historic v0.1.0 artifacts/commands remain unchanged; public npm submission deferred.
 
 ### Real interaction integration
 
@@ -31,7 +31,7 @@ No external postings, inquiry, reservation or network service. Do not enter pers
 
 ### New strict package coordinate
 
-Only after actual publication and authorized access are verified:
+With appropriate GitHub Packages authentication:
 
 ```sh
 npm install @brajesh31-dev/frieren-guild-notices@0.3.0 --registry=https://npm.pkg.github.com --ignore-scripts
