@@ -1,54 +1,43 @@
-name: Publish code-only GitHub Packages
+name: Verify and prepare Frieren code-only archives
 on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
-    inputs:
-      confirmation:
-        description: Enter publish-github-packages to publish verified code-only archives
-        required: true
-        type: string
 permissions:
   contents: read
 concurrency:
-  group: github-code-packages
-  cancel-in-progress: false
+  group: frieren-code-archives-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
-  publish:
-    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'publish-github-packages'
+  verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
-    permissions:
-      contents: read
-      packages: write
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Verify source and locked browser runtime
-        run: |
-          npm test
-          npm run test:docs
-          npm run test:security
-          npm ci --prefix tools/test-runtime --ignore-scripts --no-audit --no-fund
-          tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
-      - name: Audit locked development dependencies
-        run: npm audit --prefix tools/test-runtime --package-lock-only --ignore-scripts --audit-level=low
-      - name: Verify and stage code-only packages
-        run: |
-          export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
-          node tools/verify-all.cjs
-          node tools/test-premium-examples.cjs
-          npm_config_offline=true npm_config_audit=false npm_config_fund=false npm_config_update_notifier=false bash tools/verify-pack.sh
-          node tools/stage-code-packages.cjs dist/code-only
-          node tools/verify-edition-browser.cjs dist/code-only/staged
-          EXAMPLE_ROOT="$PWD/dist/code-only/staged" node tools/test-premium-examples.cjs
-          node tools/select-release-archives.cjs dist/code-only/archives dist/code-only/release-archives
-      - name: Publish only to GitHub Packages and verify every version
-        env:
-          NODE_AUTH_TOKEN: ${{ github.token }}
+      - name: Build original-code packages and install offline across all scopes
         run: |
           set -euo pipefail
-          umask 077
-          NPMRC="$RUNNER_TEMP/frieren-package.npmrc"
-          trap 'rm -f "$NPMRC"' EXIT
-          printf '%s\n' '@brajesh31-dev:registry=https://npm.pkg.github.com' '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' > "$NPMRC"
-          NPM_CONFIG_USERCONFIG="$NPMRC" node tools/publish-code-packages.cjs dist/code-only/release-archives
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          node tools/build-frieren-code-packages.mjs --source . --output "$RUNNER_TEMP/frieren-archives"
+          node tools/verify-frieren-code-packages.mjs --source . --output "$RUNNER_TEMP/frieren-archives"
+          test "$(find "$RUNNER_TEMP/frieren-archives" -name '*.tgz' | wc -l)" -eq 78
+      - name: Exercise independently installed GitHub archives and umbrella
+        run: |
+          npm ci --prefix tools/test-runtime --ignore-scripts --no-audit --no-fund
+          npm audit --prefix tools/test-runtime --package-lock-only --ignore-scripts --audit-level=low
+          tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
+          export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+          export FRIEREN_ARCHIVES="$RUNNER_TEMP/frieren-archives"
+          FRIEREN_MODE=individual node tools/verify-installed-contracts.cjs
+          FRIEREN_MODE=umbrella node tools/verify-installed-contracts.cjs
+      - name: Store verified archives without registry submission
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: frieren-code-only-${{ github.sha }}
+          path: ${{ runner.temp }}/frieren-archives
+          if-no-files-found: error
+          retention-days: 30
