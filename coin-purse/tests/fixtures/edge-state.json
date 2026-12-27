@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "component": "coin-purse",
+  "scenario": "Initial counts 2,1,2 represent 27 invented points and five tokens. Exchange ten for two fives preserves points and adds one token; disabled if no ten or fewer than two free places under twelve-token cap on fives. Empty clears every denomination. Generated +/- buttons redraw without focus restoration. No real currency or financial action.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#total",
+      "expected": "27 points"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 COINS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#break"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "27 points"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 COINS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "0 points"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 COINS"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#break",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
