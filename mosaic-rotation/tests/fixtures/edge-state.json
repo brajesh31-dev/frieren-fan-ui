@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "component": "mosaic-rotation",
+  "scenario": "Snapshot history on paints and rotation; Reset discards it.",
+  "sourceSha256": "bbbdfb5cfe8ac77bef8c7328d6e6add645bf94043291dc50f15f38e1c4dd7848",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 COLORED"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#rotate"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 COLORED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#mosaic button:first-child",
+          "name": "data-color",
+          "expected": "2"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#mosaic button:first-child",
+          "name": "data-color",
+          "expected": "1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mosaic button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 COLORED"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 COLORED"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
