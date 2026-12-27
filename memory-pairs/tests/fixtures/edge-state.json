@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "component": "memory-pairs",
+  "scenario": "Only second distinct reveal increments attempt. Mismatched pair freezes all enabled cards until Close mismatch; a single open card cannot be closed by that action. Reset clears attempts/matched/open but keeps fixed deck. After redraw matching card is disabled and focus may be lost; navigate to next enabled card or reset via Tab.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "0/4 pairs · 0 attempts"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#hide",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Card 1"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": true
+        },
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0/4 pairs · 0 attempts"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Card 2"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": false
+        },
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0/4 pairs · 1 attempts"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#hide"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": true
+        },
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0/4 pairs · 1 attempts"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
