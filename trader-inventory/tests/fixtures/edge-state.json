@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "component": "trader-inventory",
+  "scenario": "Filter excludes depleted rows; disable it before release. Fictional inventory.",
+  "sourceSha256": "adcc587e01ec7ac5c57f667f3b8277b87f46764fb2f6c79623c51059cf35af13",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 ITEMS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#category",
+        "value": "Paper"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 ITEMS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#order",
+        "value": "stock"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#items .card:first-child h3",
+          "expected": "Map scroll"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#items .card:first-child button:first-of-type"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#items .card:first-child p",
+          "expected": "0 available"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#items .card:first-child button:first-of-type",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#available"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ITEMS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#available"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 ITEMS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#items .card:first-child button:nth-of-type(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#items .card:first-child p",
+          "expected": "1 available"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#items .card:first-child button:nth-of-type(2)",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
