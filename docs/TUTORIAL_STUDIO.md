@@ -14,7 +14,7 @@ Pure decorative equally spaced vertices on circle, step clamped at n−1. One di
 
 ## Ink Blender
 
-Two hex digital inks decoded to RGB channels; ratio0–100 linearly interpolates each encoded channel then rounds to nearest integer. Swap reverses inks and complements ratio, preserving mix.
+Two hex digital inks decoded to RGB channels; ratio0–100 linearly interpolates each encoded channel then rounds to nearest integer. Swap reverses inks and complements ratio; the intended mathematically equivalent mix can differ by one channel at floating-point half-rounding ties.
 
 **Practice:** Set black, white, ratio50; display #808080. Swap maintains equivalent mix; export JSON mix lowercase #808080. Check ratio endpoints exactly match input colors.
 
