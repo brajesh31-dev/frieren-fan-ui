@@ -16,3 +16,10 @@ Actual practice: Baseline Inn→Bridge→Lake→Town is 6 model units. Close the
 ### Output feedback
 
 The fixture expects DISTANCE 10 at `#summary`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard check
+
+The route text, including disconnected result, communicates state independent of dashed or colored lines. Native select/checkbox changes rebuild only static SVG nodes; inspect text on closure toggle without relying on color.
+
+Static inspection does not establish current assistive-technology results.
