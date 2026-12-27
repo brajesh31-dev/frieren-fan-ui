@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "component": "spellbook-lettering",
+  "scenario": "Literal neutral text, no validity check for blank; typography only.",
+  "sourceSha256": "ef81082386865fad15e298c7a2b9d67f73bbf06fb432520de147ff0d4530b3b6",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "PAGE TYPOGRAPHY"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#heading",
+          "expected": ""
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "PAGE TYPOGRAPHY"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": "Paper note."
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#body",
+          "expected": "Paper note."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#size",
+        "value": "26"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "PAGE TYPOGRAPHY"
+        },
+        {
+          "kind": "value",
+          "selector": "#size",
+          "expected": "26"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#line",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#body",
+          "expected": "Paper note."
+        },
+        {
+          "kind": "value",
+          "selector": "#line",
+          "expected": "20"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
