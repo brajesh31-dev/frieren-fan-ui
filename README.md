@@ -16,6 +16,8 @@ The underlying anime property and character names remain with their rights holde
 - [Explore the quiet journey journal](#explore-the-quiet-journey-journal)
 - [Run locally and integrate](#run-locally-and-integrate)
 - [Component catalog](#component-catalog)
+- [Native worked recipes](#native-worked-recipes)
+- [Strict v0.3.0 candidate](#strict-v030-candidate)
 - [Practical integration and state ownership](#practical-integration-and-state-ownership)
 - [Architecture and verification](#architecture-and-verification)
 - [Accessibility and design](#accessibility-and-design)
@@ -25,9 +27,9 @@ The underlying anime property and character names remain with their rights holde
 
 ## Expansion edition: two new reusable chapters
 
-The published v0.2.0 edition preserves every original chapter and adds two independent native custom elements. [Trail Weave](trail-weave/README.md) enables manually selecting connected graph stops on original vector cartography, validates unique paths and a budget, and supports undo/reset. [Moonlit Panel Compare](moonlit-panel-compare/README.md) uses a native range and direct pointer drag to control an actual clip boundary between original vector impressions. Both expose typed APIs, namespaced shadow parts, two-instance examples, and model/browser tests.
+The published v0.2.0 edition preserves every original chapter and adds two independent native custom elements. [Trail Weave](trail-weave/README.md) enables manually selecting connected graph stops on original vector cartography, validates unique paths and a budget, and supports undo/reset. [Moonlit Panel Compare](moonlit-panel-compare/README.md) uses a native range and direct pointer drag to control an actual clip boundary between original vector impressions. Both expose typed APIs, namespaced shadow parts, two-instance examples, and model/browser tests. These original authored SVG-bearing runtimes and historical public package versions remain preserved, but both are held entirely source-only for proposed strict v0.3.0 distribution.
 
-The [v0.2.0 code-only release](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.2.0) and [registry publication](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769650481) succeeded. Both new independent packages are v0.1.0; the umbrella covering all 27 controls is v0.2.0. All 28 package names are visible in the [public package listing](https://github.com/brajesh31-dev?tab=packages&visibility=public&q=frieren-). The existing 25 individual registry versions remain v0.1.0 and were not overwritten. Install with an authorized GitHub Packages registry session:
+The [v0.2.0 code-only release](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.2.0) and [registry publication](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769650481) succeeded. Both new independent packages are v0.1.0; the umbrella covering all 27 controls is v0.2.0. All 28 package names are visible in the [public package listing](https://github.com/brajesh31-dev?tab=packages&visibility=public&q=frieren-). The existing 25 individual registry versions remain v0.1.0 and were not overwritten. For the immutable historical v0.1.0/v0.2.0 edition only, install with an authorized GitHub Packages registry session:
 
 ```sh
 npm install @brajesh31-dev/frieren-trail-weave@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
@@ -66,13 +68,13 @@ npm pack . --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-frieren-fan-ui-0.2.0.tgz --ignore-scripts
 ```
 
-For original-software distribution, published code-only v0.2.0 substitutes neutral SVG decoration for fan WebP, retains original software vector art and license exclusions, and has validated offline archives. Install the [public umbrella package](https://github.com/users/brajesh31-dev/packages/npm/package/frieren-fan-ui) with your authorized GitHub Packages registry session:
+Historical published v0.2.0 substitutes neutral SVG decoration for fan WebP, includes HTML and retains original software vector art and license exclusions. Its offline verification is historical, not strict v0.3.0 evidence. Install the [public umbrella package](https://github.com/users/brajesh31-dev/packages/npm/package/frieren-fan-ui) with your authorized GitHub Packages registry session:
 
 ```sh
 npm install @brajesh31-dev/frieren-fan-ui@0.2.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-All 25 standalone controls and one umbrella were published and integrity-verified at v0.1.0 in the [successful registry publishing run](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51764833081); public visibility was independently confirmed. The original 25 independent controls retain their exact v0.1.0 install commands and local guides. The two new public packages are linked in the expansion section. The [original verified release](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.1.0) and [v0.2.0 incremental release](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.2.0) contain neutral tarballs and checksums; GitHub's automatic source archives remain illustrated source, not code-only distributions. No public npm registry publication is instructed.
+All 25 standalone controls and one umbrella were published and integrity-verified at v0.1.0 in the [successful registry publishing run](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51764833081); public visibility was independently confirmed. The original 25 independent controls retain their exact v0.1.0 install commands and local guides. The two new public packages are linked in the expansion section. The [original verified release](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.1.0) and [v0.2.0 incremental release](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.2.0) contain neutral tarballs and checksums; GitHub's automatic source archives remain illustrated source, not code-only distributions. Public npm staging remains deferred; historical package commands are not proof of strict v0.3.0 availability.
 
 ## Component catalog
 
@@ -103,9 +105,11 @@ All 25 standalone controls and one umbrella were published and integrity-verifie
 | Spellbook studio | [Spellbook Lettering](spellbook-lettering/index.html) | Meadow notes |
 | Puzzle trail | [Memory Pairs](memory-pairs/index.html) | 1/4 pairs · 1 attempts |
 | Journey maps | [River Crossing](river-crossing/index.html) | Depart 08:00 +1 day · wait 600 min · arrive 08:45 +1 day |
+| Journey maps (native custom element) | [Trail Weave](trail-weave/index.html) | first distance 8, independent 0 |
+| Spellbook studio (native custom element) | [Moonlit Panel Compare](moonlit-panel-compare/index.html) | first position 100, independent 75 |
 
 
-Each entry below links the illustration, actual standalone implementation, source-specific state/accessibility guide and executable example. Expected fixture outcomes come from the actual source and existing browser assertions; static checks alone do not establish browser passing status.
+Each entry below links the illustration, actual standalone implementation, source-specific state/accessibility guide and executable example. Expected fixture outcomes come from the actual source and existing browser assertions; static checks alone do not establish browser passing status. The v0.1.0 per-panel install commands refer to immutable historical releases, not the proposed strict v0.3.0. The two new native chapter guides remain linked in the expansion section.
 
 ### Journey maps
 
@@ -299,7 +303,7 @@ Draw a purely decorative radial geometric sigil with selectable point count and 
 
 <img src="ink-blender/assets/ink-blender.webp" width="225" alt="Original unofficial Ink Blender journey scene">
 
-Blend two digital ink values in true RGB interpolation and export the resulting color value as a swatch record. Two hex digital inks decoded to RGB channels; ratio0–100 linearly interpolates each encoded channel then rounds to nearest integer. Swap reverses inks and complements ratio, preserving mix. Set black, white, ratio50; display #808080. Swap maintains equivalent mix; export JSON mix lowercase #808080. Check ratio endpoints exactly match input colors. Expected representative result: **#808080**. Local ink-blend.json; digital RGB model, not paint chemistry or product advice.
+Blend two digital ink values in true RGB interpolation and export the resulting color value as a swatch record. Two hex digital inks decoded to RGB channels; ratio0–100 linearly interpolates each encoded channel then rounds to nearest integer. Swap reverses inks and complements ratio; mathematically equivalent interpolation is intended, but floating-point half-rounding ties can produce a one-unit channel difference. Set black, white, ratio50; display #808080. Swap maintains equivalent mix; export JSON mix lowercase #808080. Check ratio endpoints exactly match input colors. Expected representative result: **#808080**. Local ink-blend.json; digital RGB model, not paint chemistry or product advice.
 
 [Standalone](ink-blender/index.html) · [Complete guide](ink-blender/README.md) · [Example](ink-blender/examples/index.html) · [API](ink-blender/API.md)
 
@@ -367,6 +371,60 @@ Reveal matching fictional travel souvenirs, count attempts and keep matched card
 
 `npm install @brajesh31-dev/frieren-memory-pairs@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts`
 
+## Native worked recipes
+
+These are synthetic reproduction steps from the original source tests and independent example fixtures, not a new observed pass. For the 25 original native DOM IIFEs, use the standalone source document. The two native custom elements have separately scoped shadow DOM and independent two-instance examples. Never use any of the modeled output for real travel, weather/astronomy, navigation, transport, lodging, currency, survival or resource decisions.
+
+| Source chapter | Try | Expected native state | Model boundary |
+|---|---|---|---|
+| [Pathfinder Map](pathfinder-map/index.html) | Close Bridge; choose Bridge destination. | 6→10 model units, then No route. | Fixed weighted story graph; closure removes incident edges. No location or travel guidance. |
+| [Signpost Bearing](signpost-bearing/index.html) | Reverse the starting displayed angle, then North. | 45° NE →225° SW and needle rotation 0 afterward. | Decorative angle sectors, not GPS or compass data. |
+| [Trail Progress](trail-progress/index.html) | Press End, then Start. | 100% COMPLETE and marker x=300, then initial y=180. | Decorative path fraction, not actual distance or route. |
+| [Journey Calendar](journey-calendar/index.html) | Set 2028-03-01 and offset −1. | 2028-02-29. | Date-only local arithmetic, not real arrangements or appointment scheduling. |
+| [Itinerary Order](itinerary-order/index.html) | Move Village later; export and Undo. | Forest inn first, Village second in JSON, then Village first. | Reordering preserves stop count and ten-day abstract total; no navigation/itinerary service. |
+| [Pack Balance](pack-balance/index.html) | Swap left/right, then Equal. | Left +1 tokens →Right +1 tokens, beam transform rotate(0 170 88). | Toy visual token balance, not physical load, survival or measuring instrument. |
+| [Supply Shares](supply-shares/index.html) | Set 24 tokens and four people. | 4 share cards, 24 token spans, 24 ÷ 4 = 6 R 0. | Whole-number model shares/remainder; no food or resource planning. |
+| [Coin Purse](coin-purse/index.html) | Observe initial points, Break, then Clear. | 27 points preserved with six coin icons; then 0 points. | Symbolic denomination arithmetic, no actual currency or financial transaction. |
+| [Trader Inventory](trader-inventory/index.html) | Filter Paper, sort stock, reserve Map scroll; enable Available, then release. | Map scroll first; one visible item while zero stock hidden. | Counts and finite mock inventory; no actual merchant/reservation. |
+| [Travel Journal](travel-journal/index.html) | Add default note, remove record 2, Undo and export. | Earlier sample date appears first, exported first id=2 restored. | Stable IDs, chronological sort and deletion restore; local notes only. |
+| [Sigil Geometry](sigil-geometry/index.html) | Set n=10 and step 4, download SVG. | 10 line nodes; 10 POINTS · STEP 4. | Decorative modular geometry; no ritual, equipment or action. |
+| [Ink Blender](ink-blender/index.html) | Set endpoints #000000 and #ffffff at 50%; Swap and export. | #808080 remains in blend export. | RGB channel interpolation, not physical ink, mixing instructions or guaranteed WCAG. |
+| [Mosaic Rotation](mosaic-rotation/index.html) | Rotate, Undo, paint Tile 2. | Tile 1 gold then sage; Tile 2 sage. | Decorative color grid mapping and prior snapshot. |
+| [Star Links](star-links/index.html) | Connect same sample pair twice; Undo. | New pair warning, one line only, then zero. | Distinct decorative graph links, no actual constellations or navigation. |
+| [Lunar Page](lunar-page/index.html) | Choose Full then New. | 50.0% initially, 100.0% Full, empty light path New. | Fixed illustrative cycle, not actual astronomy. |
+| [Memory Years](memory-years/index.html) | Select Earlier era, choose Village as second memory. | Two visible cards; span changes 41→20 years. | Fixed invented date labels, filtering does not imply real age/history claims. |
+| [Guild Notices](guild-notices/index.html) | Search map and favorite Village map; Clear filter, enable favorites. | One notice remains visible. | Separate local filter/favorite state; no external posting. |
+| [Inn Night Math](inn-night-math/index.html) | Set four nights and model rate 18, export. | Default 72 points; exported total 144. | Fictional arithmetic, no booking, lodging offer or real currency. |
+| [Grimoire Bookmark](grimoire-bookmark/index.html) | Save mark, change page to 80, Restore. | Page 45, 37.5% READ. | Snapshot page and total, local not persistent reading account. |
+| [Letter Sort](letter-sort/index.html) | File default selected letter, choose Archive, file again; Undo. | 1/4 FILED then Meadow note in Archive, then restored earlier tray. | Local record classification, not sending or inbox sync. |
+| [Flower Sigil](flower-sigil/index.html) | Choose 9 petals and width 32, export. | 9 ellipse nodes, first rx 32; SVG contains ellipse. | Decorative vectors, no botanical/physical fabrication advice. |
+| [Camp Clock](camp-clock/index.html) | Set 00:15 and shift −60. | 23:15 · previous day, initially 00:30 · next day. | Date-free clock arithmetic, not a real event or time-zone forecast. |
+| [Spellbook Lettering](spellbook-lettering/index.html) | Set font size 26 and line 20, export. | Actual line height 52px, exported size 26. | Digital typography parameters only. |
+| [Memory Pairs](memory-pairs/index.html) | Reveal cards 1/4, then 2/3 and Hide unmatched. | 1/4 pairs, Card 2 hidden again. | Fixed sample symbol deck and separate reveal/matched state. |
+| [River Crossing](river-crossing/index.html) | Set sample time 22:00 and duration 45. | 08:00 +1 day departure, 600 min wait, 08:45 +1 day arrival. | Mock timetable only, not actual river crossing, departure advice or safety. |
+| [Trail Weave](trail-weave/index.html) | On first Trail Weave instance choose Bridge then Camp. | distance 8, path inn/bridge/camp; independent distance 0. | Native Web Component with real path state, independent instances and budget. Embedded original landscape/art stays source-only for strict next distribution. |
+| [Moonlit Panel Compare](moonlit-panel-compare/index.html) | Run Moonlit Panel Compare sample to reveal first instance completely. | first 100, second 75. | Native range/pointer controls real clip boundary, second instance remains configured; original paired scenes embedded in runtime stay source-only. |
+
+## Strict v0.3.0 candidate
+
+Historical [v0.1.0](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.1.0) (target f7433cda7d44d3c8bcc670d7733a5f51c3b4a647) and [v0.2.0](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.2.0) (target 383d3f2af0d82bc040ad7908a5e02ccb8bed1701) and all 28 public package names/29 verified versions are preserved. Their historic neutral-art/HTML distribution is not the stricter next package edition. Source audit baseline 59b95839ade035f9b05ab1751e4d3e773096fc34 preserves all 27 controls and original artwork.
+
+The separate proposed v0.3.0 includes 25 eligible legacy original generic JS/CSS runtimes and their existing audited type-only selector/fixture declarations, plus one umbrella. The two native web components Trail Weave and Moonlit Panel Compare contain original authored SVG landscapes/scenes embedded in JS, so they are entirely held from the strict new compatibility/rights boundary. Their gallery, examples, native APIs and historic individual v0.1.0 packages are unchanged. Generic dynamic geometry emitted by eligible components is original code behavior, not bundled visual artwork. Do not rewrite source just to remove art or publish a modified binary as exact original code.
+
+Strict archive includes exact audited script/style/types, approved code-focused docs/license/metadata, no HTML, artwork or neutral SVG replacements, example pages, named franchise data beyond necessary identity, new source-side type files, media/audio or bundled tooling. Distinct GitHub organization, personal npm and organization npm forms imply 26 candidate identities per form (78 offline variants only if actually built/verified). Public npm staging deferred. New package version identity is not actual availability and no v0.3.0 release/registry result is claimed.
+
+    Source gallery (27 documents) -> native IIFEs / 2 custom elements
+                          |
+                actual source examples and artwork
+
+    Strict candidate (25 legacy controls) -> installed JS/CSS + vetted types
+                          |
+                compatible isolated consumer markup
+                          |
+                native state / exact byte provenance
+
+The eligible source IIFEs use document-global IDs and native events; type-only controls describe selector/fixture shape, not runtime importable factory or custom events. A strict consumer supplies compatible isolated host markup, labels and independent lawfully usable art. Source markup/art may be authorized separate local test fixtures only, never package content. Verify actual installed JS/CSS response paths and bytes for individual and umbrella forms, no source fallback. See [Package inventory](docs/PACKAGES.md), [Installation](docs/INSTALLATION.md), [Testing](docs/TESTING.md) and [Release](docs/RELEASE.md).
+
 ## Practical integration and state ownership
 
 The collection uses distinct state patterns rather than a centralized shared application. Travel Journal owns monotonic record identifiers, a chronological projection and removal history; Itinerary Order owns a copy of a four-record array and an adjacent-move history. An Undo operation restores actual prior state rather than guessing based on the current visual position. Each component resets independently when its document reloads. In Grimoire Bookmark, saving keeps both the count and location; editing the total later does not mutate the snapshot. Restoring the mark changes the two fields together. These distinct patterns are useful examples of keeping source-of-truth data independent of decorative presentation.
@@ -375,11 +433,11 @@ Mathematical outputs have clear model boundaries. Coin Purse preserves model-poi
 
 For integration, use the actual API selectors and fixture JSON. The independent examples load a local same-origin iframe; native control events act on the existing component rather than a duplicate implementation. A plain value assignment alone may not trigger a change event. Read the actual output after the native transition. A dynamic named control is referenced by its current title or aria-label, so preserve meaningful labels when adjusting a host. The selector guide records static controls, and the relevant fixture or state tutorial explains generated controls, ordering and invariants. Do not infer a successful result from a drawing that still contains old output.
 
-Neutral code-only archives keep original software and decorative SVG geometry, but do not convey fan raster imagery. The illustrated source remains a separate presentation edition. A component can draw its own original decorative vectors for an explicit local download without bundling anime art. JSON exports include local invented records or styling parameters, not actual personal information. No default upload or external action is provided. Test both editions independently before publishing, including image decode and narrow screen layout; a static test alone cannot establish successful browser behavior.
+Historical neutral-art/HTML archives retained original code and decorative SVG artwork without fan raster imagery. Proposed strict v0.3.0 instead excludes all artwork/HTML and both embedded-art custom components. The illustrated source remains a separate presentation edition. A component can draw its own original decorative vectors for an explicit local download without bundling anime art. JSON exports include local invented records or styling parameters, not actual personal information. No default upload or external action is provided. Test historical source, strict archive and actual installed native consumers separately; a static test alone cannot establish successful browser behavior.
 
 ## Architecture and verification
 
-Each component folder retains the original standalone HTML, stylesheet, script and illustration bytes. The script uses a local closure and the companion DOM, so the component itself is not a global framework API. The machine-readable catalog lists entrypoints, assets, packages, scenarios and tests. The new independent contracts capture source-declared control attributes and output selectors. New example fixtures specify concrete actions and exact expected text. Original browser tests and original runtime code remain unchanged.
+Each component folder retains the original source markup, style, script and illustration. Of the 27 controls, 25 use local closure and companion DOM; Trail Weave and Moonlit Panel Compare are independent native custom elements with real typed APIs. The machine-readable catalog lists entrypoints, assets, packages, scenarios and tests. The new independent contracts capture source-declared control attributes and output selectors. New example fixtures specify concrete actions and exact expected text. Original browser tests and original runtime code remain unchanged.
 
 For integration, retain relative paths and use a separate iframe:
 
@@ -401,10 +459,10 @@ npm run test:security
 npm run test:browser
 npm run test:examples
 npm run test:pack
-node tools/stage-code-packages.cjs dist/code-only
+ # Historical neutral stage is documented separately; not strict preparation
 ```
 
-The legacy browser suite preserves tests for all 25 original controls and the gallery at 930, 390 and 320 CSS pixels. The independent example suite exercises all 27 controls at the same three widths, including reduced motion and the two new native custom elements. Static contracts and local package installation exercise file integrity, not runtime browser behavior. The neutral stage and Pages artifact require their own browser checks. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
+The legacy browser suite preserves tests for all 25 original controls and the gallery at 930, 390 and 320 CSS pixels. The independent example suite exercises all 27 controls at the same three widths, including reduced motion and the two new native custom elements. Static contracts and local package installation exercise file integrity, not runtime browser behavior. The historical neutral stage, proposed strict installed runtime and Pages artifact require their own browser evidence. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
 
 ## Accessibility and design
 
@@ -412,17 +470,17 @@ Use native labels and visible focus rings. Textual status, counts, validation an
 
 ## Security and release boundaries
 
-All production components are dependency-free and local. They do not send data externally, make payments, calculate current astronomical conditions or perform actual travel, booking or communications. Some provide explicit offline JSON or decorative SVG downloads. Never enter private data. Preserve the software-only license and neutral archive boundary.
+All production components are dependency-free and local. They do not send data externally, make payments, calculate current astronomical conditions or perform actual travel, booking or communications. Some provide explicit offline JSON or decorative SVG downloads. Never enter private data. Preserve the software-only license and new strict artwork-free archive boundary.
 
 The development-only browser runtime is locked and audited. Retain automated security alerts, legitimate security update proposals and private vulnerability reporting wherever available. The repository preference for a maintained main history is not a reason to weaken protections. The scheduled read-only audit complements, not replaces, real security remediation.
 
-GitHub Pages deployment is gated by source, offline archive, neutral staged and built artifact verification. Release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication. The v0.1.0 and v0.2.0 releases have been independently verified. The registry now has 28 distinct public package names and 29 verified versions, counting the two umbrella versions; future releases still require actual QA and registry verification. Visibility and billing are separate account-level facts. Package distribution must not include fan raster art. Official anime IP remains excluded.
+GitHub Pages deployment is gated by source, offline archive, neutral staged and built artifact verification. Release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication. The v0.1.0 and v0.2.0 releases have been independently verified. The verified historical registry record has 28 distinct public package names and 29 verified versions, counting the two historical umbrella versions; new v0.3.0 requires actual strict QA and independent publication verification. Visibility and billing are separate account-level facts. New strict packages exclude all art/HTML, source examples, named franchise data, new declarations/media and both embedded-art custom components. Official anime IP remains excluded.
 
 ## Search discovery and verified deployment
 
-The [live gallery](https://brajesh31-dev.github.io/frieren-fan-ui/) declares the canonical Pages URL, accurate description and Open Graph/Twitter fields. The preview is the existing original unofficial illustration. The Pages artifact generates [sitemap.xml](https://brajesh31-dev.github.io/frieren-fan-ui/sitemap.xml) from the component catalog: 28 unique URLs, root plus each independently usable panel. The updated catalog-generated artifact passed hosted verification, and the deployed gallery displays all 27 controls. These fields describe an unofficial source project, not an officially licensed anime product or verified search ranking.
+The [live gallery](https://brajesh31-dev.github.io/frieren-fan-ui/) declares the canonical Pages URL, accurate description and Open Graph/Twitter fields. The preview is the existing original unofficial illustration. The Pages artifact generates [sitemap.xml](https://brajesh31-dev.github.io/frieren-fan-ui/sitemap.xml) from the component catalog: 28 unique URLs, root plus each independently usable panel. The historical catalog-generated artifact passed hosted verification and displayed all 27 controls; new work must be verified independently. These fields describe an unofficial source project, not an officially licensed anime product or verified search ranking.
 
-The [source, example, neutral code-only and built artifact verification workflow](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769163611) and [locked security review](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769163616) passed. The original 25 control behaviors and artwork are preserved. The code-only root removes live canonical and sharing metadata, replaces its description with neutral package information, and omits original raster artwork. Future versions must repeat browser and archive verification; a static test or local package alone cannot establish deployment or publication.
+The [source, example, neutral code-only and built artifact verification workflow](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769163611) and [locked security review](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769163616) passed. The original 25 control behaviors and artwork are preserved. Historical neutral staging removed live canonical/sharing metadata, used neutral package information and omitted original raster artwork. New strict archives omit complete root HTML and all artwork. Future versions must repeat browser and archive verification; a static test or local package alone cannot establish deployment or publication.
 
 ## Developer documentation
 
