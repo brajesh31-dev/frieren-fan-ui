@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "river-crossing",
+  "scenario": "Clearing toy time retains stale display; reset and next-day arithmetic model only.",
+  "sourceSha256": "165aa81e9568608075d1e12af3dff2218a0da927da1bfbdf99fe4a3cd1a2678b",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "Depart 16:00 · wait 45 min · arrive 16:30"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#time",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Depart 16:00 · wait 45 min · arrive 16:30"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Depart 16:00 · wait 45 min · arrive 16:30"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#time",
+        "value": "22:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Depart 08:00 +1 day · wait 600 min · arrive 08:30 +1 day"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
