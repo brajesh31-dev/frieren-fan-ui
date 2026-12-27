@@ -1,10 +1,28 @@
+
 # Code-only release and registry process
 
-Original illustrated source is private in npm package manifests. Use the staging tool in a fresh output directory; it produces independently installable neutral code-only archives, SHA256SUMS and packages.json including SHA512 integrity. Each archive must omit fan raster artwork. The original source and neutral staged UI both require actual browser checks before release.
+Original illustrated source is private; old neutral HTML/SVG stage and publication tools remain historical local-only context for the new proposed strict v0.3.0. No old package/version or release assets are to be changed. The 27 live source controls, 26 WebP illustrations and 2 existing original SVG assets remain intact.
 
-The explicit manual GitHub Release workflow requires confirmation release-code-only on main, gates source contracts, security, locked audit and runtime/package QA, then creates a version tag without overwrite and uploads only the code-only archives selected by the versioned release plan plus checksums and manifest; the original 26 v0.1.0 archives remain immutable. GitHub automatically generated source archives may contain the existing fan artwork; only the explicit tarball attachments are the code-only distributions.
+## Proposed strict v0.3.0 candidate
 
-GitHub Packages publication requires manual confirmation publish-github-packages on main and user-approved scope, account quota and visibility. Publisher verifies exact archive integrity, refuses mismatching existing versions and targets only https://npm.pkg.github.com. Standard public runner use and actual billing must be verified. Never publish to npmjs.org, expose credentials or authorize purchases. Local packages and a passing static suite are not proof of publication.
+Audit exact baseline 59b95839ade035f9b05ab1751e4d3e773096fc34. 25 generic eligible legacy original JS/CSS runtimes and existing vetted type-only declarations plus umbrella (26 identities per destination/scope, 78 offline variants across GitHub organization and personal/organization npm if actually built). Trail Weave and Moonlit Panel Compare are excluded entirely because authored vector art is embedded in runtime. Historic individual v0.1.0 remain unchanged. Strict archive contains only exact JS/CSS/vetted existing declarations and approved code-focused documents/license/metadata: no HTML, fan/neutral or other artwork, source examples, protected names beyond identity, new type declarations, media/audio or tool/dependency code. See [Package inventory](PACKAGES.md).
+
+## Gates and separation of evidence
+
+| Gate | Evidence |
+|---|---|
+| Original source | exact SHA/27 controls/26 WebP+2 SVG preserved, contracts and link checks |
+| Original browser | 25 legacy scenarios plus gallery at 930/390/320, 27 executable examples ×3, two actual Web Component APIs |
+| Historical neutral HTML/SVG stage | historic source/neutral archives and browser cases; not new strict proof |
+| Strict offline | 26 per scope/destination, 78 if actually built, exact code/type hashes, allowed tar paths, digests and export resolution |
+| Strict installed browser | 25 eligible native controls using both individual and umbrella, real installed JS/CSS response paths and bytes |
+| Pages | exact main SHA hosted checks and observed live routes |
+| Security | actual CodeQL/advisory result/date and unavailable checks |
+| External artifacts | specific separately authorized named release/package SHA, name/version, digest and visibility |
+
+Build strict archives in fresh output and compare eligible JS/CSS, audited type declaration bytes to exact source. Install actual tarball with lifecycle scripts disabled in isolated offline consumer, verify actual installed browser responses/native actions using authorized local source markup/art only as external fixture. Do not use source fallback or historical neutral-stage passes as strict evidence. Public npm staging remains deferred; no upload or bypass of capacity limits/owner approval/2FA. Do not invoke historic publisher for strict candidate.
+
+Before separately authorized GitHub publication match exact reviewed source/hosted check SHA, archive identity/digests, scope, destination, visibility and account quota. A release and package are distinct actions. Source ZIP/tar automatically offered by GitHub at tags can include source artwork, distinct from explicit strict archives. Verify actual named assets and registry versions/integrity/visibility after action. Do not overwrite released assets or retry auth/network errors as absent version; on interruption reconcile actual external state before separately authorized retry. No new v0.3.0 availability asserted. Record exact check result, held components, unverified limitations and live routes.
 
 ## Verified v0.1.0 publication
 
@@ -12,6 +30,6 @@ On 25 December 2026, [v0.1.0](https://github.com/brajesh31-dev/frieren-fan-ui/re
 
 ## Verified v0.2.0 publication
 
-On 25 December 2026, [v0.2.0](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.2.0) was published from commit `383d3f2af0d82bc040ad7908a5e02ccb8bed1701`, after [Pages and artifact verification](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769163611) and [security review](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769163616) succeeded. [Release workflow](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769711309) and [registry workflow](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769650481) verified exactly the umbrella v0.2.0, Trail Weave v0.1.0, and Moonlit Panel Compare v0.1.0. The release includes three uploaded code-only tarballs, SHA256SUMS and packages.json; the original v0.1.0 release assets were not overwritten. The registry verified the integrity of all three versions; 28 distinct public package names were independently confirmed. The enlarged gallery has 27 live components; no public npm registry publication is authorized.
+On 25 December 2026, [v0.2.0](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.2.0) was published from commit `383d3f2af0d82bc040ad7908a5e02ccb8bed1701`, after [Pages and artifact verification](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769163611) and [security review](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769163616) succeeded. [Release workflow](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769711309) and [registry workflow](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769650481) verified exactly the umbrella v0.2.0, Trail Weave v0.1.0, and Moonlit Panel Compare v0.1.0. The release includes three uploaded code-only tarballs, SHA256SUMS and packages.json; the original v0.1.0 release assets were not overwritten. The registry verified the integrity of all three versions; 28 distinct public package names were independently confirmed. The enlarged gallery has 27 live components; public npm staging remains deferred.
 
 Review [installation](INSTALLATION.md), [dependency policy](DEPENDENCIES.md) and [test procedure](TESTING.md). Keep security protections intact.
