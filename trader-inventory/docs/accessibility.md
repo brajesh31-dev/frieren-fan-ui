@@ -15,3 +15,10 @@ Actual practice: Select Paper and stock sort, Map scroll first; reserve it then 
 ### Output feedback
 
 The fixture expects 1 ITEMS at `#summary`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard check
+
+Reserve/Release rebuilds row buttons and may hide a depleted row entirely with Available-only; inspect next focus and disable filter to reveal the row for release.
+
+Static inspection does not establish current assistive-technology results.
