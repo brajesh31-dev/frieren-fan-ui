@@ -30,3 +30,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Local ink-blend.json; digital RGB model, not paint chemistry or product advice. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state contract
+
+Blend ratio is fraction of ink B, arithmetic rounded independently per RGB channel; no physical material/chemical formula. Swap exchanges both colors and complements ratio; mathematically equivalent weights, but floating-point rounding near exact half-channel boundaries may differ by one unit. Do not assert byte-exact invariance for every possible color/ratio. Export ink-blend.json contains a,b,ratio (0–1),mix lowercase; displayed hex uppercase. [Independent source-derived fixture](../tests/fixtures/edge-state.json) lists expected observations from fresh source; hosted verification remains pending. No existing fixture or runtime changed.
