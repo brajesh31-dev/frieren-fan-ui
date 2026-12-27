@@ -54,3 +54,7 @@ npm install @brajesh31-dev/frieren-moonlit-panel-compare@0.1.0 --registry=https:
 ```
 
 The [registry publishing workflow](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51769650481) verified this exact version's integrity. The [v0.2.0 release](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.2.0) also includes this component's code-only v0.1.0 archive, SHA256SUMS and packages.json for offline verification. Public package visibility was independently confirmed; remote installation still requires a valid registry session.
+
+## New strict distribution boundary
+
+For the new strict v0.3.0 edition, Moonlit Panel Compare is held source-only: its existing runtime embeds the authored vector landscape itself, not merely a generic clipping operation. Exact existing v0.1.0 package and v0.2.0 release archive remain preserved. No new v0.3.0 install coordinate or public npm submission is offered. The ongoing source gallery and its independent authored scene remain unchanged.
