@@ -12,6 +12,10 @@ Set n10 and step4; 10 POINTS · STEP 4 and 10 line nodes. Export SVG contains ac
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Effective step is min(n−1, requested step) and may differ from slider after reducing n. Exactly n decorative line elements, even if pairs overlap; step/count common factors can generate separate cycles. Read effective summary. Existing local SVG serialization of the source drawing is not executed; no physical fabrication, official seal, credential, or authority.
+
 ### Input targets
 
 - `#n` — input range; declared attributes {"type": "range", "min": "5", "max": "12", "value": "7"}
@@ -27,3 +31,6 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Local decorative-sigil.svg, no ritual, practical instructions or real map geometry. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+
+The separate [native edge-state fixture](../tests/fixtures/edge-state.json) records source-derived expected transitions without replacing the original executable scenario. Browser verification remains separate.
