@@ -7,3 +7,5 @@ Keep Dependabot alerts, security updates and private vulnerability reporting ena
 Read-only audit workflow complements actual remediation. If an advisory affects a locked package, evaluate impact, select a supported fixed version with verified integrity and rerun all browser and package checks. Do not publish a vulnerable candidate or claim a browser install passed if its official download failed. No local token files, node_modules, browser binaries or npm caches belong in source.
 
 See [verification](TESTING.md), [security](../SECURITY.md), [threat model](THREAT_MODEL.md).
+
+The original legacy and Web Component source has zero runtime dependencies. Strict v0.3.0 candidate preserves that for eligible original JS/CSS and audited existing type-only selectors. Old neutral HTML/SVG staging and new strict installed archive verification are separate. Keep tool dependencies, browser binaries and package caches out of candidate archive. Public npm staging deferred.
