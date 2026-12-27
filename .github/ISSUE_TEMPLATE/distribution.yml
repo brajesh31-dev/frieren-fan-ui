@@ -1,0 +1,28 @@
+
+name: Strict candidate archive or installed-code issue
+description: Report an exact reproducible archive/runtime problem.
+title: "[Distribution]: "
+body:
+  - type: input
+    id: identity
+    attributes:
+      label: Scope, package name, version, source SHA and archive digest
+      description: Distinguish historic neutral 0.1.0/0.2.0 and strict candidate 0.3.0, local or actually verified registry.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Actual installed paths and native reproduction
+      description: Individual or umbrella mode, JS/CSS response paths and bytes, synthetic compatible host DOM, actual expected/observed state.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Reporting boundaries
+      options:
+        - label: No private records, credentials, protected material or actual navigation/financial/medical data included.
+          required: true
+        - label: Offline preparation and actual public registry availability distinguished.
+          required: true
