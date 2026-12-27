@@ -15,3 +15,10 @@ Actual practice: Set24 tokens and4 travelers; summary24 ÷ 4 = 6 R 0 and 4 cards
 ### Output feedback
 
 The fixture expects 24 ÷ 4 = 6 R 0 at `#summary`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard check
+
+Use per-traveler numeric label and remainder rather than counting glyphs. Slider changes rebuild illustrative cards only, preserving slider nodes and native keyboard focus.
+
+Static inspection does not establish current assistive-technology results.
