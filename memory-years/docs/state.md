@@ -26,3 +26,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Fictional timeline only; no actual biography or historical claim. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state contract
+
+Era filter changes visible memory cards only; comparison selectors continue to reference any fixed record including hidden ones. Span is absolute difference of signed invented year values; selecting same memory yields zero. No real biographies or dates. [Independent source-derived fixture](../tests/fixtures/edge-state.json) lists expected observations from fresh source; hosted verification remains pending. No existing fixture or runtime changed.
