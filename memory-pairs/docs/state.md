@@ -25,3 +25,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Local fixed puzzle, no external scoring or personal memory assessment. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state contract
+
+Only second distinct reveal increments attempt. Mismatched pair freezes all enabled cards until Close mismatch; a single open card cannot be closed by that action. Reset clears attempts/matched/open but keeps fixed deck. After redraw matching card is disabled and focus may be lost; navigate to next enabled card or reset via Tab. [Independent source-derived fixture](../tests/fixtures/edge-state.json) lists expected observations from fresh source; hosted verification remains pending. No existing fixture or runtime changed.
