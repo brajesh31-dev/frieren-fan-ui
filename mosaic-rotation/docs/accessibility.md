@@ -16,3 +16,10 @@ Actual practice: Rotate and undo: Tile1 gold then sage again. Paint Tile2 cream 
 ### Output feedback
 
 The fixture expects 6 COLORED at `#summary`; verify text content with reduced motion, without relying only on color. Verify 930, 390 and 320 CSS pixels for overflow. Local browser availability is required to run the real interaction checks. This guide is not certification of WCAG, assistive technology or all keyboard behavior. Report reproducible defects using component slug, viewport, actual focus and expected state.
+
+
+## Source-specific keyboard check
+
+After painting or rotating, use the current Tile N palette accessible name and Tab back into the grid. The runtime does not restore focus after replacing tile nodes; Undo/Reset remain persistent controls.
+
+Static inspection does not establish current assistive-technology results.
