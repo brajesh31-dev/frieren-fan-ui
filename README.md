@@ -17,7 +17,7 @@ The underlying anime property and character names remain with their rights holde
 - [Run locally and integrate](#run-locally-and-integrate)
 - [Component catalog](#component-catalog)
 - [Native worked recipes](#native-worked-recipes)
-- [Strict v0.3.0 candidate](#strict-v030-candidate)
+- [Verified strict v0.3.0 edition](#verified-strict-v030-edition)
 - [Practical integration and state ownership](#practical-integration-and-state-ownership)
 - [Architecture and verification](#architecture-and-verification)
 - [Accessibility and design](#accessibility-and-design)
@@ -405,13 +405,13 @@ These are synthetic reproduction steps from the original source tests and indepe
 | [Trail Weave](trail-weave/index.html) | On first Trail Weave instance choose Bridge then Camp. | distance 8, path inn/bridge/camp; independent distance 0. | Native Web Component with real path state, independent instances and budget. Embedded original landscape/art stays source-only for strict next distribution. |
 | [Moonlit Panel Compare](moonlit-panel-compare/index.html) | Run Moonlit Panel Compare sample to reveal first instance completely. | first 100, second 75. | Native range/pointer controls real clip boundary, second instance remains configured; original paired scenes embedded in runtime stay source-only. |
 
-## Strict v0.3.0 candidate
+## Verified strict v0.3.0 edition
 
 Historical [v0.1.0](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.1.0) (target f7433cda7d44d3c8bcc670d7733a5f51c3b4a647) and [v0.2.0](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.2.0) (target 383d3f2af0d82bc040ad7908a5e02ccb8bed1701) and all 28 public package names/29 verified versions are preserved. Their historic neutral-art/HTML distribution is not the stricter next package edition. Source audit baseline 59b95839ade035f9b05ab1751e4d3e773096fc34 preserves all 27 controls and original artwork.
 
-The separate proposed v0.3.0 includes 25 eligible legacy original generic JS/CSS runtimes and their existing audited type-only selector/fixture declarations, plus one umbrella. The two native web components Trail Weave and Moonlit Panel Compare contain original authored SVG landscapes/scenes embedded in JS, so they are entirely held from the strict new compatibility/rights boundary. Their gallery, examples, native APIs and historic individual v0.1.0 packages are unchanged. Generic dynamic geometry emitted by eligible components is original code behavior, not bundled visual artwork. Do not rewrite source just to remove art or publish a modified binary as exact original code.
+The separate verified GitHub v0.3.0 includes 25 eligible legacy original generic JS/CSS runtimes and their existing audited type-only selector/fixture declarations, plus one umbrella. The two native web components Trail Weave and Moonlit Panel Compare contain original authored SVG landscapes/scenes embedded in JS, so they are entirely held from the strict new compatibility/rights boundary. Their gallery, examples, native APIs and historic individual v0.1.0 packages are unchanged. Generic dynamic geometry emitted by eligible components is original code behavior, not bundled visual artwork. Do not rewrite source just to remove art or publish a modified binary as exact original code.
 
-Strict archive includes exact audited script/style/types, approved code-focused docs/license/metadata, no HTML, artwork or neutral SVG replacements, example pages, named franchise data beyond necessary identity, new source-side type files, media/audio or bundled tooling. Distinct GitHub organization, personal npm and organization npm forms imply 26 candidate identities per form (78 offline variants only if actually built/verified). Public npm staging deferred. New package version identity is not actual availability and no v0.3.0 release/registry result is claimed.
+Strict archive includes exact audited script/style/types, approved code-focused docs/license/metadata, no HTML, artwork or neutral SVG replacements, example pages, named franchise data beyond necessary identity, new source-side type files, media/audio or bundled tooling. Distinct GitHub organization, personal npm and organization npm forms imply 26 identities per form (78 verified offline variants). Public npm staging deferred. All 26 GitHub v0.3.0 versions and named prereleases were independently verified. Public npm variants remain offline only.
 
     Source gallery (27 documents) -> native IIFEs / 2 custom elements
                           |
@@ -433,7 +433,7 @@ Mathematical outputs have clear model boundaries. Coin Purse preserves model-poi
 
 For integration, use the actual API selectors and fixture JSON. The independent examples load a local same-origin iframe; native control events act on the existing component rather than a duplicate implementation. A plain value assignment alone may not trigger a change event. Read the actual output after the native transition. A dynamic named control is referenced by its current title or aria-label, so preserve meaningful labels when adjusting a host. The selector guide records static controls, and the relevant fixture or state tutorial explains generated controls, ordering and invariants. Do not infer a successful result from a drawing that still contains old output.
 
-Historical neutral-art/HTML archives retained original code and decorative SVG artwork without fan raster imagery. Proposed strict v0.3.0 instead excludes all artwork/HTML and both embedded-art custom components. The illustrated source remains a separate presentation edition. A component can draw its own original decorative vectors for an explicit local download without bundling anime art. JSON exports include local invented records or styling parameters, not actual personal information. No default upload or external action is provided. Test historical source, strict archive and actual installed native consumers separately; a static test alone cannot establish successful browser behavior.
+Historical neutral-art/HTML archives retained original code and decorative SVG artwork without fan raster imagery. Verified strict GitHub v0.3.0 instead excludes all artwork/HTML and both embedded-art custom components. The illustrated source remains a separate presentation edition. A component can draw its own original decorative vectors for an explicit local download without bundling anime art. JSON exports include local invented records or styling parameters, not actual personal information. No default upload or external action is provided. Test historical source, strict archive and actual installed native consumers separately; a static test alone cannot establish successful browser behavior.
 
 ## Architecture and verification
 
@@ -462,7 +462,7 @@ npm run test:pack
  # Historical neutral stage is documented separately; not strict preparation
 ```
 
-The legacy browser suite preserves tests for all 25 original controls and the gallery at 930, 390 and 320 CSS pixels. The independent example suite exercises all 27 controls at the same three widths, including reduced motion and the two new native custom elements. Static contracts and local package installation exercise file integrity, not runtime browser behavior. The historical neutral stage, proposed strict installed runtime and Pages artifact require their own browser evidence. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
+The legacy browser suite preserves tests for all 25 original controls and the gallery at 930, 390 and 320 CSS pixels. The independent example suite exercises all 27 controls at the same three widths, including reduced motion and the two new native custom elements. Static contracts and local package installation exercise file integrity, not runtime browser behavior. The historical neutral stage, verified strict installed runtime and Pages artifact require their own browser evidence. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
 
 ## Accessibility and design
 
@@ -474,7 +474,7 @@ All production components are dependency-free and local. They do not send data e
 
 The development-only browser runtime is locked and audited. Retain automated security alerts, legitimate security update proposals and private vulnerability reporting wherever available. The repository preference for a maintained main history is not a reason to weaken protections. The scheduled read-only audit complements, not replaces, real security remediation.
 
-GitHub Pages deployment is gated by source, offline archive, neutral staged and built artifact verification. Release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication. The v0.1.0 and v0.2.0 releases have been independently verified. The verified historical registry record has 28 distinct public package names and 29 verified versions, counting the two historical umbrella versions; new v0.3.0 requires actual strict QA and independent publication verification. Visibility and billing are separate account-level facts. New strict packages exclude all art/HTML, source examples, named franchise data, new declarations/media and both embedded-art custom components. Official anime IP remains excluded.
+GitHub Pages deployment is gated by source, offline archive, neutral staged and built artifact verification. Release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication. The v0.1.0 and v0.2.0 releases have been independently verified. The verified historical registry record has 28 distinct public package names and 29 verified versions, counting the two historical umbrella versions; new v0.3.0 passed strict QA and independent publication verification. Visibility and billing are separate account-level facts. New strict packages exclude all art/HTML, source examples, named franchise data, new declarations/media and both embedded-art custom components. Official anime IP remains excluded.
 
 ## Search discovery and verified deployment
 
@@ -489,3 +489,9 @@ The [source, example, neutral code-only and built artifact verification workflow
 - [Install and packages](docs/INSTALLATION.md) · [Testing](docs/TESTING.md) · [Performance](docs/PERFORMANCE.md) · [Troubleshooting](docs/TROUBLESHOOTING.md)
 - [Privacy](docs/PRIVACY.md) · [Threat model](docs/THREAT_MODEL.md) · [Security](SECURITY.md) · [Dependency policy](docs/DEPENDENCIES.md)
 - [Release](docs/RELEASE.md) · [Maintenance](docs/MAINTAINERS.md) · [Contribution](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Conduct](CODE_OF_CONDUCT.md) · [Changelog](CHANGELOG.md) · [Notice](NOTICE.md)
+
+## Verified v0.3.0 distribution record
+
+The [distribution inventory](docs/STAGING-INVENTORY.md) records 26 public GitHub package versions and named prereleases, with all 78 exact release attachments. All 52 public npm variants are prepared offline only, not submitted. GitHub Pages deployment passed and generated all 55 canonical URLs; direct public sitemap request initially timed out. Both earlier umbrella releases and their attachments, and all 29 historical package versions, remain intact.
+
+    npm install @brajesh31-dev/frieren-fan-ui@0.3.0 --registry=https://npm.pkg.github.com --ignore-scripts
