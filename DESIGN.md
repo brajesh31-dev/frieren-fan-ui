@@ -1,6 +1,6 @@
 # Sage and parchment journey visual handbook
 
-Pale sage borders, mist-blue geometry, aged parchment and restrained gold support the original peaceful illustrations. The recorded token inventories provide exact file-level values. The gallery and each independent model use visual context without relying on it for behavior. Preserve responsive stacked layout, native control focus, valid state text and rights notices. Keep source illustration and neutral code-only edition separate.
+Pale sage borders, mist-blue geometry, aged parchment and restrained gold support the original peaceful illustrations. The recorded token inventories provide exact file-level values. The gallery and each independent model use visual context without relying on it for behavior. Preserve responsive stacked layout, native control focus, valid state text and rights notices. Keep original source illustration, historical neutral HTML/SVG edition and strict proposed artwork-free v0.3.0 separate.
 
 ## Pathfinder Map
 
@@ -71,3 +71,5 @@ Four invented departure minutes 08:00,12:00,16:00,20:00; selects first not earli
 **Accessibility:** Native time/range labels, departure/wait/arrival explicit text; card highlights chosen model departure.
 
 **Boundary:** Invented timetable arithmetic only, not actual river crossing, ferry schedule or travel safety advice. Review [source guide](river-crossing/README.md), [fixture](river-crossing/examples/scenario.json) and [actual selector contract](river-crossing/API.md).
+
+The 27 source controls include 25 native IIFE panels and two actual native custom elements. Trail Weave and Moonlit Panel Compare original artistic SVG scenes are part of their real interaction; preserve these source and historical package assets, rather than rewriting runtime just to make a strict archive. The new original-code-only candidate excludes both and all artwork/HTML. Host documentation keeps generic native state, selector and fixture declarations separate from original art; consumer supplies markup, labels and independent cleared visuals. See [Package inventory](docs/PACKAGES.md).
