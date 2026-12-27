@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "component": "travel-journal",
+  "scenario": "Earlier neutral entry sorted, undo removal, blank rejection leaves count.",
+  "sourceSha256": "eef451ce20bd2aa3d0d9186e502e9e6ddb6d87b6f3784d13b65f30af0b70efd4",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "1 MEMORIES"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": "Paper note."
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 MEMORIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 MEMORIES"
+        },
+        {
+          "kind": "text",
+          "selector": "#entries .card:first-child small",
+          "expected": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#entries .card:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 MEMORIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 MEMORIES"
+        },
+        {
+          "kind": "text",
+          "selector": "#entries .card:first-child p",
+          "expected": "Paper note."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 MEMORIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 MEMORIES"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Choose date and memory."
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
