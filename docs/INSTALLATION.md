@@ -17,7 +17,7 @@ The historical neutral staged package replaced original raster art with geometri
 
 See [release](RELEASE.md), [example](EXAMPLES.md), [testing](TESTING.md).
 
-## Proposed strict v0.3.0 local consumer
+## Verified strict v0.3.0 local consumer
 
 Only when a real reviewed archive is prepared with verified identity/digest, install in isolated consumer:
 
@@ -27,4 +27,12 @@ The proposed umbrella is @brajesh31-dev/frieren-fan-ui@0.3.0, eligible single ex
 
 The eligible IIFEs are document-global, not exported initializer functions. Existing type-only selector and fixture types are not runtime exports. The two real custom elements remain in original source/historic packages. Individual/umbrella paths and type declarations follow actual new manifest export maps; verify exact installed paths and response-byte equality in a clean browser consumer. Use source markup/art as separately authorized external test fixture only, not archive content. Host supplies cleared presentation, text labels and accessibility review.
 
-New strict v0.3.0 availability requires actual separately authorized release and independent registry visibility checks. Public npm staging remains deferred. Do not switch registry/provider to bypass lookup/authentication or expose credentials. See [Package inventory](PACKAGES.md), [Testing](TESTING.md).
+New strict v0.3.0 GitHub availability and individual versions are independently verified. Public npm staging remains deferred. Do not switch registry/provider to bypass lookup/authentication or expose credentials. See [Package inventory](PACKAGES.md), [Testing](TESTING.md).
+
+## Verified strict umbrella installation
+
+With appropriate GitHub Packages authentication:
+
+    npm install @brajesh31-dev/frieren-fan-ui@0.3.0 --registry=https://npm.pkg.github.com --ignore-scripts
+
+Original JS/CSS plus exact existing audited source-only declarations, not illustrated HTML. See the [verified inventory](STAGING-INVENTORY.md). Public npm remains deferred.
