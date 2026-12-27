@@ -12,6 +12,10 @@ Connect default A/B once to1 LINKS, repeat to receive new-pair prompt without in
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Five fixed abstract vertices, unordered unique pair; same endpoint rejected, reversed existing edge also rejected. Undo pops latest accepted link. Rejected status may stay after successful connect/undo because draw does not clear it; compare actual count/SVG links. Existing local SVG save serializes source decorative host; no real astronomy, route, coordinates, navigation or export executed.
+
 ### Input targets
 
 - `#from` — select ; options A, B, C, D, E
@@ -29,3 +33,6 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Local constellation.svg purely fictional pattern, no astronomical prediction or navigation. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+
+The separate [native edge-state fixture](../tests/fixtures/edge-state.json) records source-derived expected transitions without replacing the original executable scenario. Browser verification remains separate.
