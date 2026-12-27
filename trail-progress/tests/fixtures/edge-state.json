@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "trail-progress",
+  "scenario": "Percentage and endpoints on abstract decorative path, no real travel/navigation.",
+  "sourceSha256": "aa9dc8b620f06e24f7ef9185bd795952410d06074b752e8363ff9c1fd66b31d9",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "35% COMPLETE"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#start"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0% COMPLETE"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#marker",
+          "name": "cx",
+          "expected": "25"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#marker",
+          "name": "cy",
+          "expected": "180"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#progress",
+        "value": "50"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "50% COMPLETE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#end"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "100% COMPLETE"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
