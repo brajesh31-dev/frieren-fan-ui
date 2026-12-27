@@ -32,7 +32,7 @@ jobs:
           node tools/test-premium-examples.cjs
       - name: Verify clean illustrated package installs
         run: npm_config_offline=true npm_config_audit=false npm_config_fund=false npm_config_update_notifier=false bash tools/verify-pack.sh
-      - name: Verify staged code-only archives and interactions
+      - name: Verify historical local-only neutral archives and interactions
         run: |
           export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
           node tools/stage-code-packages.cjs dist/code-only
@@ -42,6 +42,7 @@ jobs:
       - name: Assemble and verify gallery artifact
         run: |
           node tools/build-pages.cjs _site
+          node tools/add-pages-seo.cjs _site
           export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
           EXAMPLE_ROOT="$PWD/_site" node tools/test-premium-examples.cjs
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
