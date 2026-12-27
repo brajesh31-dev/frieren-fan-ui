@@ -27,3 +27,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Local flower.svg purely decorative rosette, no physical construction, ritual or real botany. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state contract
+
+Changing width or angle never changes petal count; ellipse nodes rebuilt every draw. Export is only the current decorative SVG markup via flower.svg, not artwork from the separate preview or real botanical identification. [Independent source-derived fixture](../tests/fixtures/edge-state.json) lists expected observations from fresh source; hosted verification remains pending. No existing fixture or runtime changed.
