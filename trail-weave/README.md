@@ -40,7 +40,11 @@ The original map uses cream paper, forest ink, a river and understated illustrat
 Run `node --test trail-weave/tests/contract.test.cjs` from the root or `node --test tests/contract.test.cjs` inside this folder. The browser test uses two distinct elements, keyboard focus and navigation, a composed event, removal and remount, plus the developer example. Automated checks verify the component's behavior, not a comprehensive accessibility certification. The model does not represent real geographic obstacles, distances, travel conditions, or safety decisions. This unofficial project has no affiliation with the anime rights holders; only original software and map art are licensed under MIT.
 
 
-## Install the verified public package
+## Historical v0.1.0 package and strict v0.3.0 boundary
+
+The verified historical v0.1.0 package and v0.2.0 release below remain intact. Trail Weave is held out of the proposed strict v0.3.0 code-only artifact because its exact runtime includes the authored illustrated SVG map. Removing a separate asset would not remove that illustration. No new v0.3.0 component command is offered; public npm submission remains deferred. Existing original-source and historical package use remain distinct.
+
+## Install the verified historical public package
 
 With an authorized GitHub Packages registry session, install the verified version using:
 
