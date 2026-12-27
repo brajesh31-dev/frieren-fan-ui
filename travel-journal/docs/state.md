@@ -12,6 +12,10 @@ Add default earlier 2026-12-23 memory; sorted first record date is earlier. Remo
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Local monotonically increasing ID, native ISO date and trimmed text; display and export sort by date then ID. Add retains fields, duplicate text/date allowed; ID never reused. Remove pushes entire object, Undo reinserts latest removed only (does not undo Add). Invalid Add status may stay after success/Undo. Named Remove buttons rebuilt without explicit focus recovery. Existing export all sorted entries, not a private real location diary; no download executed.
+
 ### Input targets
 
 - `#day` — input date; declared attributes {"type": "date", "value": "2026-12-23"}
@@ -27,3 +31,6 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Local travel-journal.json invented memories only, no private story or data upload. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+
+The separate [native edge-state fixture](../tests/fixtures/edge-state.json) records source-derived expected transitions without replacing the original executable scenario. Browser verification remains separate.
