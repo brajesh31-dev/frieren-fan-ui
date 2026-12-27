@@ -91,3 +91,7 @@ Four invented departure minutes 08:00,12:00,16:00,20:00; selects first not earli
 **Accessibility:** Native time/range labels, departure/wait/arrival explicit text; card highlights chosen model departure.
 
 **Boundary:** Invented timetable arithmetic only, not actual river crossing, ferry schedule or travel safety advice. Review [source guide](../river-crossing/README.md), [fixture](../river-crossing/examples/scenario.json) and [actual selector contract](../river-crossing/API.md).
+
+## Separate native and installed accessibility
+
+The two original authored-scene Web Components have independent native range/selection APIs and shadow parts; use their own keyboard and two-instance guides. They remain source-only for proposed strict v0.3.0 but continue to operate in source/historical edition. The eligible 25 legacy IIFEs require host native markup/labels and isolation; new strict code omits all HTML/art, so independently assess host labels, keyboard order, focus retention after dynamic redraw, text outcomes, contrast, 200% zoom and motion. Installed provenance verifies actual JS/CSS response, not accessibility conformance. No real travel/safety or astronomy guidance inferred from decorative state.
