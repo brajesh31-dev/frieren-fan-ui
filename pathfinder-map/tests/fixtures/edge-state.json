@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "component": "pathfinder-map",
+  "scenario": "Abstract graph closure and disconnected toy endpoint, not actual travel or navigation.",
+  "sourceSha256": "bbf25be327c054bb9aab95e30f9da753912f3c07f99df66cbcb607ef3ebf4445",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "DISTANCE 6"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#closed"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DISTANCE 10"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#end",
+        "value": "Bridge"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DISCONNECTED"
+        },
+        {
+          "kind": "text",
+          "selector": "#route",
+          "expected": "No route"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DISTANCE 6"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#end",
+        "value": "Inn"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DISTANCE 0"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
