@@ -50,14 +50,14 @@ The [public code-only package](https://github.com/users/brajesh31-dev/packages/n
 npm install @brajesh31-dev/frieren-memory-years@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-This registry version was published and integrity-verified by the [actual package workflow](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51764833081). The [code-only release attachments](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.1.0) also provide neutral archives and SHA256SUMS; the automatically generated illustrated repository source archives are not code-only. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. The historical v0.1.0 archives use neutral code-only decoration rather than the original fan-inspired WebP. The proposed stricter v0.3.0 contains exact original JS/CSS and audited existing type-only declarations with software license/package metadata, no HTML, source or neutral artwork, examples, fixtures or other media. It requires compatible authorized host markup; no new registry install availability is claimed. Historic v0.1.0 artifacts/commands remain unchanged; public npm submission deferred.
+This registry version was published and integrity-verified by the [actual package workflow](https://github.com/brajesh31-dev/frieren-fan-ui/actions/runs/51764833081). The [code-only release attachments](https://github.com/brajesh31-dev/frieren-fan-ui/releases/tag/v0.1.0) also provide neutral archives and SHA256SUMS; the automatically generated illustrated repository source archives are not code-only. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. The historical v0.1.0 archives use neutral code-only decoration rather than the original fan-inspired WebP. The verified strict GitHub v0.3.0 contains exact original JS/CSS and audited existing type-only declarations with software license/package metadata, no HTML, source or neutral artwork, examples, fixtures or other media. It requires compatible authorized host markup; the GitHub version and named prerelease are verified. Historic v0.1.0 artifacts/commands remain unchanged; public npm submission deferred.
 
 ## New strict v0.3.0 coordinate
 
-Only after verified publication and authorized registry access:
+With appropriate GitHub Packages authentication:
 
 ```sh
 npm install @brajesh31-dev/frieren-memory-years@0.3.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-[Independent edge scenario](tests/fixtures/edge-state.json) documents additional source-derived native transitions, not a new browser pass. Era filter changes visible memory cards only; comparison selectors continue to reference any fixed record including hidden ones. Span is absolute difference of signed invented year values; selecting same memory yields zero. No real biographies or dates.
+[Independent edge scenario](tests/fixtures/edge-state.json) documents additional native transitions; the exact source CI passed all 75 edge browser cases. Era filter changes visible memory cards only; comparison selectors continue to reference any fixed record including hidden ones. Span is absolute difference of signed invented year values; selecting same memory yields zero. No real biographies or dates.
