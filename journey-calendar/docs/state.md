@@ -26,3 +26,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 No real booking, scheduling service or time-zone forecast. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state contract
+
+Empty date triggers status Choose a date and returns before updating departure, arrival or summary, leaving old outputs. Valid input updates dates but does not clear previous status. Date arithmetic uses UTC midnight, model signed whole days; no real travel booking or timezone planning. [Independent source-derived fixture](../tests/fixtures/edge-state.json) lists expected observations from fresh source; hosted verification remains pending. No existing fixture or runtime changed.
