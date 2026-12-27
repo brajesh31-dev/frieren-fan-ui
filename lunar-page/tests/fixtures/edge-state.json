@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "lunar-page",
+  "scenario": "Slider is normalized imaginary cycle, not real astronomical prediction. Both 0 and 100 produce 0.0% illuminated and empty light path; 0 tagged waxing, 100 waning. Midpoint50 is full and labelled waxing by <= comparison. Presets set specific slider values; no date/location input.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#lit",
+      "expected": "50.0% illuminated"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Full"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#lit",
+          "expected": "100.0% illuminated"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "WAXING MODEL"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#phase",
+        "value": "100"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#lit",
+          "expected": "0.0% illuminated"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "WANING MODEL"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "New"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#lit",
+          "expected": "0.0% illuminated"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "WAXING MODEL"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
