@@ -1,6 +1,6 @@
 # Performance and local verification limits
 
-The runtime uses no external packages or service requests. Assess actual image decode, horizontal overflow and console errors. Compare timings on the same device; no benchmark grade is asserted. Small in-memory states are not production-scale storage. Artwork and neutral placeholder paths must remain correct.
+The runtime uses no external packages or service requests. Assess actual image decode, horizontal overflow and console errors. Compare timings on the same device; no benchmark grade is asserted. Small in-memory states are not production-scale storage. Original artwork and historical neutral placeholder paths must remain correct. Proposed strict v0.3.0 omits complete HTML/art and two embedded-art custom components, so measure actual installed-code host separately rather than inferring from gallery payload.
 
 ## Pathfinder Map
 
