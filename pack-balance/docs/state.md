@@ -12,6 +12,10 @@ Baseline left3/right2 gives Left +1 tokens. Swap → Right +1; Equalize produces
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+The toy token difference a−b drives decorative SVG beam rotation and count of square chips. Equal sets right count to left, not averaging, while Swap exchanges values. Summary is summed tokens. Native controls persist as static SVG stacks rebuild; read actual text count/comparison instead of inferring physical mass or equilibrium from angle. Not load, lifting, calibration or engineering guidance.
+
 ### Input targets
 
 - `#a` — input range; declared attributes {"type": "range", "min": "0", "max": "6", "value": "3"}
@@ -29,3 +33,6 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Fictional pack tokens only, not actual weight, packing, load or safety guidance. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+
+The separate [native edge-state fixture](../tests/fixtures/edge-state.json) records source-derived expected transitions without replacing the original executable scenario. Browser verification remains separate.
