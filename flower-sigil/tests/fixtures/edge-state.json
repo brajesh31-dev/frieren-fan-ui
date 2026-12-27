@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "flower-sigil",
+  "scenario": "Changing width or angle never changes petal count; ellipse nodes rebuilt every draw. Export is only the current decorative SVG markup via flower.svg, not artwork from the separate preview or real botanical identification.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 PETALS · 0°"
+    },
+    {
+      "kind": "count",
+      "selector": "#petals ellipse",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 PETALS · 0°"
+        },
+        {
+          "kind": "count",
+          "selector": "#petals ellipse",
+          "expected": 3
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "90"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 PETALS · 90°"
+        },
+        {
+          "kind": "count",
+          "selector": "#petals ellipse",
+          "expected": 3
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected state, not yet browser-verified; existing executable fixtures remain unchanged"
+}
