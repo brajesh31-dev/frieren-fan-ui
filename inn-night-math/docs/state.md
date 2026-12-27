@@ -28,3 +28,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 Local inn-estimate.json fictional arithmetic, not actual hotel quote, booking or financial advice. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state contract
+
+Only a fictional product of nights, rooms and model rate, no taxes/fees, real booking, real prices or currency. Export returns exact numeric fields nights,rooms,rate,total, not a reservation. Changing one value updates model immediately without history. [Independent source-derived fixture](../tests/fixtures/edge-state.json) lists expected observations from fresh source; hosted verification remains pending. No existing fixture or runtime changed.
