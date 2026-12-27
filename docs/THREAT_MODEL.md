@@ -1,6 +1,6 @@
 # Threat model and scope
 
-Important boundaries are public static source, local data, browser origin, neutral archive and manual publication tokens. Treat input as untrusted and preserve textContent or fixed safe SVG elements, avoid arbitrary HTML/network sinks. No real services, auth or payment. Keep security updates and alerts enabled; assess exact locked dependency advisories and review real repair proposals.
+Important boundaries are public illustrated source, local synthetic data, browser origin, historical neutral archive, strict original-code candidate and separately authorized publication tokens. Treat input as untrusted and preserve textContent or fixed safe SVG elements, avoid arbitrary HTML/network sinks. No real services, auth or payment. Keep security updates and alerts enabled; assess exact locked dependency advisories and review real repair proposals.
 
 ## Pathfinder Map
 
@@ -71,3 +71,5 @@ Four invented departure minutes 08:00,12:00,16:00,20:00; selects first not earli
 **Accessibility:** Native time/range labels, departure/wait/arrival explicit text; card highlights chosen model departure.
 
 **Boundary:** Invented timetable arithmetic only, not actual river crossing, ferry schedule or travel safety advice. Review [source guide](../river-crossing/README.md), [fixture](../river-crossing/examples/scenario.json) and [actual selector contract](../river-crossing/API.md).
+
+The source and historical package versions preserve original authored scenes and fan illustration exclusions. Strict proposed v0.3.0 entirely omits both embedded-art custom components, HTML/art/neutral replacements/examples/new type files/media; only audited generic original JS/CSS and vetted existing type-only declarations with code-focused docs/license/metadata. Verify exact archive paths, scope/version, export map, original bytes, artifact digest and actual installed runtime response paths in individual/umbrella consumers. No source fallback or new registry claim. Public npm staging deferred. Preserve historical assets and normal approval/security gates. See [Package inventory](PACKAGES.md).
