@@ -1,0 +1,1476 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "59b95839ade035f9b05ab1751e4d3e773096fc34",
+  "repo": "brajesh31-dev/frieren-fan-ui",
+  "version": "0.3.0",
+  "licenseSha256": "814aed1143c7e18a18a8ca12a260894fd385d2269b6e7e51f119f142ccae7af9",
+  "umbrellaBaseName": "frieren-fan-ui",
+  "currentControls": 27,
+  "held": [
+    {
+      "slug": "trail-weave",
+      "reasons": [
+        "JS embeds authored SVG landscape/scene artwork. Entire original custom element runtime and type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "trail-weave/trail-weave.js": "18dcc13f45a9bd40528ce29b2ad72c2454469078a197871c505873e92e502565",
+        "trail-weave/trail-weave.css": "671ac67f38fdff5d9eef2b9b5c088533fe2464d990baf9afc91d9264e4c7556f",
+        "trail-weave/types/component.d.ts": "7968fa2f02ee67f38f66950f73a599b92c13d2af83efcf7bc0512d2c6517b70e"
+      }
+    },
+    {
+      "slug": "moonlit-panel-compare",
+      "reasons": [
+        "JS embeds authored SVG landscape/scene artwork. Entire original custom element runtime and type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "moonlit-panel-compare/moonlit-panel-compare.js": "a7bc71ac321a395471d8c2673962de0c5f11d46df65d6c5c5bae3928426cd8f9",
+        "moonlit-panel-compare/moonlit-panel-compare.css": "49137d6112c86efc7d604f9e5dc9c6b063d10984c763fade71dca3c3c33d395f",
+        "moonlit-panel-compare/types/component.d.ts": "f7c891d87851fbe133b246416c0f6ca14561d65a73bb0d6d246f365ed0fcddea"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "pathfinder-map",
+      "baseName": "frieren-pathfinder-map",
+      "description": "Find the shortest modeled route between fictional villages, close a bridge, and inspect the changed SVG path and distance.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "map",
+          "element": "svg",
+          "viewbox": "0 0 340 240"
+        },
+        {
+          "id": "edges",
+          "element": "g"
+        },
+        {
+          "id": "nodes",
+          "element": "g"
+        },
+        {
+          "id": "route",
+          "element": "p"
+        },
+        {
+          "id": "start",
+          "element": "select",
+          "options": [
+            {
+              "value": "Inn"
+            },
+            {
+              "value": "Forest"
+            },
+            {
+              "value": "Bridge"
+            },
+            {
+              "value": "Town"
+            },
+            {
+              "value": "Lake"
+            }
+          ]
+        },
+        {
+          "id": "end",
+          "element": "select",
+          "options": [
+            {
+              "value": "Town"
+            },
+            {
+              "value": "Lake"
+            },
+            {
+              "value": "Inn"
+            },
+            {
+              "value": "Forest"
+            },
+            {
+              "value": "Bridge"
+            }
+          ]
+        },
+        {
+          "id": "closed",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "pathfinder-map/pathfinder-map.js": "bbf25be327c054bb9aab95e30f9da753912f3c07f99df66cbcb607ef3ebf4445",
+        "pathfinder-map/pathfinder-map.css": "54d2f16ccb6fac58713acb2213307fcd8dee191bf61d2346e883ce7a2f7ac7d0",
+        "pathfinder-map/types/component.d.ts": "596456f68b6ace5af014eadca9e42e67b28944976f07aab9da382f4c1b4166cd"
+      }
+    },
+    {
+      "slug": "signpost-bearing",
+      "baseName": "frieren-signpost-bearing",
+      "description": "Rotate an illustrative compass arrow by degrees and read the corresponding eight-direction label.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "needle",
+          "element": "g"
+        },
+        {
+          "id": "direction",
+          "element": "p"
+        },
+        {
+          "id": "degrees",
+          "element": "input",
+          "type": "range",
+          "value": "45",
+          "min": "0",
+          "max": "359"
+        },
+        {
+          "id": "reverse",
+          "element": "button"
+        },
+        {
+          "id": "north",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "signpost-bearing/signpost-bearing.js": "996e05c1364f238e78ba32d38acb2e43d3d27155061638e9fc70b0fdb4ef7923",
+        "signpost-bearing/signpost-bearing.css": "77187fb0a7614c16e9f7a465b236f56ed928c5e9206896cfd3449b0bc953bb9e",
+        "signpost-bearing/types/component.d.ts": "f45d52043d6adbaa374d9bfe8fe430ddc7c643dd95bc9af2bb781dd2f55bb74d"
+      }
+    },
+    {
+      "slug": "trail-progress",
+      "baseName": "frieren-trail-progress",
+      "description": "Move a marker along a fictional polyline by actual proportional segment length and inspect traveled and remaining units.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "trail",
+          "element": "svg",
+          "viewbox": "0 0 330 220"
+        },
+        {
+          "id": "line",
+          "element": "polyline",
+          "fill": "none",
+          "stroke": "#8aa89a"
+        },
+        {
+          "id": "marker",
+          "element": "circle",
+          "r": "10",
+          "fill": "#c4a35b",
+          "stroke": "#55776d"
+        },
+        {
+          "id": "distance",
+          "element": "p"
+        },
+        {
+          "id": "progress",
+          "element": "input",
+          "type": "range",
+          "value": "35",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "start",
+          "element": "button"
+        },
+        {
+          "id": "end",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "trail-progress/trail-progress.js": "aa9dc8b620f06e24f7ef9185bd795952410d06074b752e8363ff9c1fd66b31d9",
+        "trail-progress/trail-progress.css": "b6f6616995a0633c38577bee1d1675e76a18fb35ace4f4a72cc436f8adc53042",
+        "trail-progress/types/component.d.ts": "307cd3a113d36970c4def610e397a2ad926e772a69ff9b279fe29641d466bb8f"
+      }
+    },
+    {
+      "slug": "journey-calendar",
+      "baseName": "frieren-journey-calendar",
+      "description": "Calculate fictional arrival dates by adding or subtracting whole days from a chosen departure, including month and year changes.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "departure",
+          "element": "div"
+        },
+        {
+          "id": "arrival",
+          "element": "div"
+        },
+        {
+          "id": "day",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-28"
+        },
+        {
+          "id": "days",
+          "element": "input",
+          "type": "range",
+          "value": "7",
+          "min": "-30",
+          "max": "90"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "journey-calendar/journey-calendar.js": "9673d17f29272c4ce8122424e1cbaad5d5fae658ed5d4a06dbbfa066712f9e94",
+        "journey-calendar/journey-calendar.css": "74746be6c7d37a4a507d8386bba90d91507dcca597c7e47f865f594b42c0a29e",
+        "journey-calendar/types/component.d.ts": "9ee3f4ff07b9fb72f4ec86b46d83da0e3ea6a55a6cf5277f2ad2ee62bf694899"
+      }
+    },
+    {
+      "slug": "itinerary-order",
+      "baseName": "frieren-itinerary-order",
+      "description": "Arrange fictional itinerary cards using explicit earlier/later controls, recalculate arrival offsets and undo reorders.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stops",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "itinerary-order/itinerary-order.js": "8164d64c1be584e7f9497a07ba7feee219339c86fe911097fea27047913be381",
+        "itinerary-order/itinerary-order.css": "cc4b91da337c0d47ae0f242c0763d7fb0cae5e773c97408c0415fd4807f0044b",
+        "itinerary-order/types/component.d.ts": "d5c5a6dd81699b79b75ff27b4568f60f215e50ed29775e3e7b6fd492c7bb782e"
+      }
+    },
+    {
+      "slug": "pack-balance",
+      "baseName": "frieren-pack-balance",
+      "description": "Assign fictional pack tokens within separate capacity limits and compare weights using a live two-pan balance model; no real packing guidance.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "beam",
+          "element": "g"
+        },
+        {
+          "id": "left",
+          "element": "g"
+        },
+        {
+          "id": "right",
+          "element": "g"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "0",
+          "max": "6"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "0",
+          "max": "6"
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        },
+        {
+          "id": "equal",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "pack-balance/pack-balance.js": "fbe00b22ae2d8bb79c32805199ad2d0af7bdf74cc3964e87b584a0263c8ee7cf",
+        "pack-balance/pack-balance.css": "ae9981b342cd6de7fdc75b06c64c60b4d50548c17d1bb7c6885d23af6f0a989d",
+        "pack-balance/types/component.d.ts": "b92b7cb472c3799fe7b553a9cc13d7281e634fd36340ff945b4b7e9dff2dd4f2"
+      }
+    },
+    {
+      "slug": "supply-shares",
+      "baseName": "frieren-supply-shares",
+      "description": "Divide fictional paper supply tokens equally between a selected number of travelers and show indivisible remainders.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "shares",
+          "element": "div"
+        },
+        {
+          "id": "remainder",
+          "element": "p"
+        },
+        {
+          "id": "tokens",
+          "element": "input",
+          "type": "range",
+          "value": "17",
+          "min": "0",
+          "max": "36"
+        },
+        {
+          "id": "people",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "6"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "supply-shares/supply-shares.js": "f61b758a475dc71e0254b00f28ea53035be3891c860f219a48db7563dfc6b2d2",
+        "supply-shares/supply-shares.css": "444c9125b188303321eac5889981c8390af144ff59ef80b3da8645d0c8a7cc7a",
+        "supply-shares/types/component.d.ts": "17a77b306e43b0a12252d5d4cfa941d98d4c9be287aebbbbbde5de446261786b"
+      }
+    },
+    {
+      "slug": "coin-purse",
+      "baseName": "frieren-coin-purse",
+      "description": "Calculate fictional currency from denominations of 1, 5 and 10 model points and break a ten-token coin into two fives without changing total.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "purse",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "p"
+        },
+        {
+          "id": "amounts",
+          "element": "div"
+        },
+        {
+          "id": "break",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "coin-purse/coin-purse.js": "e433a3d5fbece7858fc0d1ebab050ce2d9be23db559aac6e4272daed2a4dfe84",
+        "coin-purse/coin-purse.css": "1be175d2989346d9cf8f7ff0effdbbac6ba17fdc14a24c41b04316dcf9e5d7ff",
+        "coin-purse/types/component.d.ts": "dd11b087fa38cb0bb67581a69baaca24c7cb640f426770212fd19d0573bbede1"
+      }
+    },
+    {
+      "slug": "trader-inventory",
+      "baseName": "frieren-trader-inventory",
+      "description": "Filter fictional hand-carried inventory by item category, sort by count, and reserve or release a unit without negative stock.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "items",
+          "element": "div"
+        },
+        {
+          "id": "category",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Paper"
+            },
+            {
+              "value": "Fabric"
+            }
+          ]
+        },
+        {
+          "id": "order",
+          "element": "select",
+          "options": [
+            {
+              "value": "name"
+            },
+            {
+              "value": "stock"
+            }
+          ]
+        },
+        {
+          "id": "available",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "trader-inventory/trader-inventory.js": "adcc587e01ec7ac5c57f667f3b8277b87f46764fb2f6c79623c51059cf35af13",
+        "trader-inventory/trader-inventory.css": "bdc6fd3073e52fd71153959e3fee5e86c15cdd92445cb26ebfa6a34ae39191b3",
+        "trader-inventory/types/component.d.ts": "5e339b555335c368ff80192ab09a05170c3ff0b74ef9bacb3e1ea041b565e3d1"
+      }
+    },
+    {
+      "slug": "travel-journal",
+      "baseName": "frieren-travel-journal",
+      "description": "Log fictional diary entries with chosen dates, sort them chronologically and undo a removed record; export the actual journal.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "entries",
+          "element": "div"
+        },
+        {
+          "id": "day",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-23"
+        },
+        {
+          "id": "text",
+          "element": "textarea",
+          "rows": "3",
+          "maxlength": "200",
+          "value": "Wildflowers beside an old stone road."
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "travel-journal/travel-journal.js": "eef451ce20bd2aa3d0d9186e502e9e6ddb6d87b6f3784d13b65f30af0b70efd4",
+        "travel-journal/travel-journal.css": "c32eceb565783e7306dc26a034f3d141873d8eea3bcadee35304610cc78a4f43",
+        "travel-journal/types/component.d.ts": "d155e75db5d27ce2b993daf5370436465a69217826b83f50a5f7d9c0fb437069"
+      }
+    },
+    {
+      "slug": "sigil-geometry",
+      "baseName": "frieren-sigil-geometry",
+      "description": "Draw a purely decorative radial geometric sigil with selectable point count and step, then export the exact SVG.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sigil",
+          "element": "svg",
+          "viewbox": "0 0 280 280"
+        },
+        {
+          "id": "lines",
+          "element": "g"
+        },
+        {
+          "id": "points",
+          "element": "g"
+        },
+        {
+          "id": "n",
+          "element": "input",
+          "type": "range",
+          "value": "7",
+          "min": "5",
+          "max": "12"
+        },
+        {
+          "id": "step",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "6"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "sigil-geometry/sigil-geometry.js": "721f051fc6f327b38cf1525724fefb1c93a7c7919747a9ff82b5d24607984308",
+        "sigil-geometry/sigil-geometry.css": "cb1f396a879fb25e50f841d6f67c0db80cf18e03731608cf394b79d2afc4debc",
+        "sigil-geometry/types/component.d.ts": "ef19cb909837ad04d728d767e425b0090677a149d1e2bfba853817efa71c3b3f"
+      }
+    },
+    {
+      "slug": "ink-blender",
+      "baseName": "frieren-ink-blender",
+      "description": "Blend two digital ink values in true RGB interpolation and export the resulting color value as a swatch record.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "a-view",
+          "element": "div"
+        },
+        {
+          "id": "mix",
+          "element": "div"
+        },
+        {
+          "id": "b-view",
+          "element": "div"
+        },
+        {
+          "id": "hex",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#657f71"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#bca26a"
+        },
+        {
+          "id": "ratio",
+          "element": "input",
+          "type": "range",
+          "value": "50",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ink-blender/ink-blender.js": "5cddd6f013da8c3b077b4876a0458b739fb23b37f9b1f87fcae532c61ce43843",
+        "ink-blender/ink-blender.css": "7adc67c6c40b33f1cfde3e57b67c01b2503ec27d537c472e0420e41c51ca6c44",
+        "ink-blender/types/component.d.ts": "b86290749a623d4763858e82a9e3eeea306ea3996d6961bc2d12563379584a7f"
+      }
+    },
+    {
+      "slug": "mosaic-rotation",
+      "baseName": "frieren-mosaic-rotation",
+      "description": "Rotate a decorative 3×3 mosaic by 90 degrees, repaint individual cells, and restore the previous operation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "mosaic",
+          "element": "div"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "id": "rotate",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "mosaic-rotation/mosaic-rotation.js": "bbbdfb5cfe8ac77bef8c7328d6e6add645bf94043291dc50f15f38e1c4dd7848",
+        "mosaic-rotation/mosaic-rotation.css": "b2b4b4bbf7991e8faa391afa5fa1c0cdb64348678394d3710c17f1480d161cd6",
+        "mosaic-rotation/types/component.d.ts": "a03bbf1ac77608a3ec9c8161c95b8e04819ada000018bff62abd11031bae066e"
+      }
+    },
+    {
+      "slug": "star-links",
+      "baseName": "frieren-star-links",
+      "description": "Connect named fictional stars, reject duplicate or self-links, undo the last connection and export a decorative constellation diagram.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sky",
+          "element": "svg",
+          "viewbox": "0 0 320 240"
+        },
+        {
+          "id": "links",
+          "element": "g"
+        },
+        {
+          "id": "stars",
+          "element": "g"
+        },
+        {
+          "id": "from",
+          "element": "select",
+          "options": [
+            {
+              "value": "A"
+            },
+            {
+              "value": "B"
+            },
+            {
+              "value": "C"
+            },
+            {
+              "value": "D"
+            },
+            {
+              "value": "E"
+            }
+          ]
+        },
+        {
+          "id": "to",
+          "element": "select",
+          "options": [
+            {
+              "value": "B"
+            },
+            {
+              "value": "C"
+            },
+            {
+              "value": "D"
+            },
+            {
+              "value": "E"
+            },
+            {
+              "value": "A"
+            }
+          ]
+        },
+        {
+          "id": "connect",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "star-links/star-links.js": "4170adacf4326b049c6a5fca5bf44442308cb1b23442aaa872caff28e0978fb0",
+        "star-links/star-links.css": "971d88b9945c8a0445bd2e9ae68af8045f7238d31c2ba39df9f2fe4f8990bdce",
+        "star-links/types/component.d.ts": "5d70fd251a6ae5336c1ec4e5d710ec18f73d9a86c600a56750c477a862a93636"
+      }
+    },
+    {
+      "slug": "lunar-page",
+      "baseName": "frieren-lunar-page",
+      "description": "Explore normalized lunar-cycle illumination using an actual cosine model and changing visible geometry; not an astronomical forecast.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "moon",
+          "element": "svg",
+          "viewbox": "0 0 280 240"
+        },
+        {
+          "id": "light",
+          "element": "path",
+          "fill": "#f1ddb1"
+        },
+        {
+          "id": "lit",
+          "element": "p"
+        },
+        {
+          "id": "phase",
+          "element": "input",
+          "type": "range",
+          "value": "25",
+          "min": "0",
+          "max": "100",
+          "additionalControlSelector": "button[data-p]",
+          "additionalControlValues": "0, 25, 50, 75; optional native phase presets"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lunar-page/lunar-page.js": "b7d5727281a28dd6c38ccb7bb144a7f4640d92cff7526f24250c3220c06727c7",
+        "lunar-page/lunar-page.css": "ee2dda45eb93ee31fc8fedbf727f06ebdf3c0106d4058e1e93550ada42e4eaaa",
+        "lunar-page/types/component.d.ts": "17eda31b9bea40c91d60163284d18f6b8dccc6ed79f068b96dd4ef23d02bcfea"
+      }
+    },
+    {
+      "slug": "memory-years",
+      "baseName": "frieren-memory-years",
+      "description": "Place invented journey events on a relative timeline, filter by era and compare the exact elapsed years.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "timeline",
+          "element": "div"
+        },
+        {
+          "id": "span",
+          "element": "p"
+        },
+        {
+          "id": "era",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Earlier"
+            },
+            {
+              "value": "Later"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "element": "select",
+          "options": [
+            {
+              "value": "Meadow"
+            },
+            {
+              "value": "Village"
+            },
+            {
+              "value": "Inn"
+            },
+            {
+              "value": "Lake"
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "element": "select",
+          "options": [
+            {
+              "value": "Lake"
+            },
+            {
+              "value": "Inn"
+            },
+            {
+              "value": "Village"
+            },
+            {
+              "value": "Meadow"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "memory-years/memory-years.js": "7be64e58902d51d1fa8b899e0ded349448168b51053cc02386527321171fc67f",
+        "memory-years/memory-years.css": "f8e882b1efb1ec770da107d0f0decbe9e0f9eb69fcafd4707d2c068f2bc71232",
+        "memory-years/types/component.d.ts": "ca1db93c8a647669d16955c6cc695bc4aacb66279dabee755566faf2544c9e17"
+      }
+    },
+    {
+      "slug": "guild-notices",
+      "baseName": "frieren-guild-notices",
+      "description": "Search a fictional guild notice catalog, make a notice a favorite, and filter the resulting favorites without external actions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notices",
+          "element": "div"
+        },
+        {
+          "id": "query",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "category",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Travel"
+            },
+            {
+              "value": "Library"
+            }
+          ]
+        },
+        {
+          "id": "favorites",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "guild-notices/guild-notices.js": "5c1dbe2dc9623d5a547691eb43be12af464b58bc46cf71e0ed566a77ab976dd3",
+        "guild-notices/guild-notices.css": "1ff12f402135d634fc18415d93e107611aec8ee2a5015d07f2f63d5f577b833c",
+        "guild-notices/types/component.d.ts": "03750e86d7133725104c66680be460eb89d4de5aad0a96e27956976d40044841"
+      }
+    },
+    {
+      "slug": "inn-night-math",
+      "baseName": "frieren-inn-night-math",
+      "description": "Estimate purely fictional lodging cost from nights, room rate and room count using model points; display a clear subtotal.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "receipt",
+          "element": "div"
+        },
+        {
+          "id": "items",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "strong"
+        },
+        {
+          "id": "nights",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "14"
+        },
+        {
+          "id": "rooms",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "1",
+          "max": "4"
+        },
+        {
+          "id": "rate",
+          "element": "select",
+          "options": [
+            {
+              "value": "12"
+            },
+            {
+              "value": "18"
+            },
+            {
+              "value": "25"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "inn-night-math/inn-night-math.js": "177acb24815e0ff0ccd2b830387aac04f6f52696a170e70aa63d681baee9a944",
+        "inn-night-math/inn-night-math.css": "cf779d7aaa476ad5286d5c18901846b9f2a430597d07e08aa47bb17bf4ceb90b",
+        "inn-night-math/types/component.d.ts": "76c2bfb4879468d4d59ea3445649da4c08644aa67569d405d6b52e6b46327fde"
+      }
+    },
+    {
+      "slug": "grimoire-bookmark",
+      "baseName": "frieren-grimoire-bookmark",
+      "description": "Move a model ribbon through a fictional book, save a reading location and restore it within the browsing session.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ribbon",
+          "element": "div"
+        },
+        {
+          "id": "reading",
+          "element": "span"
+        },
+        {
+          "id": "meter",
+          "element": "progress",
+          "max": "1"
+        },
+        {
+          "id": "remaining",
+          "element": "p"
+        },
+        {
+          "id": "pages",
+          "element": "input",
+          "type": "number",
+          "value": "120",
+          "min": "1",
+          "max": "500"
+        },
+        {
+          "id": "page",
+          "element": "input",
+          "type": "range",
+          "value": "45",
+          "min": "0",
+          "max": "120"
+        },
+        {
+          "id": "mark",
+          "element": "button"
+        },
+        {
+          "id": "restore",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "grimoire-bookmark/grimoire-bookmark.js": "d210ab2075d76ba5e9e5b1b68d5c8cb840b5942f982c29ffa920f8fce221f9f0",
+        "grimoire-bookmark/grimoire-bookmark.css": "aa435a3c3cd65116d1448dc8fb1ae51ae9e53922c0ba7bb7a901e0ec7688f8fe",
+        "grimoire-bookmark/types/component.d.ts": "04c36de6f451b75ef5df2cfae8a533a7142462334d19308498a63ac049c358a3"
+      }
+    },
+    {
+      "slug": "letter-sort",
+      "baseName": "frieren-letter-sort",
+      "description": "Sort invented correspondence by destination, see per-destination counts, and undo the most recent filing operation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "letters",
+          "element": "div"
+        },
+        {
+          "id": "letter",
+          "element": "select",
+          "options": [
+            {
+              "value": "Meadow note"
+            },
+            {
+              "value": "Library request"
+            },
+            {
+              "value": "Inn greeting"
+            },
+            {
+              "value": "Lake postcard"
+            }
+          ]
+        },
+        {
+          "id": "folder",
+          "element": "select",
+          "options": [
+            {
+              "value": "North"
+            },
+            {
+              "value": "South"
+            },
+            {
+              "value": "Archive"
+            }
+          ]
+        },
+        {
+          "id": "file",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "letter-sort/letter-sort.js": "6727b9c4ff19981958790736db06158047a7bb01c96f849b7b457c7ed212a181",
+        "letter-sort/letter-sort.css": "425ec276ef3a2a289edbb42f0ba10172bccd298481e74c08a80811cacf327228",
+        "letter-sort/types/component.d.ts": "182e6908a69c70408820c0631a5486e67719e74c57d23a5f845327d40cb10fa6"
+      }
+    },
+    {
+      "slug": "flower-sigil",
+      "baseName": "frieren-flower-sigil",
+      "description": "Build an illustrative flower rosette from petal count, aspect and rotation; export the actual decorative SVG.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "flower",
+          "element": "svg",
+          "viewbox": "0 0 280 280"
+        },
+        {
+          "id": "petals",
+          "element": "g"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "3",
+          "max": "12"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "24",
+          "min": "12",
+          "max": "42"
+        },
+        {
+          "id": "angle",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "90",
+          "step": "5"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "flower-sigil/flower-sigil.js": "3d36633f2cebe79d5168a06092891553f0f0a92e39a76fbd44a8355349afc97e",
+        "flower-sigil/flower-sigil.css": "d169dab36955c1abacccb7bf240a13228cfc94bbb57f9e543fc66a4c272d935e",
+        "flower-sigil/types/component.d.ts": "d8a0e71f011a9a01bc84f60dac22fe482ad77927e74d0a3f5ed3b6e404c016f1"
+      }
+    },
+    {
+      "slug": "camp-clock",
+      "baseName": "frieren-camp-clock",
+      "description": "Shift a simulated fictional camp clock by a selectable time offset and calculate previous or next day wrapping.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ticks",
+          "element": "g"
+        },
+        {
+          "id": "hour",
+          "element": "line",
+          "stroke": "#4e7573"
+        },
+        {
+          "id": "minute",
+          "element": "line",
+          "stroke": "#a98e4c"
+        },
+        {
+          "id": "readout",
+          "element": "p"
+        },
+        {
+          "id": "time",
+          "element": "input",
+          "type": "time",
+          "value": "23:30"
+        },
+        {
+          "id": "shift",
+          "element": "input",
+          "type": "range",
+          "value": "60",
+          "min": "-180",
+          "max": "180",
+          "step": "15"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "camp-clock/camp-clock.js": "4e221512de394a0663f109d6185ee23f27f0c07687ce7542b352696b07b7a743",
+        "camp-clock/camp-clock.css": "30c842d26b79452693a8d77e91908a47203e011c9164aca9a19605657888b8c0",
+        "camp-clock/types/component.d.ts": "8490a67f137478fe2755682df133adcc8ebcbc268212de46378edb329027cdae"
+      }
+    },
+    {
+      "slug": "spellbook-lettering",
+      "baseName": "frieren-spellbook-lettering",
+      "description": "Compose a purely fictional spellbook page with live text size and line spacing; export the exact styling parameters.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "paper",
+          "element": "article"
+        },
+        {
+          "id": "heading",
+          "element": "h2"
+        },
+        {
+          "id": "body",
+          "element": "p"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "A page of flowers",
+          "maxlength": "40"
+        },
+        {
+          "id": "text",
+          "element": "textarea",
+          "rows": "3",
+          "maxlength": "180",
+          "value": "Sample text for the decorative page."
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "range",
+          "value": "18",
+          "min": "14",
+          "max": "30"
+        },
+        {
+          "id": "line",
+          "element": "input",
+          "type": "range",
+          "value": "15",
+          "min": "10",
+          "max": "22"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "spellbook-lettering/spellbook-lettering.js": "ef81082386865fad15e298c7a2b9d67f73bbf06fb432520de147ff0d4530b3b6",
+        "spellbook-lettering/spellbook-lettering.css": "53bbc8094125e9d1b733e245781bdff00ac79253cd8e9958b132a717dcfe1c54",
+        "spellbook-lettering/types/component.d.ts": "a3e163586ecd5c4a7e29b77889e1d936c5eb1e9381780c0fbe91d2eeabd42143"
+      }
+    },
+    {
+      "slug": "memory-pairs",
+      "baseName": "frieren-memory-pairs",
+      "description": "Reveal matching fictional travel souvenirs, count attempts and keep matched cards; reset the fixed model board.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "hide",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "memory-pairs/memory-pairs.js": "02bef8d214e46be45fba9b5c98ab14f39995c1c6c30281493d5c4c0fa44a3206",
+        "memory-pairs/memory-pairs.css": "86072c8b24fc70f445fc9641cfaf62c3f837c193175e76ba6d93ac75d7fd03ae",
+        "memory-pairs/types/component.d.ts": "52ef993b6207d54d8fc23f1899da1f0d3dfc77272f5fea4f4f1ba63eb941213c"
+      }
+    },
+    {
+      "slug": "river-crossing",
+      "baseName": "frieren-river-crossing",
+      "description": "Find the next fictional ferry departure in a model timetable and calculate the wait and arrival, wrapping correctly at midnight.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "departures",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "time",
+          "element": "input",
+          "type": "time",
+          "value": "15:15"
+        },
+        {
+          "id": "duration",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "10",
+          "max": "60",
+          "step": "5"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "river-crossing/river-crossing.js": "165aa81e9568608075d1e12af3dff2218a0da927da1bfbdf99fe4a3cd1a2678b",
+        "river-crossing/river-crossing.css": "f9fd67b3c915338c23653a02378788d138f1704e80ca2f8be459dcf7b0f870f8",
+        "river-crossing/types/component.d.ts": "5302ee8b409a8f7d1ca46371e1bfbac30beaba4cf8e263f89fafd4f245ddf218"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Spellbook Lettering uses neutral authored sample text, Lunar Page includes optional data-p phase presets. All travel, directions, points, calendars, geometry and schedules are toy models only. Original JS/CSS and type-only declarations stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
