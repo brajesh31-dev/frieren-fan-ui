@@ -26,3 +26,7 @@ Preserve accepted state when a rejected input is tried. A visual redraw is a pro
 - `#status` (p)
 
 No external postings, inquiry, reservation or network service. The browser-only demo does not persist or synchronize records; any explicit download contains local data only. Do not use it for actual sensitive records.
+
+### Additional native edge-state contract
+
+Search lowercases but does not trim; category and favorite filter combine with query. Clear resets active filters, not the favorite Set. Toggling a favorite while Favorites only is checked may remove the focused button immediately because list is rebuilt; use actual visible count. No real directory or travel advice. [Independent source-derived fixture](../tests/fixtures/edge-state.json) lists expected observations from fresh source; hosted verification remains pending. No existing fixture or runtime changed.
