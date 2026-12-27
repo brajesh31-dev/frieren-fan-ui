@@ -71,3 +71,7 @@ Four invented departure minutes 08:00,12:00,16:00,20:00; selects first not earli
 **Accessibility:** Native time/range labels, departure/wait/arrival explicit text; card highlights chosen model departure.
 
 **Boundary:** Invented timetable arithmetic only, not actual river crossing, ferry schedule or travel safety advice. Review [source guide](../river-crossing/README.md), [fixture](../river-crossing/examples/scenario.json) and [actual selector contract](../river-crossing/API.md).
+
+## Strict package versus source
+
+Historical v0.1.0/v0.2.0 neutral HTML/SVG archives retain originals. Proposed strict v0.3.0 contains 25 legacy IIFEs plus audited existing types, no HTML/illustrations/examples. If installed code is blank, check host markup and native selectors before deferred JS, actual installed JS/CSS paths and response bytes. Trail Weave and Moonlit Panel Compare are source-only for strict edition, not missing-package defects; use original source or independently verified historical versions. Registry availability is not a consequence of offline archive success; public npm staging deferred. No old publisher or alternative destination workaround.
