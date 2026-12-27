@@ -71,3 +71,7 @@ Four invented departure minutes 08:00,12:00,16:00,20:00; selects first not earli
 **Accessibility:** Native time/range labels, departure/wait/arrival explicit text; card highlights chosen model departure.
 
 **Boundary:** Invented timetable arithmetic only, not actual river crossing, ferry schedule or travel safety advice. Review [source guide](../river-crossing/README.md), [fixture](../river-crossing/examples/scenario.json) and [actual selector contract](../river-crossing/API.md).
+
+## Preserve historical distribution while preparing strict edition
+
+Historical v0.1.0 and v0.2.0 neutral HTML/SVG artifacts and all 28 public names/29 versions remain unchanged. New proposed v0.3.0 uses 25 eligible exact original JS/CSS/old audited types and umbrella; holds two embedded-scene Web Components, excludes markup/art/examples/new declarations/media. Keep private source manifests; preserve both native custom-element APIs and original art. Check actual package manifest exports, original bytes, archive allowlist/digest and package browser response provenance in individual/umbrella. Historical neutral tools local-only for new work; no publication claim. Public npm staging deferred. See [Package inventory](PACKAGES.md), [Release](RELEASE.md).
